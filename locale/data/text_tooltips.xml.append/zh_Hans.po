@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 18:20+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
+"projects/lilys-innovations/datatext_tooltipsxmlappend/zh_Hans/>\n"
+"Language: zh_Hans\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/text_tooltips.xml.append:2
 msgid ""
@@ -16,14 +23,20 @@ msgid ""
 msgstr "烧蚀装甲： 提供装甲层，保护船体、系统与船员免受伤害。受损的装甲层会降低吸收系统或船员伤害的几率。"
 
 #: src-en/data/text_tooltips.xml.append:4
+#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer\"]"
-msgstr "震荡中和器： 提升受影响舱室的离子消散速率，并在离子风暴中为这些舱室提供额外能量。受影响的舱室带有蓝绿色边框。"
+msgstr ""
+"震荡中和器： 提升受影响舱室的离子消散速率，并在离子风暴中为这些舱室提供额外能"
+"量。受影响的舱室带有蓝绿色边框。"
 
 #: src-en/data/text_tooltips.xml.append:5
+#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer_enemy\"]"
-msgstr "震荡中和器： 提升受影响舱室的离子消散速率，并在离子风暴中为这些舱室提供额外能量。受影响的舱室带有蓝绿色边框。"
+msgstr ""
+"震荡中和器： 提升受影响舱室的离子消散速率，并在离子风暴中为这些舱室提供额外能"
+"量。受影响的舱室带有蓝绿色边框。"
 
 #: src-en/data/text_tooltips.xml.append:6
 msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay\"]"
@@ -45,13 +58,19 @@ msgid ""
 msgstr "系统防护支架： 通过自身承受伤害来保护敌方系统免受损伤。其修复速度为通常速率的一半。"
 
 #: src-en/data/text_tooltips.xml.append:10
+#, fuzzy
 msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_fiber_liner\"]"
-msgstr "碳纤维内衬： 通过降低击穿舰船外壳的射弹对船员造成的伤害，来保护你的船员。其自身会根据吸收的船员伤害值而受损。"
+msgstr ""
+"碳纤维内衬： 通过降低击穿舰船外壳的射弹对船员造成的伤害，来保护你的船员。其自"
+"身会根据吸收的船员伤害值而受损。"
 
 #: src-en/data/text_tooltips.xml.append:11
+#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_fiber_liner_enemy\"]"
-msgstr "碳纤维内衬： 通过降低击穿敌舰外壳的射弹对船员造成的伤害，来保护敌方船员。其自身会根据吸收的船员伤害值而受损。"
+msgstr ""
+"碳纤维内衬： 通过降低击穿敌舰外壳的射弹对船员造成的伤害，来保护敌方船员。其自"
+"身会根据吸收的船员伤害值而受损。"
 
 #: src-en/data/text_tooltips.xml.append:12
 msgid ""
@@ -152,6 +171,7 @@ msgid ""
 msgstr "操控加成： 再生速率提升 20/40/60%。"
 
 #: src-en/data/text_tooltips.xml.append:41
+#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_disabled\"]"
 msgstr "已停用： 主动与被动效果均被禁用，且正在迅速流失累积的充能。"
@@ -172,6 +192,7 @@ msgid ""
 msgstr "激活所携带的重构注射剂。效果："
 
 #: src-en/data/text_tooltips.xml.append:48
+#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_combatstimulant\"]"
 msgstr "激活所携带的战斗兴奋注射剂。效果："
@@ -220,9 +241,12 @@ msgstr ""
 "15%生命值，附带 21秒 虚弱状态。"
 
 #: src-en/data/text_tooltips.xml.append:57
+#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_gaseous\"]"
-msgstr "获得窒息/火焰/心灵控制免疫、舰内传送能力，但战斗伤害降低至 0.5倍。治疗 30%生命值，附带 7秒 虚弱状态。"
+msgstr ""
+"获得窒息/火焰/心灵控制免疫、舰内传送能力，但战斗伤害降低至 0.5倍。治疗 30%生"
+"命值，附带 7秒 虚弱状态。"
 
 #: src-en/data/text_tooltips.xml.append:58
 msgid ""
@@ -232,9 +256,12 @@ msgstr ""
 "虚弱状态。"
 
 #: src-en/data/text_tooltips.xml.append:59
+#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_chaotic\"]"
-msgstr "应用另一种随机注射剂的效果。希望不会对你的船员产生任何不良反应。治疗 15% - 75% 生命值，附带 7秒 虚弱状态。"
+msgstr ""
+"应用另一种随机注射剂的效果。希望不会对你的船员产生任何不良反应。治疗 15% - "
+"75% 生命值，附带 7秒 虚弱状态。"
 
 #: src-en/data/text_tooltips.xml.append:60
 msgid ""
@@ -244,19 +271,22 @@ msgstr ""
 "虚弱状态。"
 
 #: src-en/data/text_tooltips.xml.append:61
+#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_explosive\"]"
 msgstr ""
-"发生爆炸，对舱室内所有敌人造成 15点 伤害。敌方舰船上的系统受到 1点 伤害，而己方舰船上的系统则改为修复1格。治疗 15%生命值，附带 14秒 "
-"虚弱状态。"
+"发生爆炸，对舱室内所有敌人造成 15点 伤害。敌方舰船上的系统受到 1点 伤害，而己"
+"方舰船上的系统则改为修复1格。治疗 15%生命值，附带 14秒 虚弱状态。"
 
 #: src-en/data/text_tooltips.xml.append:62
+#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_phoenix\"]"
 msgstr ""
-"持续期间内船员不会死亡。若他们受到本应致命的伤害，则会恢复至满血并被传送至注射舱。此效果触发时，同舱室内的盟友将回复 "
-"30%生命值，且注射舱会受到1点无法抵抗的离子伤害，离子锁定时间加倍。若敌方舰船爆炸，则无法拯救己方登船船员。治疗 15%生命值 ，附带 14秒 "
-"虚弱状态。"
+"持续期间内船员不会死亡。若他们受到本应致命的伤害，则会恢复至满血并被传送至注"
+"射舱。此效果触发时，同舱室内的盟友将回复 30%生命值，且注射舱会受到1点无法抵抗"
+"的离子伤害，离子锁定时间加倍。若敌方舰船爆炸，则无法拯救己方登船船员。治疗 "
+"15%生命值 ，附带 14秒 虚弱状态。"
 
 #: src-en/data/text_tooltips.xml.append:64
 msgid ""
@@ -317,10 +347,13 @@ msgstr ""
 "点击选择系统信号干扰的目标舱室。激活期间，目标敌方系统将受到干扰，或以较低效率运行，或被限制的格数等于消耗充能数的一半。\\n无法干扰氧气系统，也无法将任何3级（或更高）系统限制为0格。\\n持续10秒，冷却15秒。需要2/4/6/8点充能（可变）。"
 
 #: src-en/data/text_tooltips.xml.append:78
+#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_electro\"]"
 msgstr ""
-"点击选择系统电磁干扰的目标舱室。激活期间，目标敌方系统的离子消散速度（包括冷却时间）将降低50%（每点离子伤害持续10秒）。\\n持续20秒，冷却10秒。需要4点充能。"
+"点击选择系统电磁干扰的目标舱室。激活期间，目标敌方系统的离子消散速度（包括冷"
+"却时间）将降低50%（每点离子伤害持续10秒）。\\n持续20秒，冷却10秒。需要4点充能"
+"。"
 
 #: src-en/data/text_tooltips.xml.append:80
 msgid ""
