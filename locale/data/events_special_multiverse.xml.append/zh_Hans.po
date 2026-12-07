@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 18:20+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
+"projects/lilys-innovations/dataevents_special_multiversexmlappend/zh_Hans/>\n"
+"Language: zh_Hans\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_multiverse.xml.append:5
 msgid ""
@@ -48,10 +55,13 @@ msgid ""
 msgstr "展示您的ECM套件系统。"
 
 #: src-en/data/events_special_multiverse.xml.append:33
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
 "append:choice[3]/event/text"
-msgstr "“ECM套件——如此多功能且创新！敌方无人机不再对您构成威胁！为您高效的反制措施，我予礼ECM许可！留着它——以备未来之需！”"
+msgstr ""
+"“ECM套件——如此多功能且创新！敌方无人机不再对您构成威胁！为您高效的反制措施，"
+"我予礼ECM许可！留着它——以备未来之需！”"
 
 #: src-en/data/events_special_multiverse.xml.append:38
 msgid ""
