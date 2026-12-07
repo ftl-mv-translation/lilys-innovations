@@ -76,6 +76,7 @@ end
 
 
 local vter = mods.multiverse.vter
+local SYS_INF = Hyperspace.ShipSystem.NameToSystemId("lily_infusion_bay")
 
 local extraAnimations = {}
 local rechargeTimer = {}
@@ -137,7 +138,7 @@ Hyperspace.StatBoostDefinition.statBoostDefs:push_back(defNOWARNING)
 
 --Handles tooltips and mousever descriptions per level
 local function get_level_description_lily_infusion_bay(systemId, level, tooltip)
-    if systemId == Hyperspace.ShipSystem.NameToSystemId("lily_infusion_bay") then
+    if systemId == SYS_INF then
         if tooltip then
             if level == 0 then
                 return Hyperspace.Text:GetText("tooltip_lily_infusion_bay_disabled")
@@ -172,7 +173,8 @@ local function get_taken_infusions_count(shipManager, crewFilter)
     for crew in vter(shipManager.vCrewList) do
         ---@type Hyperspace.CrewMember
         crew = crew
-        if crew.iShipId == shipManager.iShipId and userdata_table(crew, "mods.lilyinno.infusionbay") and userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion and (not crewFilter or crew.selectionState > 0.1) then
+        local infData = crew and userdata_table(crew, "mods.lilyinno.infusionbay") or {}
+        if crew.iShipId == shipManager.iShipId and infData and infData.hasDormantInfusion and (not crewFilter or crew.selectionState > 0.1) then
             count = count + 1
         end
     end
@@ -180,7 +182,8 @@ local function get_taken_infusions_count(shipManager, crewFilter)
         for crew in vter(otherShipManager.vCrewList) do
             ---@type Hyperspace.CrewMember
             crew = crew
-            if crew.iShipId == shipManager.iShipId and userdata_table(crew, "mods.lilyinno.infusionbay") and userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion and (not crewFilter or crew.selectionState > 0.1) then
+            local infData = crew and userdata_table(crew, "mods.lilyinno.infusionbay") or {}
+            if crew.iShipId == shipManager.iShipId and infData and infData.hasDormantInfusion and (not crewFilter or crew.selectionState > 0.1) then
                 count = count + 1
             end
         end
@@ -199,7 +202,7 @@ end
 
 local function get_activate_text(infusionName)
     return Hyperspace.Text:GetText("tooltip_lily_infusion_bay_activate_" .. infusionName)
-    
+
 end
 
 local function get_effect_text(infusionName)
@@ -230,7 +233,7 @@ local function lily_infusion_bay_construct_system_box(systemBox)
         activateButtonReconstitution.hitbox.w = 20
         activateButtonReconstitution.hitbox.h = 19
         systemBox.table.activateButtonReconstitution = activateButtonReconstitution
-        
+
         local activateButtonCombatstimulant = Hyperspace.Button()
         activateButtonCombatstimulant:OnInit("systemUI/button_infusion_combatstimulant",
             Hyperspace.Point(lily_infusion_bayButtonOffset_x + lily_infusion_bayButtonOffset_x_2 * 1,
@@ -346,7 +349,7 @@ local function lily_infusion_bay_construct_system_box(systemBox)
         buttonOffsets["phoenix"] = Hyperspace.Point(
             lily_infusion_bayButtonOffset_x + lily_infusion_bayButtonOffset_x_2 * 3,
             lily_infusion_bayButtonOffset_y + lily_infusion_bayButtonOffset_y_2 * 3)
-        
+
         tooltips["reconstitution"] = "Grants 0.85x combat damage resistance, 1.5hp/s health regeneration, 0.5x movement speed for the duration. 45 HP/% heal, 14 second sickness."
         tooltips["combatstimulant"] = "Grants 1.5x combat damage, door damage and movement speed, which diminishes over the course of the effect (1.25x after 5 seconds, 1.1x after 10 seconds). 15 HP/% heal, 21 second sickness."
         tooltips["gaseous"] = "Grants Suffocation/fire/mind control immunity, same-ship teleporation, but combat damage is reduced to 0.5x. 30 HP/% heal, 7 second sickness."
@@ -382,7 +385,7 @@ local function lily_infusion_bay_click(systemBox, shift)
             local crewControl = Hyperspace.App.gui.crewControl
 
             local crewFilter = Hyperspace.App.gui.crewControl.selectedCrew:size() > 0
-            
+
             --[[for cmem in vter(crewControl.selectedCrew) do
                 ---@type Hyperspace.CrewMember
                 cmem = cmem
@@ -408,16 +411,17 @@ local function lily_infusion_bay_click(systemBox, shift)
                     for crew in vter(shipManager.vCrewList) do
                         ---@type Hyperspace.CrewMember
                         crew = crew
+                        local infData = crew and userdata_table(crew, "mods.lilyinno.infusionbay") or {}
                         --print("A: ", crew, crew.selectionState, crew:GetName(), crewFilter and "true" or "false", crewFilter[crew])
-                        if crew.iShipId == shipManager.iShipId and userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion and (not crewFilter or crew.selectionState > 0.1) then
-                            userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion = false
-                            if userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop then
-                                userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop = false
+                        if crew.iShipId == shipManager.iShipId and infData.hasDormantInfusion and (not crewFilter or crew.selectionState > 0.1) then
+                            infData.hasDormantInfusion = false
+                            if infData.animationLoop then
+                                infData.animationLoop = false
                             end
                             local animation = Hyperspace.Animations:GetAnimation("lily_infusion_activated_effect")
                             animation:Start(false)
                             animation.tracker:SetLoop(false, 0)
-                            userdata_table(crew, "mods.lilyinno.infusionbay").animation = animation
+                            infData.animation = animation
                             functions[name](crew)
                         end
                     end
@@ -426,15 +430,16 @@ local function lily_infusion_bay_click(systemBox, shift)
                         for crew in vter(otherShipManager.vCrewList) do
                             ---@type Hyperspace.CrewMember
                             crew = crew
-                            if crew.iShipId == shipManager.iShipId and userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion and (not crewFilter or crew.selectionState > 0.1) then
-                                userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion = false
-                                if userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop then
-                                    userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop = false
+                            local infData = userdata_table(crew, "mods.lilyinno.infusionbay")
+                            if crew.iShipId == shipManager.iShipId and infData.hasDormantInfusion and (not crewFilter or crew.selectionState > 0.1) then
+                                infData.hasDormantInfusion = false
+                                if infData.animationLoop then
+                                    infData.animationLoop = false
                                 end
                                 local animation = Hyperspace.Animations:GetAnimation("lily_infusion_activated_effect")
                                 animation:Start(false)
                                 animation.tracker:SetLoop(false, 0)
-                                userdata_table(crew, "mods.lilyinno.infusionbay").animation = animation
+                                infData.animation = animation
                                 functions[name](crew)
                             end
                         end
@@ -472,7 +477,7 @@ script.on_init(function()
         lily_infusion_bayBaseOffset_x, lily_infusion_bayBaseOffset_y, 0, Graphics.GL_Color(1, 1, 1, 1), 1, false)
     syringes["taken"] = Hyperspace.Resources:CreateImagePrimitiveString("systemUI/infusion_taken.png",
         lily_infusion_bayBaseOffset_x, lily_infusion_bayBaseOffset_y, 0, Graphics.GL_Color(1, 1, 1, 1), 1, false)
-    
+
     for i = 0, 1, 1 do
         loadComplete[i] = false
         --print("Loaded:", "mods_lilyinno_infusionbay_" .. i,
@@ -485,10 +490,10 @@ end)
 ---@return string
 local function get_fourth_button_name(shipManager)
     local name = "locked"
-    
+
     if shipManager and Hyperspace.playerVariables then
         local var = Hyperspace.playerVariables.lily_infusion_bay_fourthtype_select
-        
+
         if var and var == 1 then
             name = "overloaded"
         elseif var and var == 2 then
@@ -500,7 +505,7 @@ local function get_fourth_button_name(shipManager)
         elseif var and var == 5 then
             name = "phoenix"
         end
-        
+
     end
 
     return name
@@ -512,15 +517,15 @@ end
 local function get_fourth_button_name(shipManager)
     local name = "locked"
 
-    if shipManager:HasAugmentation("UPG_LILY_INFUSION_OVERLOADED_UNLOCK") > 0 then
+    if mods.lilyinno.hasAug(shipManager, "UPG_LILY_INFUSION_OVERLOADED_UNLOCK") > 0 then
         name = "overloaded"
-    elseif shipManager:HasAugmentation("UPG_LILY_INFUSION_CHAOTIC_UNLOCK") > 0 then
+    elseif mods.lilyinno.hasAug(shipManager, "UPG_LILY_INFUSION_CHAOTIC_UNLOCK") > 0 then
         name = "chaotic"
-    elseif shipManager:HasAugmentation("UPG_LILY_INFUSION_FIREBORNE_UNLOCK") > 0 then
+    elseif mods.lilyinno.hasAug(shipManager, "UPG_LILY_INFUSION_FIREBORNE_UNLOCK") > 0 then
         name = "fireborne"
-    elseif shipManager:HasAugmentation("UPG_LILY_INFUSION_EXPLOSIVE_UNLOCK") > 0 then
+    elseif mods.lilyinno.hasAug(shipManager, "UPG_LILY_INFUSION_EXPLOSIVE_UNLOCK") > 0 then
         name = "explosive"
-    elseif shipManager:HasAugmentation("UPG_LILY_INFUSION_PHOENIX_UNLOCK") > 0 then
+    elseif mods.lilyinno.hasAug(shipManager, "UPG_LILY_INFUSION_PHOENIX_UNLOCK") > 0 then
         name = "phoenix"
     end
 
@@ -556,6 +561,7 @@ end)
 ---@param systemBox Hyperspace.SystemBox
 ---@param ignoreStatus boolean
 local function lily_infusion_bay_render(systemBox, ignoreStatus)
+    mods.lilyinno.profiler.enter("inf_render_sysbox")
     if is_lily_infusion_bay(systemBox) then
         local shipManager = Hyperspace.ships.player
         local activateButtons = {}
@@ -578,12 +584,13 @@ local function lily_infusion_bay_render(systemBox, ignoreStatus)
             button.bActive = false
         end
 
+        local sys_inf_data = userdata_table(shipManager, "mods.lilyinno.infusionbay")
         for _, button in ipairs(activateButtons) do
             ---@type Hyperspace.Button
             button = button
             button.bActive = lily_infusion_bay_ready(lily_infusion_bay_system) and
-                (userdata_table(shipManager, "mods.lilyinno.infusionbay").dormantInfusions and userdata_table(shipManager, "mods.lilyinno.infusionbay").dormantInfusions > 0)
-        
+                (sys_inf_data.dormantInfusions and sys_inf_data.dormantInfusions > 0)
+
 
 
             if button.bHover then
@@ -613,8 +620,8 @@ local function lily_infusion_bay_render(systemBox, ignoreStatus)
 
 
         Graphics.CSurface.GL_Translate(32, 81, 0)
-        local tCount = userdata_table(shipManager, "mods.lilyinno.infusionbay").dormantInfusions or 0
-        local fCount = userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions or 0
+        local tCount = sys_inf_data.dormantInfusions or 0
+        local fCount = sys_inf_data.storedInfusions or 0
         local num = 1
         local sum = {x = 0, y = 0}
 
@@ -652,6 +659,7 @@ local function lily_infusion_bay_render(systemBox, ignoreStatus)
             Graphics.CSurface.GL_Translate(-sum.x, -sum.y, 0)
         end
     end
+    mods.lilyinno.profiler.exit("inf_render_sysbox")
 end
 script.on_render_event(Defines.RenderEvents.SYSTEM_BOX,
     function(systemBox, ignoreStatus)
@@ -660,15 +668,14 @@ script.on_render_event(Defines.RenderEvents.SYSTEM_BOX,
 
 
 script.on_internal_event(Defines.InternalEvents.JUMP_ARRIVE, function(shipManager)
-if shipManager:HasSystem(Hyperspace.ShipSystem.NameToSystemId("lily_infusion_bay")) then
-        local lily_infusion_bay_system = shipManager:GetSystem(Hyperspace.ShipSystem.NameToSystemId(
-            "lily_infusion_bay"))
+if mods.lilyinno.hasSystem(shipManager, SYS_INF) then
+        local lily_infusion_bay_system = shipManager:GetSystem(SYS_INF)
+        local sys_inf_data = userdata_table(shipManager, "mods.lilyinno.infusionbay")
 
-
-        if not userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions then
-            userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions = 0
+        if not sys_inf_data.storedInfusions then
+            sys_inf_data.storedInfusions = 0
         end
-        local storedInfusions = userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions
+        local storedInfusions = sys_inf_data.storedInfusions
 
 
         local level = lily_infusion_bay_system.healthState.second
@@ -678,12 +685,12 @@ if shipManager:HasSystem(Hyperspace.ShipSystem.NameToSystemId("lily_infusion_bay
         local maxTotalInfusions = level2 * 2
 
         local dormantInfusions = get_taken_infusions_count(shipManager)
-        userdata_table(shipManager, "mods.lilyinno.infusionbay").dormantInfusions = dormantInfusions
+        sys_inf_data.dormantInfusions = dormantInfusions
 
         local maxStoredInfusions = maxTotalInfusions - dormantInfusions
 
         storedInfusions = math.max(0, maxStoredInfusions)
-        userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions = storedInfusions
+        sys_inf_data.storedInfusions = storedInfusions
     end
 end)
 
@@ -709,9 +716,9 @@ script.on_internal_event(Defines.InternalEvents.ON_MOUSE_L_BUTTON_DOWN, function
             userdata_table(shipManager, "mods.lilyinno.shockneutralizer").selectmode = false
             rechargeTimer[shipManager.iShipId] = 0
             Hyperspace.Sounds:PlaySoundMix("lily_infusion_bay_select_1", -1, false)
-            --if shipManager:HasAugmentation("UPG_LILY_WIDE_NEUTRALIZE") > 0 or shipManager:HasAugmentation("EX_LILY_WIDE_NEUTRALIZE") > 0 then
+            --if mods.lilyinno.hasAug(shipManager, "UPG_LILY_WIDE_NEUTRALIZE") > 0 or mods.lilyinno.hasAug(shipManager, "EX_LILY_WIDE_NEUTRALIZE") > 0 then
             local adjRooms
-            if (shipManager:HasAugmentation("UPG_LILY_WIDE_NEUTRALIZE") + shipManager:HasAugmentation("EX_LILY_WIDE_NEUTRALIZE")) >= 2 then
+            if (mods.lilyinno.hasAug(shipManager, "UPG_LILY_WIDE_NEUTRALIZE") + mods.lilyinno.hasAug(shipManager, "EX_LILY_WIDE_NEUTRALIZE")) >= 2 then
                 adjRooms = get_adjacent_rooms(shipManager.iShipId, roomAtMouse, true)
             else
                 adjRooms = get_adjacent_rooms(shipManager.iShipId, roomAtMouse, false)
@@ -729,20 +736,49 @@ script.on_internal_event(Defines.InternalEvents.ON_MOUSE_L_BUTTON_DOWN, function
 end)
 --]]
 
+local function clear_active_infusions(shipManager)
+    local crewLists = { shipManager.vCrewList }
+    local otherShipManager = Hyperspace.ships(1 - shipManager.iShipId)
+    if otherShipManager then
+        crewLists[2] = otherShipManager.vCrewList
+    end
+    for i = 1, #crewLists do
+        for crew in vter(crewLists[i]) do
+            ---@type Hyperspace.CrewMember
+            crew = crew
+            if crew.iShipId == shipManager.iShipId then
+                local infData = userdata_table(crew, "mods.lilyinno.infusionbay")
+                if infData and infData.infusionType then
+                    infData.infusionType = false
+                    infData.infusionTimer = false
+                    infData.animationLoop = false
+                    infData.animation = false
+                    infData.sicknessAmount = false
+                    Hyperspace.Sounds:PlaySoundMix("lily_infusion_wearoff_1", -1, false)
+                end
+            end
+        end
+    end
+end
+local playerHadInfbay = false
+
 script.on_internal_event(Defines.InternalEvents.SHIP_LOOP, function(shipManager)
-    if shipManager:HasSystem(Hyperspace.ShipSystem.NameToSystemId("lily_infusion_bay")) then
+    if mods.lilyinno.hasSystem(shipManager, SYS_INF) then
+        mods.lilyinno.profiler.enter("inf_ship_loop")
         local lily_infusion_bay_system = shipManager:GetSystem(Hyperspace.ShipSystem.NameToSystemId(
             "lily_infusion_bay"))
 
+        playerHadInfbay = true
 
+        local sys_inf_data = userdata_table(shipManager, "mods.lilyinno.infusionbay")
         if lily_infusion_bay_system:CompletelyDestroyed() then
             rechargeTimer[shipManager.iShipId] = 0
         end
 
-        if not userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions then
-            userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions = 0
+        if not sys_inf_data.storedInfusions then
+            sys_inf_data.storedInfusions = 0
         end
-        local storedInfusions = userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions
+        local storedInfusions = sys_inf_data.storedInfusions
 
 
         lily_infusion_bay_system.bBoostable = false
@@ -760,7 +796,7 @@ script.on_internal_event(Defines.InternalEvents.SHIP_LOOP, function(shipManager)
         local maxTotalInfusions = level2 * 2
 
         local dormantInfusions = get_taken_infusions_count(shipManager)
-        userdata_table(shipManager, "mods.lilyinno.infusionbay").dormantInfusions = dormantInfusions
+        sys_inf_data.dormantInfusions = dormantInfusions
 
         local maxStoredInfusions = maxTotalInfusions - dormantInfusions
 
@@ -808,9 +844,9 @@ script.on_internal_event(Defines.InternalEvents.SHIP_LOOP, function(shipManager)
             rechargeTimer[shipManager.iShipId] = math.max(0,
             math.min(1, rechargeTimer[shipManager.iShipId] + multiplier * Hyperspace.FPS.SpeedFactor / 16))
             if rechargeTimer[shipManager.iShipId] >= 1 then
-                
+
                 storedInfusions = storedInfusions + 1
-                userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions = storedInfusions
+                sys_inf_data.storedInfusions = storedInfusions
                 rechargeTimer[shipManager.iShipId] = 0
                 Hyperspace.Sounds:PlaySoundMix("lily_infusion_recharge_1", -1, false)
             end
@@ -818,13 +854,14 @@ script.on_internal_event(Defines.InternalEvents.SHIP_LOOP, function(shipManager)
             rechargeTimer[shipManager.iShipId] = 0
         end
 
-        userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions = storedInfusions
+        sys_inf_data.storedInfusions = storedInfusions
         local otherShipManager = Hyperspace.ships(1 - shipManager.iShipId)
         if otherShipManager and (otherShipManager.bDestroyed or otherShipManager.ship.hullIntegrity == 0) then
             for crew in vter(otherShipManager.vCrewList) do
                 ---@type Hyperspace.CrewMember
                 crew = crew
-                local type = userdata_table(crew, "mods.lilyinno.infusionbay").infusionType
+                local infData = userdata_table(crew, "mods.lilyinno.infusionbay")
+                local type = infData.infusionType
                 if crew.iShipId == shipManager.iShipId and type and (type == "phoenix" or type == "chaoticphoenix") then
                     --crew.health.first = 1
                     --print("!!!")
@@ -842,8 +879,13 @@ script.on_internal_event(Defines.InternalEvents.SHIP_LOOP, function(shipManager)
             Hyperspace.playerVariables["mods_lilyinno_infusionbay_" .. (shipManager.iShipId > 0.5 and "1" or "0")] =
             math.floor(storedInfusions + dormantInfusions) + 1
         end
+        mods.lilyinno.profiler.exit("inf_ship_loop")
     elseif shipManager.iShipId == 0 then
         Hyperspace.playerVariables.lily_infusion_bay = 0
+        if playerHadInfbay then
+            playerHadInfbay = false
+            clear_active_infusions(shipManager)
+        end
     end
 end)
 
@@ -854,21 +896,22 @@ phoenixBlacklist["eldritch_cat"] = true
 
 script.on_internal_event(Defines.InternalEvents.CREW_LOOP, function(crew)
     local shipManager = Hyperspace.ships(crew.iShipId)
-    if shipManager and shipManager:HasSystem(Hyperspace.ShipSystem.NameToSystemId("lily_infusion_bay")) then
-        local lily_infusion_bay_system = shipManager:GetSystem(Hyperspace.ShipSystem.NameToSystemId(
-            "lily_infusion_bay"))
-        if userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion == nil then
-            userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion = false
+    if shipManager and mods.lilyinno.hasSystem(shipManager, SYS_INF) then
+        mods.lilyinno.profiler.enter("inf_crew_loop")
+        local lily_infusion_bay_system = shipManager:GetSystem(SYS_INF)
+        local infData = userdata_table(crew, "mods.lilyinno.infusionbay")
+        if infData.hasDormantInfusion == nil then
+            infData.hasDormantInfusion = false
         end
 
 
         --phoenix infusion LILY_FORCE_RECALL
-        if userdata_table(crew, "mods.lilyinno.infusionbay").infusionType then
-            local type = userdata_table(crew, "mods.lilyinno.infusionbay").infusionType
+        if infData.infusionType then
+            local type = infData.infusionType
             if type == "phoenix" or type == "chaoticphoenix" and (not phoenixBlacklist[crew.species]) then
                 --local otherShipManager = Hyperspace.ships(1 - crew.iShipId)
                 ---@type Hyperspace.TimerHelper
-                local timer = userdata_table(crew, "mods.lilyinno.infusionbay").infusionTimer
+                local timer = infData.infusionTimer
                 local force = false
                 if timer.currTime + time_increment() >= timer.currGoal and type == "phoenix" then
                     force = true
@@ -910,27 +953,27 @@ script.on_internal_event(Defines.InternalEvents.CREW_LOOP, function(crew)
 
 
         if crew:IsCrew() and (not crew.bOutOfGame) then
-            if userdata_table(crew, "mods.lilyinno.infusionbay").infusionTimer then
-                userdata_table(crew, "mods.lilyinno.infusionbay").infusionTimer:Update()
-                if userdata_table(crew, "mods.lilyinno.infusionbay").infusionTimer:Done() then
-                    userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop = false
-                    if userdata_table(crew, "mods.lilyinno.infusionbay").infusionType and userdata_table(crew, "mods.lilyinno.infusionbay").infusionType ~= "sickness" then
+            if infData.infusionTimer then
+                infData.infusionTimer:Update()
+                if infData.infusionTimer:Done() then
+                    infData.animationLoop = false
+                    if infData.infusionType and infData.infusionType ~= "sickness" then
                         Hyperspace.Sounds:PlaySoundMix("lily_infusion_wearoff_1", -1, false)
-                        if userdata_table(crew, "mods.lilyinno.infusionbay").sicknessAmount then
+                        if infData.sicknessAmount then
                             local timer = Hyperspace.TimerHelper(false)
-                            timer:Start_Float(7 * userdata_table(crew, "mods.lilyinno.infusionbay").sicknessAmount)
+                            timer:Start_Float(7 * infData.sicknessAmount)
                             local animationLoop = Hyperspace.Animations:GetAnimation(
                                 "lily_infusion_sickness_debuff")
                             animationLoop.tracker:SetLoop(true, 0)
                             animationLoop:Start(false)
-                            userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop = animationLoop
-                            userdata_table(crew, "mods.lilyinno.infusionbay").infusionTimer = timer
-                            userdata_table(crew, "mods.lilyinno.infusionbay").infusionType = "sickness"
-                            userdata_table(crew, "mods.lilyinno.infusionbay").sicknessAmount = false
+                            infData.animationLoop = animationLoop
+                            infData.infusionTimer = timer
+                            infData.infusionType = "sickness"
+                            infData.sicknessAmount = false
                         end
-                    elseif userdata_table(crew, "mods.lilyinno.infusionbay").infusionType and userdata_table(crew, "mods.lilyinno.infusionbay").infusionType == "sickness" then
-                        userdata_table(crew, "mods.lilyinno.infusionbay").infusionType = false
-                        userdata_table(crew, "mods.lilyinno.infusionbay").infusionTimer = false
+                    elseif infData.infusionType and infData.infusionType == "sickness" then
+                        infData.infusionType = false
+                        infData.infusionTimer = false
                     end
                 end
             end
@@ -943,9 +986,9 @@ script.on_internal_event(Defines.InternalEvents.CREW_LOOP, function(crew)
             and cApp.world.space.projectiles:empty()
             and not shipManager.bJumping
         if inSafeEnviroment then
-            local type = userdata_table(crew, "mods.lilyinno.infusionbay").infusionType
+            local type = infData.infusionType
             ---@type Hyperspace.TimerHelper
-            local timer = userdata_table(crew, "mods.lilyinno.infusionbay").infusionTimer
+            local timer = infData.infusionTimer
             if type and type == "sickness" then
                 if timer then
                     timer.currTime = timer.currGoal
@@ -953,19 +996,19 @@ script.on_internal_event(Defines.InternalEvents.CREW_LOOP, function(crew)
             end
         end
 
-        
 
-        if shipManager:HasAugmentation("UPG_LILY_SICKNESS_RECOVERY") > 0 or shipManager:HasAugmentation("EX_LILY_SICKNESS_RECOVERY") > 0 then
-            if userdata_table(crew, "mods.lilyinno.infusionbay").infusionType then
+
+        if mods.lilyinno.hasAug(shipManager, "UPG_LILY_SICKNESS_RECOVERY") > 0 or mods.lilyinno.hasAug(shipManager, "EX_LILY_SICKNESS_RECOVERY") > 0 then
+            if infData.infusionType then
                 local mult = 0
                 if lily_infusion_bay_system:GetEffectivePower() > 0 then
                     mult = mult + 1
                     mult = mult + 0.75 * lily_infusion_bay_system:GetEffectivePower()
                 end
-                local type = userdata_table(crew, "mods.lilyinno.infusionbay").infusionType
+                local type = infData.infusionType
                 if crew.iRoomId == lily_infusion_bay_system.roomId and crew.currentShipId == shipManager.iShipId and type == "sickness" then
                     ---@type Hyperspace.TimerHelper
-                    local timer = userdata_table(crew, "mods.lilyinno.infusionbay").infusionTimer
+                    local timer = infData.infusionTimer
                     if timer then
                         timer.currTime = timer.currTime + (Hyperspace.FPS.SpeedFactor / 16) * mult
                     end
@@ -974,95 +1017,97 @@ script.on_internal_event(Defines.InternalEvents.CREW_LOOP, function(crew)
         end
 
 
-        if crew:IsCrew() and (not crew.bOutOfGame) and userdata_table(crew, "mods.lilyinno.infusionbay").animation then
-            if userdata_table(crew, "mods.lilyinno.infusionbay").animation:Done() then
-                userdata_table(crew, "mods.lilyinno.infusionbay").animation = false
+        if crew:IsCrew() and (not crew.bOutOfGame) and infData.animation then
+            if infData.animation:Done() then
+                infData.animation = false
             else
                 ---@type Hyperspace.Animation
-                local animation = userdata_table(crew, "mods.lilyinno.infusionbay").animation
+                local animation = infData.animation
                 --animation.position = Hyperspace.Pointf(crew.x, crew.y)
                 animation:Update()
             end
         end
-        if crew:IsCrew() and (not crew.bOutOfGame) and userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop then
+        if crew:IsCrew() and (not crew.bOutOfGame) and infData.animationLoop then
             ---@type Hyperspace.Animation
-            local animationLoop = userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop
+            local animationLoop = infData.animationLoop
             --animationLoop.position = Hyperspace.Pointf(crew.x, crew.y)
             animationLoop:Update()
         end
 
-        if crew:IsCrew() and (not crew.bOutOfGame) and crew.iRoomId == lily_infusion_bay_system.roomId and 
+        if crew:IsCrew() and (not crew.bOutOfGame) and crew.iRoomId == lily_infusion_bay_system.roomId and
             crew.currentShipId == crew.iShipId and
-            (shipManager.ship:GetSelectedRoomId(crew:GetFinalGoal().x, crew:GetFinalGoal().y, true) < 0 or 
+            (shipManager.ship:GetSelectedRoomId(crew:GetFinalGoal().x, crew:GetFinalGoal().y, true) < 0 or
             shipManager.ship:GetSelectedRoomId(crew:GetFinalGoal().x, crew:GetFinalGoal().y, true) == lily_infusion_bay_system.roomId) and
-            (not userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion) and
-            (not userdata_table(crew, "mods.lilyinno.infusionbay").infusionType) then
+            (not infData.hasDormantInfusion) and
+            (not infData.infusionType) then
 
-            if not userdata_table(crew, "mods.lilyinno.infusionbay").takeTimer then
+            if not infData.takeTimer then
                 local timer = Hyperspace.TimerHelper(false)
                 timer:Start_Float(1.0)
-                userdata_table(crew, "mods.lilyinno.infusionbay").takeTimer = timer
+                infData.takeTimer = timer
             end
-            if userdata_table(crew, "mods.lilyinno.infusionbay").takeTimer then
-                userdata_table(crew, "mods.lilyinno.infusionbay").takeTimer:Update()
+            if infData.takeTimer then
+                infData.takeTimer:Update()
             end
-            if userdata_table(crew, "mods.lilyinno.infusionbay").takeTimer and userdata_table(crew, "mods.lilyinno.infusionbay").takeTimer:Done() then
-                local stored = userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions or 0
+            local sys_inf_data = userdata_table(shipManager, "mods.lilyinno.infusionbay")
+            if infData.takeTimer and infData.takeTimer:Done() then
+                local stored = sys_inf_data.storedInfusions or 0
                 if stored > 0 then
                     stored = stored - 1
-                    userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion = true
-                    userdata_table(shipManager, "mods.lilyinno.infusionbay").storedInfusions = stored
+                    infData.hasDormantInfusion = true
+                    sys_inf_data.storedInfusions = stored
                     Hyperspace.Sounds:PlaySoundMix("lily_infusion_pickup_1", -1, false)
                     local animation = Hyperspace.Animations:GetAnimation("lily_infusion_acquired_effect")
                     --animation.position = Hyperspace.Pointf(crew.x, crew.y)
                     animation:Start(false)
                     animation.tracker:SetLoop(false, 0)
-                    userdata_table(crew, "mods.lilyinno.infusionbay").animation = animation
+                    infData.animation = animation
                     local animationLoop = Hyperspace.Animations:GetAnimation(
                         "lily_infusion_dormant_buff")
                     --animationLoop.position = Hyperspace.Pointf(crew.x, crew.y)
                     animationLoop.tracker:SetLoop(true, 0)
                     animationLoop:Start(false)
-                    userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop = animationLoop
-                    userdata_table(crew, "mods.lilyinno.infusionbay").takeTimer = false
+                    infData.animationLoop = animationLoop
+                    infData.takeTimer = false
                 else
                     ---@type Hyperspace.TimerHelper
-                    local timer = userdata_table(crew, "mods.lilyinno.infusionbay").takeTimer
+                    local timer = infData.takeTimer
                     timer.currTime = 0
                     timer:Start_Float(0.1)
                 end
 
             end
         else
-            if userdata_table(crew, "mods.lilyinno.infusionbay").takeTimer then
-                userdata_table(crew, "mods.lilyinno.infusionbay").takeTimer = false
+            if infData.takeTimer then
+                infData.takeTimer = false
             end
         end
 
 
+        mods.lilyinno.profiler.exit("inf_crew_loop")
     end
-
-
 end)
 
 
 script.on_render_event(Defines.RenderEvents.CREW_MEMBER_HEALTH, function(crew)
+    mods.lilyinno.profiler.enter("inf_render_health")
 local shipManager = Hyperspace.ships(crew.iShipId)
-    if shipManager and shipManager:HasSystem(Hyperspace.ShipSystem.NameToSystemId("lily_infusion_bay")) then
-        local lily_infusion_bay_system = shipManager:GetSystem(Hyperspace.ShipSystem.NameToSystemId(
-            "lily_infusion_bay"))
-        if userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion == nil then
-            userdata_table(crew, "mods.lilyinno.infusionbay").hasDormantInfusion = false
+    if shipManager and mods.lilyinno.hasSystem(shipManager, SYS_INF) then
+        local lily_infusion_bay_system = shipManager:GetSystem(SYS_INF)
+        local infData = userdata_table(crew, "mods.lilyinno.infusionbay")
+        if infData.hasDormantInfusion == nil then
+            infData.hasDormantInfusion = false
         end
         local position = crew:GetPosition()
         Graphics.CSurface.GL_PushMatrix()
         Graphics.CSurface.GL_Translate(position.x, position.y, 0)
-        if crew:IsCrew() and (not crew.bOutOfGame) and userdata_table(crew, "mods.lilyinno.infusionbay").animation then
-            if userdata_table(crew, "mods.lilyinno.infusionbay").animation:Done() then
-                userdata_table(crew, "mods.lilyinno.infusionbay").animation = false
+        if crew:IsCrew() and (not crew.bOutOfGame) and infData.animation then
+---@diagnostic disable-next-line: undefined-field
+            if infData.animation:Done() then
+                infData.animation = false
             else
                 ---@type Hyperspace.Animation
-                local animation = userdata_table(crew, "mods.lilyinno.infusionbay").animation
+                local animation = infData.animation
                 Graphics.CSurface.GL_Translate(-animation.info.frameWidth / 2, -animation.info.frameHeight / 2, 0)
                 --animation.position = Hyperspace.Pointf(crew.x, crew.y)
                 animation:OnRender(1, Graphics.GL_Color(1, 1, 1, 1), false)
@@ -1070,9 +1115,9 @@ local shipManager = Hyperspace.ships(crew.iShipId)
             end
         end
 
-        if crew:IsCrew() and (not crew.bOutOfGame) and userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop then
+        if crew:IsCrew() and (not crew.bOutOfGame) and infData.animationLoop then
             ---@type Hyperspace.Animation
-            local animationLoop = userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop
+            local animationLoop = infData.animationLoop
             Graphics.CSurface.GL_Translate(-animationLoop.info.frameWidth / 2, -animationLoop.info.frameHeight / 2, 0)
             --animationLoop.position = Hyperspace.Pointf(crew.x, crew.y)
             animationLoop:OnRender(1, Graphics.GL_Color(1, 1, 1, 1), false)
@@ -1080,12 +1125,12 @@ local shipManager = Hyperspace.ships(crew.iShipId)
         end
         Graphics.CSurface.GL_PopMatrix()
     end
-
+    mods.lilyinno.profiler.exit("inf_render_health")
 end, function() end)
 
 
 
-mods.multiverse.systemIcons[Hyperspace.ShipSystem.NameToSystemId("lily_infusion_bay")] = mods.multiverse
+mods.multiverse.systemIcons[SYS_INF] = mods.multiverse
     .register_system_icon("lily_infusion_bay")
 
 
@@ -1098,41 +1143,45 @@ mods.multiverse.systemIcons[Hyperspace.ShipSystem.NameToSystemId("lily_infusion_
 ---@param sickness integer 1 - 7s, 2 - 14s, 3 - 21s
 ---@param animationName string
 local function setInfusionData(crew, name, sickness, animationName)
-    userdata_table(crew, "mods.lilyinno.infusionbay").infusionType = name
-    userdata_table(crew, "mods.lilyinno.infusionbay").sicknessAmount = math.max(sickness, 0)
+    local infData = userdata_table(crew, "mods.lilyinno.infusionbay")
+    infData.infusionType = name
+    infData.sicknessAmount = math.max(sickness, 0)
     local timer = Hyperspace.TimerHelper(false)
     timer:Start_Float(15)
-    userdata_table(crew, "mods.lilyinno.infusionbay").infusionTimer = timer
+    infData.infusionTimer = timer
     local animationLoop = Hyperspace.Animations:GetAnimation(animationName)
     animationLoop.tracker:SetLoop(true, 0)
     animationLoop:Start(false)
-    userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop = animationLoop
+    infData.animationLoop = animationLoop
 end
 
 ---@param crew Hyperspace.CrewMember
 ---@param amount integer 1 - 7s, 2 - 14s, 3 - 21s
 local function applySickness(crew, amount)
-    userdata_table(crew, "mods.lilyinno.infusionbay").infusionType = "sickness"
-    userdata_table(crew, "mods.lilyinno.infusionbay").sicknessAmount = math.max(amount, 0)
+    local infData = userdata_table(crew, "mods.lilyinno.infusionbay")
+    infData.infusionType = "sickness"
+    infData.sicknessAmount = math.max(amount, 0)
     local timer = Hyperspace.TimerHelper(false)
     timer:Start_Float(amount * 7)
-    userdata_table(crew, "mods.lilyinno.infusionbay").infusionTimer = timer
+    infData.infusionTimer = timer
     local animationLoop = Hyperspace.Animations:GetAnimation("lily_infusion_sickness_debuff")
     animationLoop.tracker:SetLoop(true, 0)
     animationLoop:Start(false)
-    userdata_table(crew, "mods.lilyinno.infusionbay").animationLoop = animationLoop
+    infData.animationLoop = animationLoop
 end
 
 
 ---@diagnostic disable-next-line: undefined-field
 script.on_internal_event(Defines.InternalEvents.CALCULATE_STAT_POST, function(crew, stat, def, amount, value)
+    mods.lilyinno.profiler.enter("inf_calc_stat")
     ---@type Hyperspace.CrewMember
     crew = crew
     ---@type Hyperspace.CrewStat
     stat = stat
+    local infData = userdata_table(crew, "mods.lilyinno.infusionbay")
 
-    if userdata_table(crew, "mods.lilyinno.infusionbay").infusionType then
-        local type = userdata_table(crew, "mods.lilyinno.infusionbay").infusionType
+    if infData.infusionType then
+        local type = infData.infusionType
         if type == "sickness" then
             if stat == Hyperspace.CrewStat.MOVE_SPEED_MULTIPLIER then
                 amount = amount * 0.85
@@ -1159,7 +1208,7 @@ script.on_internal_event(Defines.InternalEvents.CALCULATE_STAT_POST, function(cr
             end
         elseif type == "combatstimulant" then
             ---@type Hyperspace.TimerHelper
-            local timer = userdata_table(crew, "mods.lilyinno.infusionbay").infusionTimer
+            local timer = infData.infusionTimer
             local mult = 1.5
             if timer.currTime > 5 then
                 mult = 1.25
@@ -1299,9 +1348,7 @@ script.on_internal_event(Defines.InternalEvents.CALCULATE_STAT_POST, function(cr
 
     end
 
-
-
-    
+    mods.lilyinno.profiler.exit("inf_calc_stat")
     return Defines.Chain.CONTINUE, amount, value
 end)
 
@@ -1387,18 +1434,18 @@ local function activateOverloaded(crew)
     anim.position = Hyperspace.Pointf(crew.x - anim.info.frameWidth / 2, crew.y - anim.info.frameHeight / 2)
     anim:Start(false)
     table.insert(extraAnimations, {anim = anim, id = crew.currentShipId})
-    
+
 end
 functions["overloaded"] = activateOverloaded
 
-local chaoticlist = { 
-    "chaoticreconstitution", 
-    "chaoticcombatstimulant", 
-    "chaoticgaseous", 
-    "chaoticoverloaded", 
-    "chaoticfireborne", 
-    "chaoticexplosive", 
-    "chaoticphoenix", 
+local chaoticlist = {
+    "chaoticreconstitution",
+    "chaoticcombatstimulant",
+    "chaoticgaseous",
+    "chaoticoverloaded",
+    "chaoticfireborne",
+    "chaoticexplosive",
+    "chaoticphoenix",
     "chaoticreconstitution",
     "chaoticcombatstimulant",
     "chaoticgaseous",
@@ -1415,7 +1462,7 @@ local function activateChaotic(crew)
     local currentShipManager = Hyperspace.ships(crew.currentShipId)
     local buff = chaoticlist[math.random(#chaoticlist)]
 
-    if buff == "chaoticoverloaded" then 
+    if buff == "chaoticoverloaded" then
         applySickness(crew, 1)
         local onEnemyShip = crew.iShipId ~= crew.currentShipId
         local room = crew.iRoomId
@@ -1434,7 +1481,7 @@ local function activateChaotic(crew)
             local sys = currentShipManager:GetSystemInRoom(crew.iRoomId)
             if sys then
                 for i = 1, 2, 1 do
-                    
+
                     if sys:GetEffectivePower() < sys.originalPower then
                         sys:ForceIncreasePower(1)
                     end
@@ -1497,7 +1544,7 @@ local function activateChaotic(crew)
         siren2.extend.deathTimer:Start(60)
         Hyperspace.Sounds:PlaySoundMix("hc_spawn_1", -1, false)
     else
-        
+
         setInfusionData(crew, buff, 1, "lily_" .. buff .. "_buff")
     end
 
@@ -1523,10 +1570,9 @@ local function activateExplosive(crew)
     local onEnemyShip = crew.iShipId ~= crew.currentShipId
     local room = crew.iRoomId
     for cr in vter(currentShipManager.vCrewList) do
-        ---@type Hyperspace.CrewMember
-        cr = cr
+        ---@cast cr Hyperspace.CrewMember
         if cr.iRoomId == crew.iRoomId and cr.iShipId ~= crew.iShipId then
-            cr:ApplyDamage(-15)
+            cr:DirectModifyHealth(-15)
         end
     end
     local dmg = Hyperspace.Damage()
@@ -1551,3 +1597,24 @@ local function activatePhoenix(crew)
     setInfusionData(crew, "phoenix", 2, "lily_phoenix_buff")
 end
 functions["phoenix"] = activatePhoenix
+
+local lastKeyDown = nil
+script.on_internal_event(Defines.InternalEvents.SYSTEM_BOX_KEY_DOWN, function(systemBox, key, shift)
+    if Hyperspace.metaVariables.lily_infusion_bay_hotkey_enabled == 0 and ((not lastKeyDown) or lastKeyDown ~= key) and is_lily_infusion_bay(systemBox) then
+        lastKeyDown = key
+        --print("press key:"..key.." shift:"..tostring(shift))
+        local shipManager = Hyperspace.ships.player
+        if not mods.lilyinno.hasSystem(Hyperspace.ships.player, SYS_INF) then return end
+        if key == 100 and shift then
+            local infsys = shipManager:GetSystem(SYS_INF)
+            infsys:DecreasePower(true)
+        elseif key == 100 then
+            local infsys = shipManager:GetSystem(SYS_INF)
+            infsys:IncreasePower(1, false)
+        end
+    end
+end)
+
+script.on_internal_event(Defines.InternalEvents.ON_KEY_UP, function(key)
+    lastKeyDown = nil
+end)

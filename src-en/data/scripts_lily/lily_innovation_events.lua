@@ -1,4 +1,6 @@
 local vter = mods.multiverse.vter
+local SYS_ECM = Hyperspace.ShipSystem.NameToSystemId("lily_ecm_suite")
+local SYS_INF = Hyperspace.ShipSystem.NameToSystemId("lily_infusion_bay")
 local string_starts = mods.multiverse.string_starts
 local screen_fade = mods.multiverse.screen_fade
 local screen_shake = mods.multiverse.screen_shake
@@ -10,10 +12,10 @@ script.on_internal_event(Defines.InternalEvents.HAS_EQUIPMENT, function (shipMan
 
     if equipment == "LILY_ECM_ASB_SCRAMBLER_ACTIVATE" then
         value = 0
-        --local haseq = shipManager:HasAugmentation("LILY_ASB_SCRAMBLER") or
-        --    shipManager:HasAugmentation("AUG_LILY_ULTRA_ECM") or shipManager:HasAugmentation("EX_LILY_ECM_ASB_SCRAMBLER") or
-        --shipManager:HasAugmentation("UPG_LILY_ECM_ASB_SCRAMBLER")
-        if shipManager:HasSystem(Hyperspace.ShipSystem.NameToSystemId("lily_ecm_suite")) and shipManager:HasEquipment("LILY_ECM_ASB_SCRAMBLER") > 0 then
+        --local haseq = mods.lilyinno.hasAug(shipManager, "LILY_ASB_SCRAMBLER") or
+        --    mods.lilyinno.hasAug(shipManager, "AUG_LILY_ULTRA_ECM") or mods.lilyinno.hasAug(shipManager, "EX_LILY_ECM_ASB_SCRAMBLER") or
+        --mods.lilyinno.hasAug(shipManager, "UPG_LILY_ECM_ASB_SCRAMBLER")
+        if mods.lilyinno.hasSystem(shipManager, SYS_ECM) and mods.lilyinno.hasEquip(shipManager, "LILY_ECM_ASB_SCRAMBLER") > 0 then
             if Hyperspace.App.world.space and (Hyperspace.App.world.space.bPDS or (Hyperspace.playerVariables and Hyperspace.playerVariables["mods_lilyinno_ecmsuite_asb_disabled"] > 0)) then
                 value = 1
             end
@@ -65,7 +67,7 @@ script.on_internal_event(Defines.InternalEvents.PRE_CREATE_CHOICEBOX, function(e
                 req.max_level = choice.requirement.max_level
                 event:AddChoice(ev, txt, req, choice.hiddenReward)
             end
-            if choice.requirement.object == "MAGNET_ARM" and shipManager:HasEquipment("MAGNET_ARM") < 1 then
+            if choice.requirement.object == "MAGNET_ARM" and mods.lilyinno.hasEquip(shipManager, "MAGNET_ARM") < 1 then
                 --print("arm")
                 --local spaceManager = Hyperspace.App.world.space
                 --print("pds", spaceManager.bPDS and "true" or "false")
@@ -75,7 +77,7 @@ script.on_internal_event(Defines.InternalEvents.PRE_CREATE_CHOICEBOX, function(e
                     --local map = Hyperspace.App.world.starMap
                     --local worldLevel = map and map.worldLevel or 1
                     --ev = Hyperspace.Event:CreateEvent(ev.eventName, worldLevel, true)
-                    
+
                     ---@type Hyperspace.LocationEvent
                     ev = mods.lilyinno.deepCopy(ev)
                     if ev.text then
@@ -116,7 +118,7 @@ script.on_internal_event(Defines.InternalEvents.PRE_CREATE_CHOICEBOX, function(e
         print("check")
         local spaceManager = Hyperspace.App.world.space
         print("pds", spaceManager.bPDS and "true" or "false")
-        print(shipManager:HasEquipment("LILY_ECM_ASB_SCRAMBLER") and "true" or "false")
+        print(mods.lilyinno.hasEquip(shipManager, "LILY_ECM_ASB_SCRAMBLER") and "true" or "false")
         if spaceManager and spaceManager.bPDS then
             local txt = Hyperspace.Text:GetText("lily_eventtext_ecm_asb_retarget")
             local ev = Hyperspace.Event:CreateEvent("COMBAT_CHECK_LILY_ECM_ASB_RETARGET", 1, true)

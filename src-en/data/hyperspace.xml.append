@@ -3,6 +3,7 @@
 <version>^1.20.0</version>
 
 <mod:findLike type="scripts">
+	<mod-append:script>data/scripts_lily/lily_profiling_harness.lua</mod-append:script>
 	<mod-append:script>data/scripts_lily/lily_innovation_init.lua</mod-append:script>
     <mod-append:script>data/scripts_lily/lily_ablative_armor.lua</mod-append:script>
 	<mod-append:script>data/scripts_lily/lily_targeting_core.lua</mod-append:script>
@@ -11,6 +12,8 @@
 	<mod-append:script>data/scripts_lily/lily_infusion_bay.lua</mod-append:script>
 	<mod-append:script>data/scripts_lily/lily_system_bracers.lua</mod-append:script>
 	<mod-append:script>data/scripts_lily/lily_fiber_liner.lua</mod-append:script>
+	<mod-append:script>data/scripts_lily/lily_aux_reactor.lua</mod-append:script>
+	<mod-append:script>data/scripts_lily/lily_aux_reactor_audio.lua</mod-append:script>
 	<mod-append:script>data/scripts_lily/lily_innovation_augments.lua</mod-append:script>
 	<mod-append:script>data/scripts_lily/lily_innovation_events.lua</mod-append:script>
 	<mod-append:script>data/scripts_lily/lily_extra_slots.lua</mod-append:script>
@@ -73,6 +76,7 @@
 	<mod-append:customSystem id="lily_ecm_suite" mannable="false"/>
 	<mod-append:customSystem id="lily_system_bracers" subSystem="true" mannable="false"/>
 	<mod-append:customSystem id="lily_fiber_liner" subSystem="true" mannable="false"/>
+	<mod-append:customSystem id="lily_aux_reactor" subSystem="false" mannable="false"/>
 
 	<mod-append:exclusivityGroup>
 		<lily_targeting_core/>
@@ -80,6 +84,9 @@
 	<mod-append:exclusivityGroup>
 		<lily_system_bracers/>
 		<lily_fiber_liner/>
+	</mod-append:exclusivityGroup>
+	<mod-append:exclusivityGroup>
+		<lily_aux_reactor/>
 	</mod-append:exclusivityGroup>
 
 	<mod:findWithChildLike type="exclusivityGroup" child-type="shields">
@@ -96,6 +103,7 @@
 	</mod:findWithChildLike>
 
 	<mod:findLike type="systemPositions">
+		<mod-append:lily_aux_reactor position="-1"/>
 		<mod-append:lily_ablative_armor position="0"/>
 		<mod-append:lily_shock_neutralizer staticOffset="123"/>
 		<mod-append:lily_infusion_bay position="3"/>
@@ -105,7 +113,7 @@
 
 	<mod-append:systemPositions subSystemOffset="1015"> 
 
-
+		<lily_aux_reactor position="-1"/>
         <shields position="0"/>
 		<lily_ablative_armor position="0"/>
         <engines position="1"/>
@@ -252,7 +260,101 @@
 			</statBoost>
 		</statBoosts>
 	</aug>
+	<aug name="BOON_LILY_AUX_REACTOR">
+		<statBoosts>
+			<statBoost name="trueHealAmount">
+				<boostType>FLAT</boostType>
+				<shipTarget>ORIGINAL_SHIP</shipTarget>
+				<crewTarget>ENEMIES</crewTarget>
+				<droneTarget>CREW</droneTarget>
+				<amount>-1</amount>
+				<priority>0</priority>
+			</statBoost>
+			<statBoost name="trueHealAmount">
+				<boostType>FLAT</boostType>
+				<shipTarget>ORIGINAL_SHIP</shipTarget>
+				<crewTarget>ENEMIES</crewTarget>
+				<droneTarget>CREW</droneTarget>
+				<amount>-4</amount>
+				<priority>0</priority>
+				<systemRoomTarget>ALL</systemRoomTarget>
+				<systemList>
+					<lily_aux_reactor/>
+				</systemList>
+			</statBoost>
+			<statBoost name="trueHealAmount">
+				<boostType>FLAT</boostType>
+				<shipTarget>ORIGINAL_SHIP</shipTarget>
+				<crewTarget>ALL</crewTarget>
+				<droneTarget>DRONES</droneTarget>
+				<amount>-0.1</amount>
+				<priority>0</priority>
+			</statBoost>
+			<statBoost name="trueHealAmount">
+				<boostType>FLAT</boostType>
+				<shipTarget>ORIGINAL_SHIP</shipTarget>
+				<crewTarget>ALL</crewTarget>
+				<droneTarget>DRONES</droneTarget>
+				<amount>-0.4</amount>
+				<priority>0</priority>
+				<systemRoomTarget>ALL</systemRoomTarget>
+				<systemList>
+					<lily_aux_reactor/>
+				</systemList>
+			</statBoost>
+		</statBoosts>
+	</aug>
 
+
+	<aug name="UPG_LILY_REACTOR_CASING">
+		<statBoosts>
+			<statBoost name="sabotageSpeedMultiplier">
+				<boostType>MULT</boostType>
+				<shipTarget>ORIGINAL_SHIP</shipTarget>
+				<crewTarget>ALL</crewTarget>
+				<droneTarget>ALL</droneTarget>
+				<amount>0.5</amount>
+				<priority>0</priority>
+				<systemRoomTarget>ALL</systemRoomTarget>
+				<systemList>
+					<lily_aux_reactor/>
+				</systemList>
+			</statBoost>
+		</statBoosts>
+	</aug>
+	<aug name="EX_LILY_REACTOR_CASING">
+		<function name="UPG_LILY_REACTOR_CASING" value="1" useForReqs="true" warning="false"/>
+		<statBoosts>
+			<statBoost name="sabotageSpeedMultiplier">
+				<boostType>MULT</boostType>
+				<shipTarget>ORIGINAL_SHIP</shipTarget>
+				<crewTarget>ALL</crewTarget>
+				<droneTarget>ALL</droneTarget>
+				<amount>0.5</amount>
+				<priority>0</priority>
+				<systemRoomTarget>ALL</systemRoomTarget>
+				<systemList>
+					<lily_aux_reactor/>
+				</systemList>
+			</statBoost>
+		</statBoosts>
+	</aug>
+	<aug name="UPG_LILY_REACTOR_CONTAINMENT"/>
+	<aug name="EX_LILY_REACTOR_CONTAINMENT">
+		<function name="UPG_LILY_REACTOR_CONTAINMENT" value="1" useForReqs="true" warning="false"/>
+	</aug>
+	<aug name="UPG_LILY_REACTOR_AETHER"/>
+	<aug name="EX_LILY_REACTOR_AETHER">
+		<function name="UPG_LILY_REACTOR_AETHER" value="1" useForReqs="true" warning="false"/>
+	</aug>
+	<aug name="UPG_LILY_REACTOR_ABILITIES"/>
+	<aug name="EX_LILY_REACTOR_ABILITIES">
+		<function name="UPG_LILY_REACTOR_ABILITIES" value="1" useForReqs="true" warning="false"/>
+	</aug>
+	<aug name="UPG_LILY_REACTOR_HEATSINKS"/>
+	<aug name="EX_LILY_REACTOR_HEATSINKS">
+		<function name="UPG_LILY_REACTOR_HEATSINKS" value="1" useForReqs="true" warning="false"/>
+	</aug>
 
 	<aug name="UPG_LILY_POLISHED_ARMOR"/>
 	<aug name="EX_LILY_POLISHED_ARMOR">
@@ -1339,7 +1441,7 @@
 				<boostType>MULT</boostType>
 				<shipTarget>ORIGINAL_SHIP</shipTarget>
 				<crewTarget>ALLIES</crewTarget>
-				<droneTarget>ALLIES</droneTarget>
+				<droneTarget>ALL</droneTarget>
 				<amount>0.5</amount>
 				<priority>0</priority>
 				<systemRoomTarget>ALL</systemRoomTarget>
@@ -1499,6 +1601,9 @@
 	<aug name="UPG_LILY_SENSORS_MAPWIDE"/>
 	<aug name="EX_LILY_SENSORS_MAPWIDE"/>
 
+	<aug name="UPG_LILY_SENSORS_EARLYWARNING"/>
+	<aug name="EX_LILY_SENSORS_EARLYWARNING"/>
+
 	<aug name="UPG_LILY_SECTOR_SCANNER">
 		<function name="SECTOR_SCANNER" value="7"/>
 	</aug>
@@ -1597,6 +1702,7 @@
 		<mod-append:name>prof_e_boon_lily_ecm_suite</mod-append:name>
 		<mod-append:name>prof_e_boon_lily_system_bracers</mod-append:name>
 		<mod-append:name>prof_e_boon_lily_fiber_liner</mod-append:name>
+		<mod-append:name>prof_e_boon_lily_aux_reactpr</mod-append:name>
 	</mod:findName>
 	<mod:findName name="ALL_BOON">
 		<mod-append:name>prof_e_boon_lily_ablative_armor</mod-append:name>
@@ -1606,6 +1712,7 @@
 		<mod-append:name>prof_e_boon_lily_ecm_suite</mod-append:name>
 		<mod-append:name>prof_e_boon_lily_system_bracers</mod-append:name>
 		<mod-append:name>prof_e_boon_lily_fiber_liner</mod-append:name>
+		<mod-append:name>prof_e_boon_lily_aux_reactor</mod-append:name>
 	</mod:findName>
 
 
@@ -1717,6 +1824,9 @@
 <metaVariable name="prof_e_boon_lily_fiber_liner" op="set" val="0"/>
 <variable name="ach_boon_lily_fiber_liner" op="set" val="0"/>
 
+<metaVariable name="prof_e_boon_lily_aux_reactor" op="set" val="0"/>
+<variable name="ach_boon_lily_aux_reactor" op="set" val="0"/>
+
 
 
 
@@ -1789,6 +1899,14 @@
 				<description>Show an upgraded Fiber Liner Subystem to Corby. While in effect; Your crew takes x0.85 damage from all sources.</description>
 				<header>Grant Received</header>
 				<icon>boons/ach_boon_lily_fiber_liner</icon>
+				<multiDifficulty>false</multiDifficulty>
+			</achievement>
+			<achievement name="ACH_BOON_LILY_AUX_REACTOR">
+				<name>Grant of Irradiation</name>
+				<secretDescription>Receive the Grant of Irradiation from Corby.</secretDescription>
+				<description>Show an upgraded Aux. Compact Reactor to Corby. While in effect; enemy crew aboard your ship take 1 damage a second, and extra 4 a second in the reactor room. Enemy drones only take x0.1.</description>
+				<header>Grant Received</header>
+				<icon>boons/ach_boon_lily_aux_reactor</icon>
 				<multiDifficulty>false</multiDifficulty>
 			</achievement>
 		</section>

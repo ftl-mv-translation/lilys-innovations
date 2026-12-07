@@ -70,6 +70,26 @@ When the enemy is cloaked, the bonus accuracy provided by the system is doubled,
 </systemBlueprint>
 
 
+<systemBlueprint name="lily_aux_reactor">
+    <type>battery</type>
+    <title>Aux. Compact Reactor</title>
+    <desc>An extra reactor installed to supplement the main one, powerful but less stable. Produces power from a water, heat and fission cycle. 4 output cables route power to ship systems. Heat zones: Stall (blue), Heating (yellow), Nominal (green), Warning (orange), Danger (red), Meltdown (black). Radiation hazard when damaged. Melts down at extreme heat. Must be fully repaired to restart after meltdown.</desc>
+    <startPower>2</startPower>
+    <maxPower>8</maxPower>
+    <rarity>2</rarity>
+    <upgradeCost>
+        <level>25</level>
+        <level>30</level>
+        <level>35</level>
+        <level>40</level>
+        <level>50</level>
+        <level>60</level>
+        <level>70</level>
+    </upgradeCost>
+    <cost>80</cost>
+</systemBlueprint>
+
+
 <systemBlueprint name="lily_infusion_bay">
     <type>medbay</type>
     <title>Infusion Bay</title>
@@ -82,7 +102,7 @@ When the enemy is cloaked, the bonus accuracy provided by the system is doubled,
         <level>55</level>
         <level>200</level>
     </upgradeCost>
-    <cost>55</cost>
+    <cost>45</cost>
 </systemBlueprint>
 
 <systemBlueprint name="lily_ecm_suite">
@@ -275,6 +295,91 @@ When the enemy is cloaked, the bonus accuracy provided by the system is doubled,
     <cost>10</cost>
     <rarity>0</rarity>
     <stackable>true</stackable>
+</augBlueprint>
+
+<augBlueprint name="UPG_LILY_REACTOR_CASING">
+    <title>Reinforced Casing</title>
+    <desc>YOU SHOULD NEVER SEE THIS</desc>
+    <cost>0</cost>
+    <rarity>0</rarity>
+    <stackable>false</stackable>
+</augBlueprint>
+<augBlueprint name="EX_LILY_REACTOR_CASING">
+    <title>Reinforced Casing [X]</title>
+    <desc>Provides the reactor with a 30% chance to shrug off system damage outright, softens the damage that does land, halves the stability lost when it is hit, and halves sabotage speed.
+    
+        [X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
+    <cost>40</cost>
+    <rarity>0</rarity>
+    <stackable>false</stackable>
+</augBlueprint>
+
+<augBlueprint name="UPG_LILY_REACTOR_CONTAINMENT">
+    <title>Containment Protocols</title>
+    <desc>YOU SHOULD NEVER SEE THIS</desc>
+    <cost>0</cost>
+    <rarity>0</rarity>
+    <stackable>false</stackable>
+</augBlueprint>
+<augBlueprint name="EX_LILY_REACTOR_CONTAINMENT">
+    <title>Containment Protocols [X]</title>
+    <desc>Reduces fire start chance in the reactor room by 60% and crew radiation damage by 50%.
+    
+        [X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
+    <cost>30</cost>
+    <rarity>0</rarity>
+    <stackable>false</stackable>
+</augBlueprint>
+
+<augBlueprint name="UPG_LILY_REACTOR_AETHER">
+    <title>Aether Control Rod</title>
+    <desc>YOU SHOULD NEVER SEE THIS</desc>
+    <cost>0</cost>
+    <rarity>0</rarity>
+    <stackable>false</stackable>
+</augBlueprint>
+<augBlueprint name="EX_LILY_REACTOR_AETHER">
+    <title>Aether Control Rod [X]</title>
+    <desc>Fits the reactor with an aether-forged control rod. The core regulates itself by temperature: heat dulls the reaction and cold sharpens it, so a rod setting settles at a temperature instead of at a rate, and a hot core will quieten itself rather than run away. A cold core is the sharp end, and a fast rod pull still spikes it - but a fast rod insertion now shuts the core down instead of spiking it, and the core cannot be driven past a dull roar no matter how far the rod is pulled. Requires aether tech.
+
+        [X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
+    <cost>60</cost>
+    <rarity>0</rarity>
+    <stackable>false</stackable>
+</augBlueprint>
+
+<augBlueprint name="UPG_LILY_REACTOR_ABILITIES">
+    <title>Reactor Abilities</title>
+    <desc>YOU SHOULD NEVER SEE THIS</desc>
+    <cost>0</cost>
+    <rarity>0</rarity>
+    <stackable>false</stackable>
+</augBlueprint>
+<augBlueprint name="EX_LILY_REACTOR_ABILITIES">
+    <title>Reactor Abilities [X]</title>
+    <desc>Unlocks the reactor's ability key and allows one ability to be installed and swapped. Available abilities: Water Dump, Radiation Vent, Surge and Nuke.
+
+        [X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
+    <cost>55</cost>
+    <rarity>0</rarity>
+    <stackable>false</stackable>
+</augBlueprint>
+
+<augBlueprint name="UPG_LILY_REACTOR_HEATSINKS">
+    <title>Extra Heatsinks</title>
+    <desc>YOU SHOULD NEVER SEE THIS</desc>
+    <cost>0</cost>
+    <rarity>0</rarity>
+    <stackable>false</stackable>
+</augBlueprint>
+<augBlueprint name="EX_LILY_REACTOR_HEATSINKS">
+    <title>Extra Heatsinks [X]</title>
+    <desc>Adds a heatsink bank to the reactor. A connected sink pulls heat out of the core, but saturates and conducts worse as it fills. Toggle it from the reactor panel.
+    
+        [X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
+    <cost>25</cost>
+    <rarity>0</rarity>
+    <stackable>false</stackable>
 </augBlueprint>
 
 <augBlueprint name="UPG_LILY_DOORS_FAILSAFE">
@@ -478,7 +583,7 @@ Incompatible with performance upgrades.
 </augBlueprint>
 <augBlueprint name="EX_LILY_VENGEANCE_ARMOR">
     <title>Vengeance Adapter [X]</title>
-    <desc>Allows effects that trigger on hull damage trigger on armor damage as well.
+    <desc>Allows effects that trigger on hull damage to trigger on armor damage as well.
     
 		[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
     <cost>20</cost>
@@ -512,7 +617,7 @@ Incompatible with performance upgrades.
 </augBlueprint>
 <augBlueprint name="EX_LILY_AETHER_ARMOR">
     <title>Aether Inf. Armor [X]</title>
-    <desc>Increases chance to resist armor and hull damage by 10% and allows Ablative Armor layers benefit from resist chance.
+    <desc>Increases chance to resist armor and hull damage by 10% and allows Ablative Armor layers to benefit from resist chance.
     
 		[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
     <cost>80</cost>
@@ -564,7 +669,7 @@ Incompatible with performance upgrades.
 </augBlueprint>
 <augBlueprint name="EX_LILY_WIDE_NEUTRALIZE">
     <title>Expanded Field [X]</title>
-    <desc>Shock Neutralizer also provide half of its bonus to rooms adjancent to target.
+    <desc>Shock Neutralizer also provides half of its bonus to rooms adjacent to the target.
     
 		[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
     <cost>60</cost>
@@ -784,10 +889,27 @@ Incompatible with performance upgrades.
 </augBlueprint>
 <augBlueprint name="EX_LILY_SECTOR_SCANNER">
     <title>Sector Scanner [X]</title>
-    <desc>Allows you to collect more information about sectors on you journey, revealing the exact names of all of them when making an inter-sector jump.
+    <desc>Allows you to collect more information about sectors on your journey, revealing the exact names of all of them when making an inter-sector jump.
     
 		[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
     <cost>20</cost>
+    <rarity>0</rarity>
+    <stackable>true</stackable>
+</augBlueprint>
+
+<augBlueprint name="UPG_LILY_SENSORS_EARLYWARNING">
+    <title>Early Warning System</title>
+    <desc>YOU SHOULD NEVER SEE THIS</desc>
+    <cost>0</cost>
+    <rarity>0</rarity>
+    <stackable>true</stackable>
+</augBlueprint>
+<augBlueprint name="EX_LILY_SENSORS_EARLYWARNING">
+    <title>Early Warning System [X]</title>
+    <desc>Displays indicators showing the direction from which incoming enemy projectiles will arrive before they reach your ship. Requires Sensors level 2.
+    
+		[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
+    <cost>40</cost>
     <rarity>0</rarity>
     <stackable>true</stackable>
 </augBlueprint>
@@ -818,7 +940,7 @@ Incompatible with performance upgrades.
 </augBlueprint>
 <augBlueprint name="EX_LILY_CLONEBAY_REGEN">
     <title>Backup Repair Protocols [X]</title>
-    <desc>Slowly repairs your clonebay system even with absence of crew.
+    <desc>Slowly repairs your clonebay system even in the absence of crew.
     
 		[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
     <cost>20</cost>
@@ -1029,7 +1151,7 @@ Incompatible with performance upgrades.
 </augBlueprint>
 <augBlueprint name="EX_LILY_ECM_SUPERCHARGE">
     <title>Supercharge Protocol [X]</title>
-    <desc>ECM gains an ability that temporary doubles its recharge speed, but prevents use of other abilities while it's active.
+    <desc>ECM gains an ability that temporarily doubles its recharge speed, but prevents use of other abilities while it's active.
     
 		[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
     <cost>40</cost>
@@ -1089,8 +1211,8 @@ Incompatible with performance upgrades.
 </augBlueprint>
 
 <augBlueprint name="AUG_LILY_ULTRA_ECM">
-    <title>Minkovsky Tensor Effector</title>
-    <desc>An advanced ECM module designed outside the base cluster that use relativistic effects to amplify the system disruption. While ECM system is powered, drones disruption abilities are always active. Additionally prevents enemy ASBs from hitting your ship, reduces enemy ion resistance by 50% and their weapon accuracy by 15%.</desc>
+    <title>Minkowski Tensor Effector</title>
+    <desc>An advanced ECM module designed outside the base cluster that uses relativistic effects to amplify the system disruption. While ECM system is powered, drone disruption abilities are always active. Additionally prevents enemy ASBs from hitting your ship, reduces enemy ion resistance by 50% and their weapon accuracy by 15%.</desc>
     <cost>40</cost>
     <rarity>0</rarity>
     <stackable>false</stackable>
@@ -1176,7 +1298,7 @@ Incompatible with performance upgrades.
 </augBlueprint>
 <augBlueprint name="EX_LILY_FIBER_REGEN">
     <title>Living Fibers [X]</title>
-    <desc>A special living fiber liner material is capable of feeding off power leaks on your ship, and regenerate itself naturally even in the absence of crew.
+    <desc>A special living fiber liner material is capable of feeding off power leaks on your ship, and regenerating itself naturally even in the absence of crew.
     
 		[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.</desc>
     <cost>80</cost>
@@ -1201,63 +1323,6 @@ Incompatible with performance upgrades.
     <rarity>0</rarity>
     <stackable>true</stackable>
 </augBlueprint>
-
-<!--
-    1) Aux. Compact Reactor:
-8 max lvls
-2 power per level, 3 on overdrive
-4 output cables - to link to systems
-Requires power - at least half max to run the pumps
-DeltaHeat = CurrentHeat * k - CoolingHeat - PumpToPowerHeat  
-k > 1 if online, k    < 1 if offline
-Bar colors: Blue: stalling, yellow: producing no power, green-nominal, orange - overdrive, red - danger, black - no return 
-If destroyed, will deal damage depending on current heat, max level and internal upgrades - worst case is 8 hull dmg and 8 sys + 8 pers dmg in 4 tile radius
-3 Buttons: Shutdown, Keep Nominal and Overdrive
-    Internal upgrades:
-- Reinforced casing - gives + sys dmg resist chance, reduces sabotage damage
-- Containment protocols: reduces chance of fire starting and damage to your crew
-- Cool running - allows reactor to output nominal power at lower temperature, but disables overdrive
-- Extra heatsinks - Adds an extra buffer for when things start to go beyond nominal
-
-    2) ECM Suite
-Replaces hacking
-Max 3 lvls
-Slowly grants charges to use on abilities, more charges and better cd with level
-Abilities - disrupt drones, disrupt missiles, disrupt targeted system (effects vary, but not as strong as hacking)
-    Internal upgrades:
--Targeting scrambler - makes enemies less likely to target vital systems, -5% to enemy accuracy
--Signal diluter - internal version of signal diluter
--Signal diluter mk2 - Makes ASBs always miss
--Hacking drone disruptor - Disrupting hacking also stuns hacking drone
--Ionic interference generator - regain charges 25% slower, but each enemy ion bar takes 6 seconds to dissipate
-
-    3) Dedicated targeting core
-Max 4 lvls + 1 when manning
-Targets a room (manually)
-(Will automatically try to target weapons or shields at batle start)
-Targeted room is always visible
-Changing room takes 10 seconds
-+5% Weapon accuracy when targeting this room
-Your drones are more likely to target this room
-    Internal upgrades:
- - Full spectrum targeting
-Gain extra +5% weapon accuracy per level if target is cloaked
-Weapons charge at +25% rate per level when cloaked
-At at least 3 power, tp works when target cloaked (If implementable)
-At at least 4 power, drones work when target cloaked (If implementable)
-
-- Spread pattern correction
-Flaks will gain limited ability to course correct if their point is outside the ship
-
-- Optimized weapon protocols - +5% Weapon speed per sys lvl
-
-- Crewmate uplink HUD - +10% damage and +20% sabotaga speed per level for allies in targeted room
-
-- Core overclock - Changing target only takes 2 seconds from 10
-- Parallel processing - bonus effects also affect rooms adjanced to target
-Core overclock and Parallel processing are mutually exclusive
-
--->
 
 
 
@@ -1313,6 +1378,15 @@ Core overclock and Parallel processing are mutually exclusive
     <stackable>false</stackable>
 </augBlueprint>
 
+<augBlueprint name="BOON_LILY_AUX_REACTOR">
+    <title>Aux. Reactor Grant</title>
+    <desc>YOU SHOULD NEVER SEE THIS</desc>
+    <cost>0</cost>
+    <rarity>0</rarity>
+    <stackable>false</stackable>
+</augBlueprint>
+
+
 <augBlueprint name="BOON_LILY_FIBER_LINER">
     <title>Fiber Liner Grant</title>
     <desc>YOU SHOULD NEVER SEE THIS</desc>
@@ -1334,6 +1408,31 @@ Core overclock and Parallel processing are mutually exclusive
 </mod:findName>
 
 
+
+<weaponBlueprint name="LILY_AUX_REACTOR_NUKE">
+    <type>MISSILES</type>
+    <flavorType>Physical Projectile Blast</flavorType>
+    <title>Ejected Core</title>
+    <short>Ejected Core</short>
+    <desc>The reactor core itself, still critical, on a ballistic arc.</desc>
+    <radius>20</radius>
+    <!-- no impact damage: the blast is applied from Lua as an area hit -->
+    <damage>0</damage>
+    <!-- +100 accuracy: a warhead that misses is a warhead wasted -->
+    <accuracyMod>100</accuracyMod>
+    <shots>1</shots>
+    <sp>999</sp>
+    <fireChance>0</fireChance>
+    <breachChance>0</breachChance>
+    <cooldown>1</cooldown>
+    <power>1</power>
+    <cost>0</cost>
+    <speed>60</speed>
+    <rarity>0</rarity>
+    <missiles>0</missiles>
+    <image>missile_3</image>
+    <weaponArt>shotgun_3</weaponArt>
+</weaponBlueprint>
 
 <weaponBlueprint name="LILY_REACTIVE_BLAST">
     <type>BURST</type>
@@ -1395,8 +1494,8 @@ Core overclock and Parallel processing are mutually exclusive
     <tooltip>000</tooltip>
     <radius>30</radius>
     <damage>1</damage>
-    <noPersDamage/>
-    <noSysDamage/>
+    <noPersDamage>true</noPersDamage>
+    <noSysDamage>true</noSysDamage>
     <spin>0</spin>
     <shots>1</shots>
     <sp>0</sp>
@@ -1418,13 +1517,13 @@ Core overclock and Parallel processing are mutually exclusive
     <iconImage>flak</iconImage>
 </weaponBlueprint>
 
-<mod:findLike type="shipBlueprint">
+<!--mod:findLike type="shipBlueprint">
     <mod:findLike type="systemList">
         <mod:findLike type="battery">
             <mod:setAttributes max="4"/>
         </mod:findLike>
     </mod:findLike>
-</mod:findLike>
+</mod:findLike-->
 
 
 </FTL>

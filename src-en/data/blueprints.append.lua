@@ -35,7 +35,14 @@ local function runSystemsAppend()
         if blueprint.name == "shipBlueprint" then
             local layoutString = blueprint.attrs.layout --find the layout so we can read the text file later
             local a = nil
-            pcall(function() a = mod.vfs.pkg:read("/data/" .. layoutString .. ".txt") end)
+            -- A failed read used to be swallowed, so a ship quietly got no
+            -- room or door data and the bug surfaced three steps downstream.
+            -- Name it instead: a layout that cannot be read is a broken ship.
+            local readOk, readErr = pcall(function() a = mod.vfs.pkg:read("/data/" .. layoutString .. ".txt") end)
+            if not readOk or not a then
+                print("[lilyinno] blueprints: layout text unavailable for "
+                      .. tostring(layoutString) .. " (" .. tostring(readErr) .. ")")
+            end
             if a then
                 local roomList = {}
                 for idx, x, y, w, h in string.gmatch(a, "ROOM%s+(%d+)%s+(%d+)%s+(%d+)%s+(%d+)%s+(%d+)") do
@@ -157,7 +164,11 @@ local function runSystemsAppend()
                     end
                     -- append new systems
                     --print("searching ship:"..shipName)
-                    for system, sysInfo in pairs(systemsToAppend) do
+                    local sysKeys = {}
+                    for k in pairs(systemsToAppend) do sysKeys[#sysKeys + 1] = k end
+                    table.sort(sysKeys)
+                    for _, system in ipairs(sysKeys) do
+                        local sysInfo = systemsToAppend[system]
                         local hasSystem = false
                         local targetRoom = nil
                         local targetRoomSlot = nil
@@ -416,8 +427,8 @@ systemsToAppend["lily_targeting_core"] = {
         { room_image = "room_lily_target_core_54", w = 2, h = 2, top = "01", bottom = "11", left = "00", right = "00", manning_slot = 1, manning_direction = "up" },
         { room_image = "room_lily_target_core_55", w = 2, h = 2, top = "00", bottom = "11", left = "10", right = "00", manning_slot = 0, manning_direction = "left" },
         { room_image = "room_lily_target_core_56", w = 2, h = 2, top = "00", bottom = "11", left = "00", right = "10", manning_slot = 1, manning_direction = "right" },
-        { room_image = "room_lily_target_core_57", w = 2, h = 2, top = "00", bottom = "00", left = "10", right = "11", manning_slot = 2, manning_direction = "left" },
-        { room_image = "room_lily_target_core_58", w = 2, h = 2, top = "00", bottom = "00", left = "01", right = "11", manning_slot = 0, manning_direction = "left" },
+        { room_image = "room_lily_target_core_57", w = 2, h = 2, top = "00", bottom = "00", left = "01", right = "11", manning_slot = 2, manning_direction = "left" },
+        { room_image = "room_lily_target_core_58", w = 2, h = 2, top = "00", bottom = "00", left = "10", right = "11", manning_slot = 0, manning_direction = "left" },
         { room_image = "room_lily_target_core_59", w = 2, h = 2, top = "00", bottom = "10", left = "00", right = "11", manning_slot = 2, manning_direction = "down" },
         { room_image = "room_lily_target_core_60", w = 2, h = 2, top = "10", bottom = "00", left = "01", right = "11", manning_slot = 0, manning_direction = "up" },
         { room_image = "room_lily_target_core_13", w = 2, h = 2, top = "11", bottom = "01", left = "00", right = "01", manning_slot = 0, manning_direction = "up" },
@@ -519,6 +530,29 @@ systemsToAppend["lily_ecm_suite"] = {
         { room_image = "room_lily_ecm_suite_35", w = 1, h = 1, top = "0",   bottom = "1",   left = "0",   right = "0" },
         { room_image = "room_lily_ecm_suite_36", w = 1, h = 1, top = "0",   bottom = "0",   left = "1",   right = "0" },
     }
+}
+
+systemsToAppend["lily_aux_reactor"] = {
+    attributes = { power = 2, start = "false" },
+    manning = false,
+    -- image_list = {
+    --     { room_image = "room_lily_aux_reactor", w = 2, h = 2, top = "00", bottom = "00", left = "00", right = "00" },
+    --     { room_image = "room_lily_aux_reactor_2", w = 2, h = 1, top = "00", bottom = "00", left = "0", right = "0" },
+    --     { room_image = "room_lily_aux_reactor_3", w = 1, h = 2, top = "0", bottom = "0", left = "00", right = "00" },
+    --     { room_image = "room_lily_aux_reactor_4", w = 1, h = 1, top = "0", bottom = "0", left = "0", right = "0" },
+    --     { room_image = "room_lily_aux_reactor_5", w = 2, h = 2, top = "00", bottom = "00", left = "00", right = "00" },
+    --     { room_image = "room_lily_aux_reactor_6", w = 2, h = 2, top = "00", bottom = "00", left = "00", right = "00" },
+    --     { room_image = "room_lily_aux_reactor_7", w = 2, h = 2, top = "00", bottom = "00", left = "00", right = "00" },
+    --     { room_image = "room_lily_aux_reactor_8", w = 2, h = 2, top = "00", bottom = "00", left = "00", right = "00" },
+    --     { room_image = "room_lily_aux_reactor_9", w = 2, h = 1, top = "00", bottom = "00", left = "0", right = "0" },
+    --     { room_image = "room_lily_aux_reactor_10", w = 2, h = 1, top = "00", bottom = "00", left = "0", right = "0" },
+    --     { room_image = "room_lily_aux_reactor_11", w = 1, h = 2, top = "0", bottom = "0", left = "00", right = "00" },
+    --     { room_image = "room_lily_aux_reactor_12", w = 1, h = 2, top = "0", bottom = "0", left = "00", right = "00" },
+    --     { room_image = "room_lily_aux_reactor_13", w = 1, h = 1, top = "0", bottom = "0", left = "0", right = "0" },
+    --     { room_image = "room_lily_aux_reactor_14", w = 1, h = 1, top = "0", bottom = "0", left = "0", right = "0" },
+    --     { room_image = "room_lily_aux_reactor_15", w = 1, h = 1, top = "0", bottom = "0", left = "0", right = "0" },
+    --     { room_image = "room_lily_aux_reactor_16", w = 1, h = 1, top = "0", bottom = "0", left = "0", right = "0" },
+    -- }
 }
 
 runSystemsAppend()
