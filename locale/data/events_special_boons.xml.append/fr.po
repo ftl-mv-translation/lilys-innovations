@@ -74,3 +74,13 @@ msgstr ""
 msgid ""
 "data/events_special_boons.xml.append$//event[@name=\"BOON_SELECT_LILY_FIBER_LINER\"]/choice/text"
 msgstr "Continuer..."
+
+#: src-en/data/events_special_boons.xml.append:73
+msgid ""
+"data/events_special_boons.xml.append$//event[@name=\"BOON_SELECT_LILY_AUX_REACTOR\"]/text"
+msgstr ""
+
+#: src-en/data/events_special_boons.xml.append:76
+msgid ""
+"data/events_special_boons.xml.append$//event[@name=\"BOON_SELECT_LILY_AUX_REACTOR\"]/choice/text"
+msgstr ""

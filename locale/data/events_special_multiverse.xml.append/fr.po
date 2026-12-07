@@ -130,3 +130,21 @@ msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
 "append:choice[7]/event/choice/text"
 msgstr "Continuer..."
+
+#: src-en/data/events_special_multiverse.xml.append:96
+msgid ""
+"data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
+"append:choice[8]/text"
+msgstr ""
+
+#: src-en/data/events_special_multiverse.xml.append:98
+msgid ""
+"data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
+"append:choice[8]/event/text"
+msgstr ""
+
+#: src-en/data/events_special_multiverse.xml.append:103
+msgid ""
+"data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
+"append:choice[8]/event/choice/text"
+msgstr ""

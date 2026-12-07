@@ -4,13 +4,6 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-07 16:10+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
-"Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
-"projects/lilys-innovations/datablueprintsxmlappend/zh_Hans/>\n"
-"Language: zh_Hans\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/blueprints.xml.append:12
 msgid ""
@@ -21,9 +14,7 @@ msgstr "烧蚀装甲"
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_ablative_armor\"]/desc"
 msgstr ""
-"为您的舰船提供一层装甲，能在船体受损前吸收伤害，并缓慢修复。更高级别可提供更"
-"多装甲值、更快的恢复速度以及对离子武器的抗性。其修复速度受维修部门的人员配备"
-"水平影响。"
+"为您的舰船提供一层装甲，能在船体受损前吸收伤害，并缓慢修复。更高级别可提供更多装甲值、更快的恢复速度以及对离子武器的抗性。其修复速度受维修部门的人员配备水平影响。"
 
 #: src-en/data/blueprints.xml.append:40
 msgid ""
@@ -34,11 +25,9 @@ msgstr "专用定位核心"
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_targeting_core\"]/desc"
 msgstr ""
-"锁定敌方舰船的舱室。被锁定的舱室更容易被无人机集火，其视野始终可见，且瞄准它"
-"们的射弹武器获得额外命中率。\n"
+"锁定敌方舰船的舱室。被锁定的舱室更容易被无人机集火，其视野始终可见，且瞄准它们的射弹武器获得额外命中率。\n"
 "每点“核心强度”提供+5%命中率，通过内部升级还可能产生其他效果。\n"
-"当敌人处于隐身状态时，该系统提供的额外命中率翻倍，武器充能速度为核心强度 * "
-"20%，并会生成一个全息影像来维持舱室视野。"
+"当敌人处于隐身状态时，该系统提供的额外命中率翻倍，武器充能速度为核心强度 * 20%，并会生成一个全息影像来维持舱室视野。"
 
 #: src-en/data/blueprints.xml.append:57
 msgid ""
@@ -49,1574 +38,1630 @@ msgstr "震荡中和器"
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_shock_neutralizer\"]/desc"
 msgstr ""
-"提高目标舱室的离子消散速率，既可帮助其从离子武器攻击中恢复，也能减少其系统的"
-"冷却时间。此外，在离子风暴中或靠近脉冲星时，还会为该舱室提供额外能量。"
+"提高目标舱室的离子消散速率，既可帮助其从离子武器攻击中恢复，也能减少其系统的冷却时间。此外，在离子风暴中或靠近脉冲星时，还会为该舱室提供额外能量。"
 
 #: src-en/data/blueprints.xml.append:75
+msgid ""
+"data/blueprints.xml.append$//systemBlueprint[@name=\"lily_aux_reactor\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:76
+msgid ""
+"data/blueprints.xml.append$//systemBlueprint[@name=\"lily_aux_reactor\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:95
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_infusion_bay\"]/title"
 msgstr "注射舱"
 
-#: src-en/data/blueprints.xml.append:76
+#: src-en/data/blueprints.xml.append:96
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_infusion_bay\"]/desc"
-msgstr ""
-"（随时间）自动生成注射剂。船员进入该舱室时，若有可用的注射剂，便会拾取并携带"
-"。船员携带的注射剂可在之后通过Ui界面主动激活。"
+msgstr "（随时间）自动生成注射剂。船员进入该舱室时，若有可用的注射剂，便会拾取并携带。船员携带的注射剂可在之后通过Ui界面主动激活。"
 
-#: src-en/data/blueprints.xml.append:90
+#: src-en/data/blueprints.xml.append:110
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_ecm_suite\"]/title"
 msgstr "ECM套件"
 
-#: src-en/data/blueprints.xml.append:91
+#: src-en/data/blueprints.xml.append:111
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_ecm_suite\"]/desc"
-msgstr ""
-"解锁一系列可主动激活的能力，用于干扰敌方无人机、弹体或舰船系统。对无人机尤其"
-"有效。"
+msgstr "解锁一系列可主动激活的能力，用于干扰敌方无人机、弹体或舰船系统。对无人机尤其有效。"
 
-#: src-en/data/blueprints.xml.append:104
+#: src-en/data/blueprints.xml.append:124
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_system_bracers\"]/title"
 msgstr "系统防护支架"
 
-#: src-en/data/blueprints.xml.append:105
+#: src-en/data/blueprints.xml.append:125
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_system_bracers\"]/desc"
-msgstr ""
-"被动保护你的舰船系统免受伤害，将系统受到的伤害引导至自身（只要其本身未被摧毁"
-"）。然而，相较于其他系统，它的修复速度仅为正常速度的一半。"
+msgstr "被动保护你的舰船系统免受伤害，将系统受到的伤害引导至自身（只要其本身未被摧毁）。然而，相较于其他系统，它的修复速度仅为正常速度的一半。"
 
-#: src-en/data/blueprints.xml.append:120
+#: src-en/data/blueprints.xml.append:140
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_fiber_liner\"]/title"
 msgstr "碳纤维内衬"
 
-#: src-en/data/blueprints.xml.append:121
+#: src-en/data/blueprints.xml.append:141
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_fiber_liner\"]/desc"
 msgstr ""
-"通过降低击中你舰船的弹体和光束对船员的伤害来保护船员，减免量取决于该系统等级"
-"。该系统有20%的几率，每吸收1点船员伤害，自身承受1点系统损伤。"
+"通过降低击中你舰船的弹体和光束对船员的伤害来保护船员，减免量取决于该系统等级。该系统有20%的几率，每吸收1点船员伤害，自身承受1点系统损伤。"
 
-#: src-en/data/blueprints.xml.append:136
+#: src-en/data/blueprints.xml.append:156
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_BRACERS\"]/title"
 msgstr "装甲加固强化"
 
-#: src-en/data/blueprints.xml.append:137
+#: src-en/data/blueprints.xml.append:157
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_BRACERS\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:143
+#: src-en/data/blueprints.xml.append:163
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_BRACERS\"]/title"
 msgstr "装甲加固强化。[X]"
 
-#: src-en/data/blueprints.xml.append:144
+#: src-en/data/blueprints.xml.append:164
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_BRACERS\"]/desc"
 msgstr ""
-"系统防护支架所在舱室的友方船员受到的所有伤害减半，且敌方船员对该系统的破坏速"
-"度降低一半。\n"
+"系统防护支架所在舱室的友方船员受到的所有伤害减半，且敌方船员对该系统的破坏速度降低一半。\n"
 "…\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:153
+#: src-en/data/blueprints.xml.append:173
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_DRONE_BOARDING_SMART\"]/title"
 msgstr "智能登舰部署系统"
 
-#: src-en/data/blueprints.xml.append:154
+#: src-en/data/blueprints.xml.append:174
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_DRONE_BOARDING_SMART\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:160
+#: src-en/data/blueprints.xml.append:180
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_DRONE_BOARDING_SMART\"]/title"
 msgstr "智能登舰部署系统[X]"
 
-#: src-en/data/blueprints.xml.append:161
+#: src-en/data/blueprints.xml.append:181
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_DRONE_BOARDING_SMART\"]/desc"
 msgstr ""
 "使你的登舰无人机优先降落于敌方的重要舱室。\n"
 "…\n"
-"[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中"
-"，内部升级选项下的舰载设备类别中免费内置化。"
+"[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:171
+#: src-en/data/blueprints.xml.append:191
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"CREW_OXYGEN\"]/title"
 msgstr "先进气循[X]"
 
-#: src-en/data/blueprints.xml.append:172
+#: src-en/data/blueprints.xml.append:192
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"CREW_OXYGEN\"]/desc"
 msgstr ""
-"氧气系统现优先保障我方船员，在有船员存在的舱室内，氧气补充速度提升80%。对敌方"
-"船员与火灾则产生相反效果，会抽干该区域氧气。此效果需系统供能方可生效，且效能"
-"随分配能量高低而变化。\n"
+"氧气系统现优先保障我方船员，在有船员存在的舱室内，氧气补充速度提升80%。对敌方船员与火灾则产生相反效果，会抽干该区域氧气。此效果需系统供能方可生效，且效能随分配能量高低而变化。\n"
 "\n"
-"[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中"
-"，内部升级选项下的舰载设备类别中免费内置化。"
+"[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:182
+#: src-en/data/blueprints.xml.append:202
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_CREW_OXYGEN\"]/title"
 msgstr "先进气循"
 
-#: src-en/data/blueprints.xml.append:183
+#: src-en/data/blueprints.xml.append:203
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_CREW_OXYGEN\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:190
+#: src-en/data/blueprints.xml.append:210
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_FLORAL\"]/title"
 msgstr "馨香花束"
 
-#: src-en/data/blueprints.xml.append:191
+#: src-en/data/blueprints.xml.append:211
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_FLORAL\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:198
+#: src-en/data/blueprints.xml.append:218
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_FACTORY\"]/title"
 msgstr "工业润滑剂"
 
-#: src-en/data/blueprints.xml.append:199
+#: src-en/data/blueprints.xml.append:219
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_FACTORY\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:206
+#: src-en/data/blueprints.xml.append:226
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_METAL\"]/title"
 msgstr "金属与火药"
 
-#: src-en/data/blueprints.xml.append:207
+#: src-en/data/blueprints.xml.append:227
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_METAL\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:214
+#: src-en/data/blueprints.xml.append:234
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_ARCTIC\"]/title"
 msgstr "北极风"
 
-#: src-en/data/blueprints.xml.append:215
+#: src-en/data/blueprints.xml.append:235
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_ARCTIC\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:222
+#: src-en/data/blueprints.xml.append:242
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_LAZULI\"]/title"
 msgstr "青金石"
 
-#: src-en/data/blueprints.xml.append:223
+#: src-en/data/blueprints.xml.append:243
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_LAZULI\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:230
+#: src-en/data/blueprints.xml.append:250
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_BATTERY\"]/title"
 msgstr "9伏电池"
 
-#: src-en/data/blueprints.xml.append:231
+#: src-en/data/blueprints.xml.append:251
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_BATTERY\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:238
+#: src-en/data/blueprints.xml.append:258
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_ALPHA\"]/title"
 msgstr "α-甲基苯乙胺"
 
-#: src-en/data/blueprints.xml.append:239
+#: src-en/data/blueprints.xml.append:259
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_ALPHA\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:247
+#: src-en/data/blueprints.xml.append:267
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_DOORS\"]/title"
 msgstr "舱门加固强化"
 
-#: src-en/data/blueprints.xml.append:248
+#: src-en/data/blueprints.xml.append:268
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_DOORS\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:254
+#: src-en/data/blueprints.xml.append:274
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_DOORS\"]/title"
 msgstr "舱门加固强化。 [X]"
 
-#: src-en/data/blueprints.xml.append:255
+#: src-en/data/blueprints.xml.append:275
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_DOORS\"]/desc"
 msgstr ""
 "舱门舱室的己方船员受到的所有伤害减半，且敌方船员破坏速度减半。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:264
+#: src-en/data/blueprints.xml.append:284
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_BACKUP\"]/title"
 msgstr "备用供氧系统"
 
-#: src-en/data/blueprints.xml.append:265
+#: src-en/data/blueprints.xml.append:285
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_BACKUP\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:271
+#: src-en/data/blueprints.xml.append:291
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_OXYGEN_BACKUP\"]/title"
 msgstr "备用供氧系统 [X]"
 
-#: src-en/data/blueprints.xml.append:272
+#: src-en/data/blueprints.xml.append:292
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_OXYGEN_BACKUP\"]/desc"
 msgstr ""
 "氧气系统即使在损坏或停用状态下，仍能在系统所在舱室提供微量氧气。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:281
+#: src-en/data/blueprints.xml.append:301
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CASING\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:302
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CASING\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:308
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CASING\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:309
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CASING\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:318
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CONTAINMENT\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:319
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CONTAINMENT\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:325
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CONTAINMENT\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:326
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CONTAINMENT\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:335
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_AETHER\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:336
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_AETHER\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:342
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_AETHER\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:343
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_AETHER\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:352
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_ABILITIES\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:353
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_ABILITIES\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:359
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_ABILITIES\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:360
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_ABILITIES\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:369
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_HEATSINKS\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:370
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_HEATSINKS\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:376
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_HEATSINKS\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:377
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_HEATSINKS\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:386
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_DOORS_FAILSAFE\"]/title"
 msgstr "舱门紧急锁定装置"
 
-#: src-en/data/blueprints.xml.append:282
+#: src-en/data/blueprints.xml.append:387
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_DOORS_FAILSAFE\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:288
+#: src-en/data/blueprints.xml.append:393
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_DOORS_FAILSAFE\"]/title"
 msgstr "舱门紧急锁定装置 [X]"
 
-#: src-en/data/blueprints.xml.append:289
+#: src-en/data/blueprints.xml.append:394
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_DOORS_FAILSAFE\"]/desc"
 msgstr ""
 "若舱门系统被摧毁或停用，所有舱门及气闸将自动关闭。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:298
+#: src-en/data/blueprints.xml.append:403
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SURGE_OVERDRIVE\"]/title"
 msgstr "能量超载系统"
 
-#: src-en/data/blueprints.xml.append:299
+#: src-en/data/blueprints.xml.append:404
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SURGE_OVERDRIVE\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:305
+#: src-en/data/blueprints.xml.append:410
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SURGE_OVERDRIVE\"]/title"
 msgstr "Bat. 能量超载系统 [X]"
 
-#: src-en/data/blueprints.xml.append:306
+#: src-en/data/blueprints.xml.append:411
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SURGE_OVERDRIVE\"]/desc"
 msgstr ""
-"当备用电池激活时，每级备用电池可提供：武器充能速度+10%、护盾充能速度+20%、闪"
-"避率+5%。\n"
+"当备用电池激活时，每级备用电池可提供：武器充能速度+10%、护盾充能速度+20%、闪避率+5%。\n"
 "与性能升级类配件不兼容。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:316
+#: src-en/data/blueprints.xml.append:421
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SOLAR_POWER\"]/title"
 msgstr "太阳能电池阵列"
 
-#: src-en/data/blueprints.xml.append:317
+#: src-en/data/blueprints.xml.append:422
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SOLAR_POWER\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:323
+#: src-en/data/blueprints.xml.append:428
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SOLAR_POWER\"]/title"
 msgstr "太阳能电池阵列 [X]"
 
-#: src-en/data/blueprints.xml.append:324
+#: src-en/data/blueprints.xml.append:429
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SOLAR_POWER\"]/desc"
 msgstr ""
 "当靠近恒星时，备用电池可被无限期激活。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:334
+#: src-en/data/blueprints.xml.append:439
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_PILOT_FOCUS\"]/title"
 msgstr "心智护盾"
 
-#: src-en/data/blueprints.xml.append:335
+#: src-en/data/blueprints.xml.append:440
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_PILOT_FOCUS\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:341
+#: src-en/data/blueprints.xml.append:446
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_PILOT_FOCUS\"]/title"
 msgstr "心智护盾 [X]"
 
-#: src-en/data/blueprints.xml.append:342
+#: src-en/data/blueprints.xml.append:447
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_PILOT_FOCUS\"]/desc"
 msgstr ""
 "位于驾驶舱内的船员将心灵精神控制与眩晕效果。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:352
+#: src-en/data/blueprints.xml.append:457
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_PILOT\"]/title"
 msgstr "集成神经链路网络（驾驶系统）"
 
-#: src-en/data/blueprints.xml.append:353
+#: src-en/data/blueprints.xml.append:458
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_PILOT\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:359
+#: src-en/data/blueprints.xml.append:464
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_PILOT\"]/title"
 msgstr "集成神经链路网络(驾驶系统) [X]"
 
-#: src-en/data/blueprints.xml.append:360
+#: src-en/data/blueprints.xml.append:465
 #, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_PILOT\"]/desc"
 msgstr ""
 "集成神经链路网络可在无船员状态下维持驾驶子系统的基础运作。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:369
+#: src-en/data/blueprints.xml.append:474
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_SENSORS\"]/title"
 msgstr "集成神经链路网络 (传感器)"
 
-#: src-en/data/blueprints.xml.append:370
+#: src-en/data/blueprints.xml.append:475
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_SENSORS\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:376
+#: src-en/data/blueprints.xml.append:481
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_SENSORS\"]/title"
 msgstr "集成神经链路网络 (传感器) [X]"
 
-#: src-en/data/blueprints.xml.append:377
+#: src-en/data/blueprints.xml.append:482
 #, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_SENSORS\"]/desc"
 msgstr ""
 "集成神经链路网络可在无船员状态下维持传感器子系统的基础运作。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:386
+#: src-en/data/blueprints.xml.append:491
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_DOORS\"]/title"
 msgstr "集成神经链路网络 (舱门系统)"
 
-#: src-en/data/blueprints.xml.append:387
+#: src-en/data/blueprints.xml.append:492
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_DOORS\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:393
+#: src-en/data/blueprints.xml.append:498
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_DOORS\"]/title"
 msgstr "集成神经链路网络 (舱门系统) [X]"
 
-#: src-en/data/blueprints.xml.append:394
+#: src-en/data/blueprints.xml.append:499
 #, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_DOORS\"]/desc"
 msgstr ""
 "集成神经链路网络可在无船员状态下维持舱门子系统的基础运作。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:408
+#: src-en/data/blueprints.xml.append:513
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_POLISHED_ARMOR\"]/title"
 msgstr "抛光装甲"
 
-#: src-en/data/blueprints.xml.append:409
+#: src-en/data/blueprints.xml.append:514
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_POLISHED_ARMOR\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:415
+#: src-en/data/blueprints.xml.append:520
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_POLISHED_ARMOR\"]/title"
 msgstr "抛光装甲 [X]"
 
-#: src-en/data/blueprints.xml.append:416
+#: src-en/data/blueprints.xml.append:521
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_POLISHED_ARMOR\"]/desc"
 msgstr ""
 "使烧蚀装甲承受的光束武器伤害降低1点。\n"
 "\n"
-"[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中"
-"，内部升级选项下的舰载设备类别中免费内置化。"
+"[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:424
+#: src-en/data/blueprints.xml.append:529
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTIVE_ARMOR\"]/title"
 msgstr "反应装甲"
 
-#: src-en/data/blueprints.xml.append:425
+#: src-en/data/blueprints.xml.append:530
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTIVE_ARMOR\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:431
+#: src-en/data/blueprints.xml.append:536
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTIVE_ARMOR\"]/title"
 msgstr "反应装甲 [X]"
 
-#: src-en/data/blueprints.xml.append:432
+#: src-en/data/blueprints.xml.append:537
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTIVE_ARMOR\"]/desc"
 msgstr ""
 "当烧蚀装甲吸收伤害时，同时会迸发出一团破片云，用以拦截来袭的弹体或无人机。\n"
 "\n"
-"[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中"
-"，内部升级选项下的舰载设备类别中免费内置化。"
+"[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:440
+#: src-en/data/blueprints.xml.append:545
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_STRONG_ARMOR\"]/title"
 msgstr "高强度复合装甲"
 
-#: src-en/data/blueprints.xml.append:441
+#: src-en/data/blueprints.xml.append:546
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_STRONG_ARMOR\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:447
+#: src-en/data/blueprints.xml.append:552
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_STRONG_ARMOR\"]/title"
 msgstr "高强度复合装甲 [X]"
 
-#: src-en/data/blueprints.xml.append:448
+#: src-en/data/blueprints.xml.append:553
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_STRONG_ARMOR\"]/desc"
 msgstr ""
 "提升烧蚀装甲吸收系统损伤或船员伤害的几率。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:456
+#: src-en/data/blueprints.xml.append:561
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REGEN_ARMOR\"]/title"
 msgstr "自修复装甲"
 
-#: src-en/data/blueprints.xml.append:457
+#: src-en/data/blueprints.xml.append:562
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REGEN_ARMOR\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:463
+#: src-en/data/blueprints.xml.append:568
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REGEN_ARMOR\"]/title"
 msgstr "自修复装甲[X]"
 
-#: src-en/data/blueprints.xml.append:464
+#: src-en/data/blueprints.xml.append:569
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REGEN_ARMOR\"]/desc"
 msgstr ""
 "若舰船已安装烧蚀装甲系统，则每次跃迁后可修复2点船体。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:473
+#: src-en/data/blueprints.xml.append:578
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_VENGEANCE_ARMOR\"]/title"
 msgstr "复仇适配器"
 
-#: src-en/data/blueprints.xml.append:474
+#: src-en/data/blueprints.xml.append:579
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_VENGEANCE_ARMOR\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:480
+#: src-en/data/blueprints.xml.append:585
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_VENGEANCE_ARMOR\"]/title"
 msgstr "复仇适配器 [X]"
 
-#: src-en/data/blueprints.xml.append:481
+#: src-en/data/blueprints.xml.append:586
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_VENGEANCE_ARMOR\"]/desc"
 msgstr ""
 "允许所有在受到船体伤害时触发的效果，同样能在装甲受损时触发。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:490
+#: src-en/data/blueprints.xml.append:595
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_ARMOR\"]/title"
 msgstr "加固强化"
 
-#: src-en/data/blueprints.xml.append:491
+#: src-en/data/blueprints.xml.append:596
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_ARMOR\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:497
+#: src-en/data/blueprints.xml.append:602
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_ARMOR\"]/title"
 msgstr "加固强化[X]"
 
-#: src-en/data/blueprints.xml.append:498
+#: src-en/data/blueprints.xml.append:603
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_ARMOR\"]/desc"
 msgstr ""
-"位于烧蚀装甲系统舱室的我方船员受到的所有伤害减半，且敌方船员对该系统的破坏伤"
-"害减半。\n"
+"位于烧蚀装甲系统舱室的我方船员受到的所有伤害减半，且敌方船员对该系统的破坏伤害减半。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:507
+#: src-en/data/blueprints.xml.append:612
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_AETHER_ARMOR\"]/title"
 msgstr "以太灌注装甲"
 
-#: src-en/data/blueprints.xml.append:508
+#: src-en/data/blueprints.xml.append:613
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_AETHER_ARMOR\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:514
+#: src-en/data/blueprints.xml.append:619
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_AETHER_ARMOR\"]/title"
 msgstr "以太灌注装甲 [X]"
 
-#: src-en/data/blueprints.xml.append:515
+#: src-en/data/blueprints.xml.append:620
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_AETHER_ARMOR\"]/desc"
 msgstr ""
-"将抵抗装甲伤害与船体伤害的几率提升10%，且使烧蚀装甲层也能从该伤害抵抗几率中受"
-"益。\n"
+"将抵抗装甲伤害与船体伤害的几率提升10%，且使烧蚀装甲层也能从该伤害抵抗几率中受益。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:542
+#: src-en/data/blueprints.xml.append:647
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SECONDARY_ION_FIELD\"]/title"
 msgstr "次级离子力场"
 
-#: src-en/data/blueprints.xml.append:543
+#: src-en/data/blueprints.xml.append:648
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SECONDARY_ION_FIELD\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:549
+#: src-en/data/blueprints.xml.append:654
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SECONDARY_ION_FIELD\"]/title"
 msgstr "次级离子力场[X]"
 
-#: src-en/data/blueprints.xml.append:550
+#: src-en/data/blueprints.xml.append:655
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SECONDARY_ION_FIELD\"]/desc"
 msgstr ""
 "保护你的舰船免受离子伤害，提供30%几率将其完全抵消。此效果可叠加。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:559
+#: src-en/data/blueprints.xml.append:664
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_WIDE_NEUTRALIZE\"]/title"
 msgstr "扩展力场"
 
-#: src-en/data/blueprints.xml.append:560
+#: src-en/data/blueprints.xml.append:665
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_WIDE_NEUTRALIZE\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:566
+#: src-en/data/blueprints.xml.append:671
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_WIDE_NEUTRALIZE\"]/title"
 msgstr "扩展力场 [X]"
 
-#: src-en/data/blueprints.xml.append:567
+#: src-en/data/blueprints.xml.append:672
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_WIDE_NEUTRALIZE\"]/desc"
 msgstr ""
 "震荡中和器亦会将其一半的增益效果提供给目标舱室的相邻舱室。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:576
+#: src-en/data/blueprints.xml.append:681
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_PLASMA_NEUTRALIZE\"]/title"
 msgstr "电涌保护器"
 
-#: src-en/data/blueprints.xml.append:577
+#: src-en/data/blueprints.xml.append:682
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_PLASMA_NEUTRALIZE\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:583
+#: src-en/data/blueprints.xml.append:688
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_PLASMA_NEUTRALIZE\"]/title"
 msgstr "电涌保护器 [X]"
 
-#: src-en/data/blueprints.xml.append:584
+#: src-en/data/blueprints.xml.append:689
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_PLASMA_NEUTRALIZE\"]/desc"
 msgstr ""
-"保护你的舰船免受离子伤害：当攻击被护盾拦截时，100%几率抵消其对系统造成的伤害"
-"；当攻击直接命中船体时，此几率为50%。\n"
+"保护你的舰船免受离子伤害：当攻击被护盾拦截时，100%几率抵消其对系统造成的伤害；当攻击直接命中船体时，此几率为50%。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:593
+#: src-en/data/blueprints.xml.append:698
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_STUN_NEUTRALIZE\"]/title"
 msgstr "神经中和器"
 
-#: src-en/data/blueprints.xml.append:594
+#: src-en/data/blueprints.xml.append:699
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_STUN_NEUTRALIZE\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:600
+#: src-en/data/blueprints.xml.append:705
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_STUN_NEUTRALIZE\"]/title"
 msgstr "神经中和器[X]"
 
-#: src-en/data/blueprints.xml.append:601
+#: src-en/data/blueprints.xml.append:706
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_STUN_NEUTRALIZE\"]/desc"
 msgstr ""
 "震荡中和器现在同样可缩短船员被眩晕的持续时间。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:612
+#: src-en/data/blueprints.xml.append:717
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_OVERLOADED_UNLOCK\"]/title"
 msgstr "过载注射剂"
 
-#: src-en/data/blueprints.xml.append:613
+#: src-en/data/blueprints.xml.append:718
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_OVERLOADED_UNLOCK\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:619
+#: src-en/data/blueprints.xml.append:724
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_CHAOTIC_UNLOCK\"]/title"
 msgstr "混沌注射剂"
 
-#: src-en/data/blueprints.xml.append:620
+#: src-en/data/blueprints.xml.append:725
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_CHAOTIC_UNLOCK\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:626
+#: src-en/data/blueprints.xml.append:731
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_FIREBORNE_UNLOCK\"]/title"
 msgstr "炎裔注射剂"
 
-#: src-en/data/blueprints.xml.append:627
+#: src-en/data/blueprints.xml.append:732
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_FIREBORNE_UNLOCK\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:633
+#: src-en/data/blueprints.xml.append:738
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_EXPLOSIVE_UNLOCK\"]/title"
 msgstr "爆破注射剂"
 
-#: src-en/data/blueprints.xml.append:634
+#: src-en/data/blueprints.xml.append:739
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_EXPLOSIVE_UNLOCK\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:640
+#: src-en/data/blueprints.xml.append:745
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_PHOENIX_UNLOCK\"]/title"
 msgstr "凤凰注射剂"
 
-#: src-en/data/blueprints.xml.append:641
+#: src-en/data/blueprints.xml.append:746
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_PHOENIX_UNLOCK\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:648
+#: src-en/data/blueprints.xml.append:753
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SICKNESS_RECOVERY\"]/title"
 msgstr "疾病治疗协议"
 
-#: src-en/data/blueprints.xml.append:649
+#: src-en/data/blueprints.xml.append:754
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SICKNESS_RECOVERY\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:655
+#: src-en/data/blueprints.xml.append:760
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SICKNESS_RECOVERY\"]/title"
 msgstr "疾病治疗协议 [X]"
 
-#: src-en/data/blueprints.xml.append:656
+#: src-en/data/blueprints.xml.append:761
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SICKNESS_RECOVERY\"]/desc"
 msgstr ""
-"位于注射舱内的船员，其“注射剂后遗症”的恢复速度将获得提升，提升幅度取决于该舱"
-"室当前分配的能量。\n"
+"位于注射舱内的船员，其“注射剂后遗症”的恢复速度将获得提升，提升幅度取决于该舱室当前分配的能量。\n"
 "分配1点能量：注射剂后遗症恢复速度 ×1.75\n"
 "分配2点能量：注射剂后遗症恢复速度 ×2.5\n"
 "分配3点能量：注射剂后遗症恢复速度 ×3.25\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:670
+#: src-en/data/blueprints.xml.append:775
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_HAVEN\"]/title"
 msgstr "安全港协议"
 
-#: src-en/data/blueprints.xml.append:671
+#: src-en/data/blueprints.xml.append:776
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_HAVEN\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:677
+#: src-en/data/blueprints.xml.append:782
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INFUSION_HAVEN\"]/title"
 msgstr "安全港协议 [X]"
 
-#: src-en/data/blueprints.xml.append:678
+#: src-en/data/blueprints.xml.append:783
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INFUSION_HAVEN\"]/desc"
 msgstr ""
 "位于注射舱内的船员将免疫窒息与火灾伤害，并额外获得每秒1点的生命值恢复。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:689
+#: src-en/data/blueprints.xml.append:794
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_THERMAL\"]/title"
 msgstr "热动能排导器"
 
-#: src-en/data/blueprints.xml.append:690
+#: src-en/data/blueprints.xml.append:795
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_THERMAL\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:696
+#: src-en/data/blueprints.xml.append:801
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_THERMAL\"]/title"
 msgstr "热动能排导器 [X]"
 
-#: src-en/data/blueprints.xml.append:697
+#: src-en/data/blueprints.xml.append:802
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_THERMAL\"]/desc"
 msgstr ""
 "系统防护支架在吸收伤害时，有50%几率不损失耐久度，但会因此起火。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:707
+#: src-en/data/blueprints.xml.append:812
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_REGEN\"]/title"
 msgstr "活性金属支架"
 
-#: src-en/data/blueprints.xml.append:708
+#: src-en/data/blueprints.xml.append:813
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_REGEN\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:714
+#: src-en/data/blueprints.xml.append:819
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_REGEN\"]/title"
 msgstr "活性金属支架 [X]"
 
-#: src-en/data/blueprints.xml.append:715
+#: src-en/data/blueprints.xml.append:820
 #, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_REGEN\"]/desc"
 msgstr ""
-"由一种能够“记忆”形状的特殊金属制成，系统防护支架即便在没有船员的情况下也会缓"
-"慢自我修复。\n"
+"由一种能够“记忆”形状的特殊金属制成，系统防护支架即便在没有船员的情况下也会缓慢自我修复。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:725
+#: src-en/data/blueprints.xml.append:830
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_COVERAGE\"]/title"
 msgstr "结构力场发生器"
 
-#: src-en/data/blueprints.xml.append:726
+#: src-en/data/blueprints.xml.append:831
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_COVERAGE\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:732
+#: src-en/data/blueprints.xml.append:837
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_COVERAGE\"]/title"
 msgstr "结构力场发生器 [X]"
 
-#: src-en/data/blueprints.xml.append:733
+#: src-en/data/blueprints.xml.append:838
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_COVERAGE\"]/desc"
 msgstr ""
 "系统防护支架现在也可保护系统免受其他来源的损害，例如破坏伤害与火灾。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:743
+#: src-en/data/blueprints.xml.append:848
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_AETHER\"]/title"
 msgstr "以太结构力场"
 
-#: src-en/data/blueprints.xml.append:744
+#: src-en/data/blueprints.xml.append:849
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_AETHER\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:750
+#: src-en/data/blueprints.xml.append:855
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_AETHER\"]/title"
 msgstr "以太结构力场 [X]"
 
-#: src-en/data/blueprints.xml.append:751
+#: src-en/data/blueprints.xml.append:856
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_AETHER\"]/desc"
 msgstr ""
-"受系统防护支架保护的系统，其遭受破坏的速度减半，并对入侵的敌方船员造成每秒2点"
-"生命值的伤害。\n"
+"受系统防护支架保护的系统，其遭受破坏的速度减半，并对入侵的敌方船员造成每秒2点生命值的伤害。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:762
+#: src-en/data/blueprints.xml.append:867
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SENSORS_MAPWIDE\"]/title"
 msgstr "星图测绘套件"
 
-#: src-en/data/blueprints.xml.append:763
+#: src-en/data/blueprints.xml.append:868
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SENSORS_MAPWIDE\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:769
+#: src-en/data/blueprints.xml.append:874
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SENSORS_MAPWIDE\"]/title"
 msgstr "星图测绘套件 [X]"
 
-#: src-en/data/blueprints.xml.append:770
+#: src-en/data/blueprints.xml.append:875
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SENSORS_MAPWIDE\"]/desc"
 msgstr ""
 "允许你收集当前整个星区内所有信标的信息。需要舰船保持静止一段时间。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:779
+#: src-en/data/blueprints.xml.append:884
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SECTOR_SCANNER\"]/title"
 msgstr "星区扫描仪"
 
-#: src-en/data/blueprints.xml.append:780
+#: src-en/data/blueprints.xml.append:885
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SECTOR_SCANNER\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:786
+#: src-en/data/blueprints.xml.append:891
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SECTOR_SCANNER\"]/title"
 msgstr "星区扫描仪 [X]"
 
-#: src-en/data/blueprints.xml.append:787
+#: src-en/data/blueprints.xml.append:892
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SECTOR_SCANNER\"]/desc"
 msgstr ""
-"允许你在旅程中收集更多关于星区的信息，并在进行跨星区跃迁时，揭示所有可选星区"
-"的确切名称。\n"
+"允许你在旅程中收集更多关于星区的信息，并在进行跨星区跃迁时，揭示所有可选星区的确切名称。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:796
+#: src-en/data/blueprints.xml.append:901
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SENSORS_EARLYWARNING\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:902
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SENSORS_EARLYWARNING\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:908
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SENSORS_EARLYWARNING\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:909
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SENSORS_EARLYWARNING\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:918
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TELEPORT_RECALL\"]/title"
 msgstr "紧急传送召回"
 
-#: src-en/data/blueprints.xml.append:797
+#: src-en/data/blueprints.xml.append:919
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TELEPORT_RECALL\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:803
+#: src-en/data/blueprints.xml.append:925
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TELEPORT_RECALL\"]/title"
 msgstr "紧急传送召回 [X]"
 
-#: src-en/data/blueprints.xml.append:804
+#: src-en/data/blueprints.xml.append:926
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TELEPORT_RECALL\"]/desc"
 msgstr ""
 "若敌舰被摧毁或即将跃迁，将自动把你的船员传送回己方舰船。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:813
+#: src-en/data/blueprints.xml.append:935
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_CLONEBAY_REGEN\"]/title"
 msgstr "备用维修协议"
 
-#: src-en/data/blueprints.xml.append:814
+#: src-en/data/blueprints.xml.append:936
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_CLONEBAY_REGEN\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:820
+#: src-en/data/blueprints.xml.append:942
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_CLONEBAY_REGEN\"]/title"
 msgstr "备用维修协议[X]"
 
-#: src-en/data/blueprints.xml.append:821
+#: src-en/data/blueprints.xml.append:943
 #, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_CLONEBAY_REGEN\"]/desc"
 msgstr ""
 "即使在没有船员的情况下，也会缓慢修复你的克隆舱系统。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:831
+#: src-en/data/blueprints.xml.append:953
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_ANTICLOAK\"]/title"
 msgstr "全频谱阵列"
 
-#: src-en/data/blueprints.xml.append:832
+#: src-en/data/blueprints.xml.append:954
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_ANTICLOAK\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:838
+#: src-en/data/blueprints.xml.append:960
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_ANTICLOAK\"]/title"
 msgstr "全频谱阵列 [X]"
 
-#: src-en/data/blueprints.xml.append:839
+#: src-en/data/blueprints.xml.append:961
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_ANTICLOAK\"]/desc"
 msgstr ""
-"使专用定位核心的命中率加成效果翻倍，且在目标处于隐形状态时，允许武器以每点核"
-"心强度提供常规速度20%的速率进行充能。同时，提供的视野将扩展至相邻舱室。\n"
+"使专用定位核心的命中率加成效果翻倍，且在目标处于隐形状态时，允许武器以每点核心强度提供常规速度20%的速率进行充能。同时，提供的视野将扩展至相邻舱室。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:848
+#: src-en/data/blueprints.xml.append:970
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_AUTOLOCK\"]/title"
 msgstr "预判锁定"
 
-#: src-en/data/blueprints.xml.append:849
+#: src-en/data/blueprints.xml.append:971
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_AUTOLOCK\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:855
+#: src-en/data/blueprints.xml.append:977
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_AUTOLOCK\"]/title"
 msgstr "预判锁定 [X]"
 
-#: src-en/data/blueprints.xml.append:856
+#: src-en/data/blueprints.xml.append:978
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_AUTOLOCK\"]/desc"
 msgstr ""
 "若敌舰配备隐形系统，将在战斗开始时自动并立即锁定它。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:866
+#: src-en/data/blueprints.xml.append:988
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_STATUS\"]/title"
 msgstr "武器强化调校"
 
-#: src-en/data/blueprints.xml.append:867
+#: src-en/data/blueprints.xml.append:989
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_STATUS\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:873
+#: src-en/data/blueprints.xml.append:995
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_STATUS\"]/title"
 msgstr "武器强化调校 [X]"
 
-#: src-en/data/blueprints.xml.append:874
+#: src-en/data/blueprints.xml.append:996
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_STATUS\"]/desc"
 msgstr ""
-"若武器具有起火/穿透/眩晕几率，则该几率将提升（核心强度 * 5%）。（结果向上取整"
-"至最近的10%）\n"
+"若武器具有起火/穿透/眩晕几率，则该几率将提升（核心强度 * 5%）。（结果向上取整至最近的10%）\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:885
+#: src-en/data/blueprints.xml.append:1007
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_RELOAD\"]/title"
 msgstr "武器充能优化"
 
-#: src-en/data/blueprints.xml.append:886
+#: src-en/data/blueprints.xml.append:1008
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_RELOAD\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:892
+#: src-en/data/blueprints.xml.append:1014
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_RELOAD\"]/title"
 msgstr "武器充能优化 [X]"
 
-#: src-en/data/blueprints.xml.append:893
+#: src-en/data/blueprints.xml.append:1015
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_RELOAD\"]/desc"
 msgstr ""
 "专用定位核心现在额外提供每点核心强度5%的武器再装填速度提升。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:903
+#: src-en/data/blueprints.xml.append:1025
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_HOMING\"]/title"
 msgstr "纳米制导系统"
 
-#: src-en/data/blueprints.xml.append:904
+#: src-en/data/blueprints.xml.append:1026
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_HOMING\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:910
+#: src-en/data/blueprints.xml.append:1032
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_HOMING\"]/title"
 msgstr "纳米制导系统 [X]"
 
-#: src-en/data/blueprints.xml.append:911
+#: src-en/data/blueprints.xml.append:1033
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_HOMING\"]/desc"
 msgstr ""
-"具有散射属性的武器（例如破片炮），其弹着点将尝试更靠近瞄准目标，修正幅度为每"
-"点核心强度10个单位距离。\n"
+"具有散射属性的武器（例如破片炮），其弹着点将尝试更靠近瞄准目标，修正幅度为每点核心强度10个单位距离。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:920
+#: src-en/data/blueprints.xml.append:1042
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_UPLINK\"]/title"
 msgstr "弱点数据上行链路"
 
-#: src-en/data/blueprints.xml.append:921
+#: src-en/data/blueprints.xml.append:1043
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_UPLINK\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:927
+#: src-en/data/blueprints.xml.append:1049
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_UPLINK\"]/title"
 msgstr "弱点数据上行链路 [X]"
 
-#: src-en/data/blueprints.xml.append:928
+#: src-en/data/blueprints.xml.append:1050
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_UPLINK\"]/desc"
 msgstr ""
-"位于被锁定舱室内的我方船员，每点核心强度将额外造成20%的破坏伤害与5%的战斗伤害"
-"。\n"
+"位于被锁定舱室内的我方船员，每点核心强度将额外造成20%的破坏伤害与5%的战斗伤害。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:937
+#: src-en/data/blueprints.xml.append:1059
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_OVERCLOCK\"]/title"
 msgstr "处理器超频"
 
-#: src-en/data/blueprints.xml.append:938
+#: src-en/data/blueprints.xml.append:1060
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_OVERCLOCK\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:944
+#: src-en/data/blueprints.xml.append:1066
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_OVERCLOCK\"]/title"
 msgstr "处理器超频[X]"
 
-#: src-en/data/blueprints.xml.append:945
+#: src-en/data/blueprints.xml.append:1067
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_OVERCLOCK\"]/desc"
 msgstr ""
 "将专用锁定核心锁定一个舱室所需的时间从6秒缩短至1.5秒。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:954
+#: src-en/data/blueprints.xml.append:1076
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_MULTITHREAD\"]/title"
 msgstr "多线程锁定"
 
-#: src-en/data/blueprints.xml.append:955
+#: src-en/data/blueprints.xml.append:1077
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_MULTITHREAD\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:961
+#: src-en/data/blueprints.xml.append:1083
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_MULTITHREAD\"]/title"
 msgstr "多线程锁定 [X]"
 
-#: src-en/data/blueprints.xml.append:962
+#: src-en/data/blueprints.xml.append:1084
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_MULTITHREAD\"]/desc"
 msgstr ""
 "专用锁定核心现在会将其全部效果完整作用于与直接锁定目标相邻的舱室。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:973
+#: src-en/data/blueprints.xml.append:1095
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ANTIDRONE\"]/title"
 msgstr "冷却通讯干扰器"
 
-#: src-en/data/blueprints.xml.append:974
+#: src-en/data/blueprints.xml.append:1096
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ANTIDRONE\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:980
+#: src-en/data/blueprints.xml.append:1102
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ANTIDRONE\"]/title"
 msgstr "冷却通讯干扰器 [X]"
 
-#: src-en/data/blueprints.xml.append:981
+#: src-en/data/blueprints.xml.append:1103
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ANTIDRONE\"]/desc"
 msgstr ""
 "ECM套件的进攻与防御性无人机干扰能力现在拥有即时冷却。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:990
+#: src-en/data/blueprints.xml.append:1112
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_CAPACITY\"]/title"
 msgstr "ECM 电容阵列"
 
-#: src-en/data/blueprints.xml.append:991
+#: src-en/data/blueprints.xml.append:1113
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_CAPACITY\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:997
+#: src-en/data/blueprints.xml.append:1119
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_CAPACITY\"]/title"
 msgstr "ECM 电容阵列 [X]"
 
-#: src-en/data/blueprints.xml.append:998
+#: src-en/data/blueprints.xml.append:1120
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_CAPACITY\"]/desc"
 msgstr ""
 "ECM套件的最大充能层数增加1层，上限为8层。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:1007
+#: src-en/data/blueprints.xml.append:1129
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_RETARGET\"]/title"
 msgstr "“忠嗣”反导系统"
 
-#: src-en/data/blueprints.xml.append:1008
+#: src-en/data/blueprints.xml.append:1130
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_RETARGET\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1014
+#: src-en/data/blueprints.xml.append:1136
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_RETARGET\"]/title"
 msgstr "“忠嗣”反导系统[X]"
 
-#: src-en/data/blueprints.xml.append:1015
+#: src-en/data/blueprints.xml.append:1137
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_RETARGET\"]/desc"
 msgstr ""
 "ECM套件的导弹干扰能力，现在可将敌方导弹重新导向其发射源。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:1024
+#: src-en/data/blueprints.xml.append:1146
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_SUPERCHARGE\"]/title"
 msgstr "超载协议"
 
-#: src-en/data/blueprints.xml.append:1025
+#: src-en/data/blueprints.xml.append:1147
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_SUPERCHARGE\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1031
+#: src-en/data/blueprints.xml.append:1153
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_SUPERCHARGE\"]/title"
 msgstr "超载协议[X]"
 
-#: src-en/data/blueprints.xml.append:1032
+#: src-en/data/blueprints.xml.append:1154
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_SUPERCHARGE\"]/desc"
 msgstr ""
-"ECM套件获得一项新能力：临时将其充能速度提升一倍，但在该效果持续期间无法使用其"
-"他能力。\n"
+"ECM套件获得一项新能力：临时将其充能速度提升一倍，但在该效果持续期间无法使用其他能力。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:1041
+#: src-en/data/blueprints.xml.append:1163
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ASB_SCRAMBLER\"]/title"
 msgstr "ASB 扰频器"
 
-#: src-en/data/blueprints.xml.append:1042
+#: src-en/data/blueprints.xml.append:1164
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ASB_SCRAMBLER\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1048
+#: src-en/data/blueprints.xml.append:1170
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ASB_SCRAMBLER\"]/title"
 msgstr "ASB 扰频器[X]"
 
-#: src-en/data/blueprints.xml.append:1049
+#: src-en/data/blueprints.xml.append:1171
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ASB_SCRAMBLER\"]/desc"
 msgstr ""
 "只要你的ECM系统处于供能状态，即可防止敌意的 ASB命中你的舰船。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:1058
+#: src-en/data/blueprints.xml.append:1180
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ELECTRO_FIELD\"]/title"
 msgstr "离子反制力场"
 
-#: src-en/data/blueprints.xml.append:1059
+#: src-en/data/blueprints.xml.append:1181
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ELECTRO_FIELD\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1065
+#: src-en/data/blueprints.xml.append:1187
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ELECTRO_FIELD\"]/title"
 msgstr "离子反制力场 [X]"
 
-#: src-en/data/blueprints.xml.append:1066
+#: src-en/data/blueprints.xml.append:1188
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ELECTRO_FIELD\"]/desc"
 msgstr ""
 "当你的ECM系统处于供能状态时，敌方离子抗性降低50%。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:1075
+#: src-en/data/blueprints.xml.append:1197
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_JAMMER_FIELD\"]/title"
 msgstr "干扰屏障"
 
-#: src-en/data/blueprints.xml.append:1076
+#: src-en/data/blueprints.xml.append:1198
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_JAMMER_FIELD\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1082
+#: src-en/data/blueprints.xml.append:1204
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_JAMMER_FIELD\"]/title"
 msgstr "干扰屏障[X]"
 
-#: src-en/data/blueprints.xml.append:1083
+#: src-en/data/blueprints.xml.append:1205
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_JAMMER_FIELD\"]/desc"
 msgstr ""
-"当你的ECM系统处于供能状态时，被动降低敌方命中率10%、装填速度15%、护盾充能速度"
-"20%。但此系统自身获取充能的速度会降低25%。\n"
+"当你的ECM系统处于供能状态时，被动降低敌方命中率10%、装填速度15%、护盾充能速度20%。但此系统自身获取充能的速度会降低25%。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:1092
+#: src-en/data/blueprints.xml.append:1214
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"AUG_LILY_ULTRA_ECM\"]/title"
 msgstr "明科夫斯基张量效应器"
 
-#: src-en/data/blueprints.xml.append:1093
+#: src-en/data/blueprints.xml.append:1215
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"AUG_LILY_ULTRA_ECM\"]/desc"
 msgstr ""
-"一款在基础星团之外设计的先进ECM模块，利用相对论效应放大系统干扰。当ECM系统供"
-"能时，其无人机干扰能力将永久处于激活状态。此外，可防止敌方ASB命中你的舰船，降"
-"低敌方50%的离子抗性及15%的武器命中率。"
+"一款在基础星团之外设计的先进ECM模块，利用相对论效应放大系统干扰。当ECM系统供能时，其无人机干扰能力将永久处于激活状态。此外，可防止敌方ASB命中你的舰船，降低敌方50%的离子抗性及15%的武器命中率。"
 
-#: src-en/data/blueprints.xml.append:1101
+#: src-en/data/blueprints.xml.append:1223
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"LILY_ECM_TMP_SCRAMBLER\"]/title"
 msgstr "临时扰频器"
 
-#: src-en/data/blueprints.xml.append:1102
+#: src-en/data/blueprints.xml.append:1224
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"LILY_ECM_TMP_SCRAMBLER\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1111
+#: src-en/data/blueprints.xml.append:1233
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_FIBER\"]/title"
 msgstr "纤维加固强化"
 
-#: src-en/data/blueprints.xml.append:1112
+#: src-en/data/blueprints.xml.append:1234
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_FIBER\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1120
+#: src-en/data/blueprints.xml.append:1242
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_STRONG\"]/title"
 msgstr "双重编织"
 
-#: src-en/data/blueprints.xml.append:1121
+#: src-en/data/blueprints.xml.append:1243
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_STRONG\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1127
+#: src-en/data/blueprints.xml.append:1249
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_STRONG\"]/title"
 msgstr "双重编织 [X]"
 
-#: src-en/data/blueprints.xml.append:1128
+#: src-en/data/blueprints.xml.append:1250
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_STRONG\"]/desc"
 msgstr ""
 "纤维内衬的防护效果现在提升至两倍，但船员对其的修复速度减半。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:1137
+#: src-en/data/blueprints.xml.append:1259
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_HAZARD\"]/title"
 msgstr "危险物质防护层"
 
-#: src-en/data/blueprints.xml.append:1138
+#: src-en/data/blueprints.xml.append:1260
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_HAZARD\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1144
+#: src-en/data/blueprints.xml.append:1266
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_HAZARD\"]/title"
 msgstr "危险物质防护层 [X]"
 
-#: src-en/data/blueprints.xml.append:1145
+#: src-en/data/blueprints.xml.append:1267
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_HAZARD\"]/desc"
 msgstr ""
-"纤维内衬现在还能降低击中你船体的弹体与光束所造成异常状态（起火、击穿、眩晕）"
-"的几率。\n"
+"纤维内衬现在还能降低击中你船体的弹体与光束所造成异常状态（起火、击穿、眩晕）的几率。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:1154
+#: src-en/data/blueprints.xml.append:1276
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_PRIORITY\"]/title"
 msgstr "动态优先级"
 
-#: src-en/data/blueprints.xml.append:1155
+#: src-en/data/blueprints.xml.append:1277
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_PRIORITY\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1161
+#: src-en/data/blueprints.xml.append:1283
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_PRIORITY\"]/title"
 msgstr "动态优先级[X]"
 
-#: src-en/data/blueprints.xml.append:1162
+#: src-en/data/blueprints.xml.append:1284
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_PRIORITY\"]/desc"
 msgstr ""
-"纤维内衬现在仅对有我方船员在场的舱室提供防护（也因此仅在这些舱室承受损伤）"
-"。\n"
+"纤维内衬现在仅对有我方船员在场的舱室提供防护（也因此仅在这些舱室承受损伤）。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:1171
+#: src-en/data/blueprints.xml.append:1293
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_REGEN\"]/title"
 msgstr "活体纤维"
 
-#: src-en/data/blueprints.xml.append:1172
+#: src-en/data/blueprints.xml.append:1294
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_REGEN\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1178
+#: src-en/data/blueprints.xml.append:1300
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_REGEN\"]/title"
 msgstr "活体纤维 [X]"
 
-#: src-en/data/blueprints.xml.append:1179
+#: src-en/data/blueprints.xml.append:1301
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_REGEN\"]/desc"
 msgstr ""
-"一种特殊的活体纤维内衬材料，能够汲取你舰船上的能量泄漏，并即使在没有船员的情"
-"况下也能自然再生。\n"
+"一种特殊的活体纤维内衬材料，能够汲取你舰船上的能量泄漏，并即使在没有船员的情况下也能自然再生。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:1189
+#: src-en/data/blueprints.xml.append:1311
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_AETHER\"]/title"
 msgstr "以太纤维织物"
 
-#: src-en/data/blueprints.xml.append:1190
+#: src-en/data/blueprints.xml.append:1312
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_AETHER\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1196
+#: src-en/data/blueprints.xml.append:1318
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_AETHER\"]/title"
 msgstr "以太纤维织物 [X]"
 
-#: src-en/data/blueprints.xml.append:1197
+#: src-en/data/blueprints.xml.append:1319
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_AETHER\"]/desc"
 msgstr ""
-"由注入了以太的活体纤维制成的特殊衣物。为你的船员提供20%的全伤害减免与持续每秒"
-"2点的生命恢复。额外提供能量加成的船员，还将获得+30%的伤害与修复能力提升。\n"
+"由注入了以太的活体纤维制成的特殊衣物。为你的船员提供20%的全伤害减免与持续每秒2点的生命恢复。额外提供能量加成的船员，还将获得+30%的伤害与修复能力提升。\n"
 "\n"
-"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
-"理中，内部升级选项下的舰载设备类别中免费内置化。"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理中，内部升级选项下的舰载设备类别中免费内置化。"
 
-#: src-en/data/blueprints.xml.append:1269
+#: src-en/data/blueprints.xml.append:1334
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_ABLATIVE_ARMOR\"]/title"
 msgstr "烧蚀装甲予礼"
 
-#: src-en/data/blueprints.xml.append:1270
+#: src-en/data/blueprints.xml.append:1335
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_ABLATIVE_ARMOR\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1277
+#: src-en/data/blueprints.xml.append:1342
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_SHOCK_NEUTRALIZER\"]/title"
 msgstr "烧蚀装甲予礼"
 
-#: src-en/data/blueprints.xml.append:1278
+#: src-en/data/blueprints.xml.append:1343
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_SHOCK_NEUTRALIZER\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1285
+#: src-en/data/blueprints.xml.append:1350
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_TARGETING_CORE\"]/title"
 msgstr "专用定位核心予礼"
 
-#: src-en/data/blueprints.xml.append:1286
+#: src-en/data/blueprints.xml.append:1351
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_TARGETING_CORE\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1293
+#: src-en/data/blueprints.xml.append:1358
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_INFUSION_BAY\"]/title"
 msgstr "注射舱予礼"
 
-#: src-en/data/blueprints.xml.append:1294
+#: src-en/data/blueprints.xml.append:1359
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_INFUSION_BAY\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1301
+#: src-en/data/blueprints.xml.append:1366
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_ECM_SUITE\"]/title"
 msgstr "ECM套件予礼"
 
-#: src-en/data/blueprints.xml.append:1302
+#: src-en/data/blueprints.xml.append:1367
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_ECM_SUITE\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1309
+#: src-en/data/blueprints.xml.append:1374
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_SYSTEM_BRACERS\"]/title"
 msgstr "系统防护支架予礼"
 
-#: src-en/data/blueprints.xml.append:1310
+#: src-en/data/blueprints.xml.append:1375
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_SYSTEM_BRACERS\"]/desc"
 msgstr "开发人员信息"
 
-#: src-en/data/blueprints.xml.append:1317
+#: src-en/data/blueprints.xml.append:1382
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_AUX_REACTOR\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:1383
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_AUX_REACTOR\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:1391
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_FIBER_LINER\"]/title"
 msgstr "碳纤维内衬予礼"
 
-#: src-en/data/blueprints.xml.append:1318
+#: src-en/data/blueprints.xml.append:1392
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_FIBER_LINER\"]/desc"
 msgstr "开发人员信息"

@@ -25,7 +25,7 @@ msgstr ""
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer\"]"
 msgstr ""
-"Shock neutralizer: Increases ion dissipation rate of affected rooms and "
+"Shock Neutralizer: Increases ion dissipation rate of affected rooms and "
 "provides bonus power to them in ion storms. Affected rooms have a Green-blue"
 " border."
 
@@ -33,7 +33,7 @@ msgstr ""
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer_enemy\"]"
 msgstr ""
-"Shock neutralizer: Increases ion dissipation rate of affected rooms and "
+"Shock Neutralizer: Increases ion dissipation rate of affected rooms and "
 "provides bonus power to them in ion storms. Affected rooms have a Green-blue"
 " border."
 
@@ -68,14 +68,14 @@ msgstr ""
 msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_fiber_liner\"]"
 msgstr ""
 "Fiber Liner: Protects your crew by reducing crew damage of projectiles "
-"hilling your ship's hull. Takes damage based on crew damage absorbed."
+"hitting your ship's hull. Takes damage based on crew damage absorbed."
 
 #: src-en/data/text_tooltips.xml.append:11
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_fiber_liner_enemy\"]"
 msgstr ""
 "Fiber Liner: Protects your enemy's crew by reducing crew damage of "
-"projectiles hilling enemy ship's hull. Takes damage based on crew damage "
+"projectiles hitting enemy ship's hull. Takes damage based on crew damage "
 "absorbed."
 
 #: src-en/data/text_tooltips.xml.append:12
@@ -106,141 +106,154 @@ msgstr ""
 "ECM Suite: Projects disruption signals that can affect your drones, missiles"
 " and systems."
 
+#: src-en/data/text_tooltips.xml.append:16
+msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor\"]"
+msgstr ""
+"Aux. Compact Reactor: Provides extra power to your ship's systems. Dangerous"
+" when damaged."
+
 #: src-en/data/text_tooltips.xml.append:17
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_enemy\"]"
+msgstr ""
+"Aux. Compact Reactor: Provides extra power to the enemy ship's systems. "
+"Dangerous when damaged."
+
+#: src-en/data/text_tooltips.xml.append:20
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_system_disabled\"]"
 msgstr "Disabled."
 
-#: src-en/data/text_tooltips.xml.append:19
+#: src-en/data/text_tooltips.xml.append:22
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_fiber_liner_level\"]"
 msgstr "Protection: %s dmg"
 
-#: src-en/data/text_tooltips.xml.append:21
+#: src-en/data/text_tooltips.xml.append:24
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_system_bracers_level\"]"
 msgstr "HP: %s"
 
-#: src-en/data/text_tooltips.xml.append:23
+#: src-en/data/text_tooltips.xml.append:26
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_disabled\"]"
 msgstr "Disabled. Infusions cannot be activated."
 
-#: src-en/data/text_tooltips.xml.append:24
+#: src-en/data/text_tooltips.xml.append:27
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_level\"]"
 msgstr "%s Max Charges, %ss / Charge"
 
-#: src-en/data/text_tooltips.xml.append:26
+#: src-en/data/text_tooltips.xml.append:29
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_level\"]"
 msgstr "Core Strength: %s"
 
-#: src-en/data/text_tooltips.xml.append:27
+#: src-en/data/text_tooltips.xml.append:30
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_manning\"]"
 msgstr "Manning bonuses: +0.5/0.75/1 Core Strength."
 
-#: src-en/data/text_tooltips.xml.append:29
+#: src-en/data/text_tooltips.xml.append:32
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer_level\"]"
 msgstr "Rate: %sx / Bonus Power: %s"
 
-#: src-en/data/text_tooltips.xml.append:31
+#: src-en/data/text_tooltips.xml.append:34
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_disabled\"]"
 msgstr "Regen Disabled."
 
-#: src-en/data/text_tooltips.xml.append:32
+#: src-en/data/text_tooltips.xml.append:35
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level\"]"
 msgstr "HP: %s /Reg.: %sx"
 
-#: src-en/data/text_tooltips.xml.append:33
+#: src-en/data/text_tooltips.xml.append:36
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level2\"]"
 msgstr "HP: %s/ Regen: %sx"
 
-#: src-en/data/text_tooltips.xml.append:34
+#: src-en/data/text_tooltips.xml.append:37
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level_ion\"]"
 msgstr "HP: %s/Reg.: %sx/I.Res.: %s"
 
-#: src-en/data/text_tooltips.xml.append:35
+#: src-en/data/text_tooltips.xml.append:38
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level2_ion\"]"
 msgstr "HP: %s / Regen: %sx / Ion Resist: %s"
 
-#: src-en/data/text_tooltips.xml.append:36
+#: src-en/data/text_tooltips.xml.append:39
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_manning\"]"
 msgstr "Manning bonuses: 20/40/60% faster regen."
 
-#: src-en/data/text_tooltips.xml.append:38
+#: src-en/data/text_tooltips.xml.append:41
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_disabled\"]"
 msgstr ""
 "Disabled: Active and passive effects are disabled and rapidly losing "
-"accumilated charges."
+"accumulated charges."
 
-#: src-en/data/text_tooltips.xml.append:39
+#: src-en/data/text_tooltips.xml.append:42
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_level\"]"
 msgstr "%s Max Charges, %ss / Charge"
 
-#: src-en/data/text_tooltips.xml.append:43
+#: src-en/data/text_tooltips.xml.append:46
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_locked\"]"
 msgstr "This infusion is currently locked."
 
-#: src-en/data/text_tooltips.xml.append:44
+#: src-en/data/text_tooltips.xml.append:47
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_reconstitution\"]"
 msgstr "Activate the carried reconstitution infusions. Effects:"
 
-#: src-en/data/text_tooltips.xml.append:45
+#: src-en/data/text_tooltips.xml.append:48
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_combatstimulant\"]"
-msgstr "Activate the carried combat stumulant infusions. Effects:"
+msgstr "Activate the carried combat stimulant infusions. Effects:"
 
-#: src-en/data/text_tooltips.xml.append:46
+#: src-en/data/text_tooltips.xml.append:49
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_gaseous\"]"
 msgstr "Activate the carried gaseous infusions. Effects:"
 
-#: src-en/data/text_tooltips.xml.append:47
+#: src-en/data/text_tooltips.xml.append:50
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_overloaded\"]"
 msgstr "Activate the carried overloaded infusions. Effects:"
 
-#: src-en/data/text_tooltips.xml.append:48
+#: src-en/data/text_tooltips.xml.append:51
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_chaotic\"]"
 msgstr "Activate the carried chaotic infusions. Effects:"
 
-#: src-en/data/text_tooltips.xml.append:49
+#: src-en/data/text_tooltips.xml.append:52
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_fireborne\"]"
 msgstr "Activate the carried fireborne infusions. Effects:"
 
-#: src-en/data/text_tooltips.xml.append:50
+#: src-en/data/text_tooltips.xml.append:53
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_explosive\"]"
 msgstr "Activate the carried explosive infusions. Effects:"
 
-#: src-en/data/text_tooltips.xml.append:51
+#: src-en/data/text_tooltips.xml.append:54
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_phoenix\"]"
 msgstr "Activate the carried phoenix infusions. Effects:"
 
-#: src-en/data/text_tooltips.xml.append:52
+#: src-en/data/text_tooltips.xml.append:55
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_reconstitution\"]"
 msgstr ""
 "Grants 0.85x combat damage resistance, 1.5hp/s health regeneration, 0.5x "
 "movement speed for the duration. 45 HP/% heal, 14 second sickness."
 
-#: src-en/data/text_tooltips.xml.append:53
+#: src-en/data/text_tooltips.xml.append:56
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_combatstimulant\"]"
 msgstr ""
@@ -248,14 +261,14 @@ msgstr ""
 "over the course of the effect (1.25x after 5 seconds, 1.1x after 10 "
 "seconds). 15 HP/% heal, 21 second sickness."
 
-#: src-en/data/text_tooltips.xml.append:54
+#: src-en/data/text_tooltips.xml.append:57
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_gaseous\"]"
 msgstr ""
-"Grants Suffocation/fire/mind control immunity, same-ship teleporation, but "
+"Grants Suffocation/fire/mind control immunity, same-ship teleportation, but "
 "combat damage is reduced to 0.5x. 30 HP/% heal, 7 second sickness."
 
-#: src-en/data/text_tooltips.xml.append:55
+#: src-en/data/text_tooltips.xml.append:58
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_overloaded\"]"
 msgstr ""
@@ -263,14 +276,14 @@ msgstr ""
 "Systems on your ship have 1 ion removed instead. 30 HP/% heal, 21 second "
 "sickness."
 
-#: src-en/data/text_tooltips.xml.append:56
+#: src-en/data/text_tooltips.xml.append:59
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_chaotic\"]"
 msgstr ""
-"Applies an effect of a random other infusion. Hopefully there isn't any "
+"Applies an effect of a random other infusion. Hopefully there aren't any "
 "adverse effects on your crew. 15 - 75 HP/% heal, 7 second sickness."
 
-#: src-en/data/text_tooltips.xml.append:57
+#: src-en/data/text_tooltips.xml.append:60
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_fireborne\"]"
 msgstr ""
@@ -278,51 +291,51 @@ msgstr ""
 "duration, but also makes your crew suffocate at rapid speed, even if they "
 "are normally immune. 15 HP/% heal, 21 second sickness."
 
-#: src-en/data/text_tooltips.xml.append:58
+#: src-en/data/text_tooltips.xml.append:61
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_explosive\"]"
 msgstr ""
-"Explodes, damaging all enemies in the room by 15 HP. System on enemy ships "
-"take 1 damage, while on your ship are repaired by 1 bar instead. 15 HP/% "
-"heal, 14 second sickness."
+"Explodes, damaging all enemies in the room by 15 HP. Systems on enemy ships "
+"take 1 damage, while those on your ship are repaired by 1 bar instead. 15 "
+"HP/% heal, 14 second sickness."
 
-#: src-en/data/text_tooltips.xml.append:59
+#: src-en/data/text_tooltips.xml.append:62
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_phoenix\"]"
 msgstr ""
 "Crew cannot die during the duration. If they take damage that would normally"
 " kill them, they are instead healed to full health and teleported to the "
 "Infusion Bay. When this effect triggers, allies in the same room get healed "
-"by 30 HP/%, and the Infusion Bay takes 1 unresistable ion damage with double"
+"by 30 HP/%, and the Infusion Bay takes 1 irresistible ion damage with double"
 " lockout duration. Won't save your boarders if enemy ship explodes. 15 HP/% "
 "heal, 14 second sickness."
 
-#: src-en/data/text_tooltips.xml.append:61
+#: src-en/data/text_tooltips.xml.append:64
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer_button\"]"
 msgstr "Select the target room for Shock Neutralizer.\\nHotkey: %s"
 
-#: src-en/data/text_tooltips.xml.append:63
+#: src-en/data/text_tooltips.xml.append:66
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_button\"]"
 msgstr "Select the room for Targeting Core to lock on to.\\nHotkey: %s"
 
-#: src-en/data/text_tooltips.xml.append:64
+#: src-en/data/text_tooltips.xml.append:67
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_button_notready\"]"
 msgstr "System not ready."
 
-#: src-en/data/text_tooltips.xml.append:65
+#: src-en/data/text_tooltips.xml.append:68
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_button_noship\"]"
 msgstr "No hostile ship present to target."
 
-#: src-en/data/text_tooltips.xml.append:67
+#: src-en/data/text_tooltips.xml.append:70
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_supercharge_locked\"]"
 msgstr "Locked."
 
-#: src-en/data/text_tooltips.xml.append:68
+#: src-en/data/text_tooltips.xml.append:71
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_supercharge\"]"
 msgstr ""
@@ -331,7 +344,7 @@ msgstr ""
 " at 2x rate. \\n10 seconds duration, 20 seconds cooldown. Will automatically"
 " be disabled if the max charges are reached."
 
-#: src-en/data/text_tooltips.xml.append:70
+#: src-en/data/text_tooltips.xml.append:73
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_offdrones\"]"
 msgstr ""
@@ -340,7 +353,7 @@ msgstr ""
 "will become unable to attack or move. 10 seconds duration, 5 seconds "
 "cooldown. Requires 2 charges."
 
-#: src-en/data/text_tooltips.xml.append:71
+#: src-en/data/text_tooltips.xml.append:74
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_defdrones\"]"
 msgstr ""
@@ -348,7 +361,7 @@ msgstr ""
 "drones will be unable to target anything. \\n10 seconds duration, 5 seconds "
 "cooldown. Requires 3 charges."
 
-#: src-en/data/text_tooltips.xml.append:72
+#: src-en/data/text_tooltips.xml.append:75
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_missiles\"]"
 msgstr ""
@@ -356,7 +369,7 @@ msgstr ""
 "at your ship will either miss or explode midflight. 5 seconds duration, 10 "
 "seconds cooldown. Requires 2 charges."
 
-#: src-en/data/text_tooltips.xml.append:73
+#: src-en/data/text_tooltips.xml.append:76
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_counter\"]"
 msgstr ""
@@ -366,7 +379,7 @@ msgstr ""
 "counters enemy Mind Control and Hacking, costing 2 and 3 charges "
 "respectively. 20 seconds duration, 10 seconds cooldown. Requires 1 charge."
 
-#: src-en/data/text_tooltips.xml.append:74
+#: src-en/data/text_tooltips.xml.append:77
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_jammer\"]"
 msgstr ""
@@ -376,23 +389,23 @@ msgstr ""
 " life support, and any system lvl 3 (or above) to 0 bars. \\n10 seconds "
 "duration, 15 seconds cooldown. Requires 2/4/6/8 charges (variable)."
 
-#: src-en/data/text_tooltips.xml.append:75
+#: src-en/data/text_tooltips.xml.append:78
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_electro\"]"
 msgstr ""
 "Click to select target room for System EM Disruption. While active, target "
-"enemy system will dissipate ion (incuding cooldowns) 50% slower (10 seconds "
-"per ion damage). \\n20 seconds duration, 10 seconds cooldown. Requires 4 "
+"enemy system will dissipate ion (including cooldowns) 50% slower (10 seconds"
+" per ion damage). \\n20 seconds duration, 10 seconds cooldown. Requires 4 "
 "charges."
 
-#: src-en/data/text_tooltips.xml.append:77
+#: src-en/data/text_tooltips.xml.append:80
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_shields\"]"
 msgstr ""
 "Shield Jamming: reduces enemy shield recharge rate to x0.7 for each 2 "
 "charges spent. Stacks multiplicatively."
 
-#: src-en/data/text_tooltips.xml.append:78
+#: src-en/data/text_tooltips.xml.append:81
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_weapons\"]"
 msgstr ""
@@ -400,30 +413,243 @@ msgstr ""
 "charges spent. Stacks multiplicatively. Also applies -2.5% additive accuracy"
 " penalty per charge spent."
 
-#: src-en/data/text_tooltips.xml.append:79
+#: src-en/data/text_tooltips.xml.append:82
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_artillery\"]"
 msgstr ""
 "Artillery Jamming: temporarily limits the system by the amount of charges "
 "spent. Also applies -5% additive accuracy penalty per charge spent."
 
-#: src-en/data/text_tooltips.xml.append:80
+#: src-en/data/text_tooltips.xml.append:83
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_drones\"]"
 msgstr ""
 "Drone Jamming: temporarily limits the system by the amount of charges spent."
 " Also applies -5% additive accuracy for drones per charge spent."
 
-#: src-en/data/text_tooltips.xml.append:81
+#: src-en/data/text_tooltips.xml.append:84
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_oxygen\"]"
 msgstr ""
 "Oxygen Jamming: temporarily limits the system by the half amount of charges "
 "spent. Cannot limit below 1 bar."
 
-#: src-en/data/text_tooltips.xml.append:82
+#: src-en/data/text_tooltips.xml.append:85
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_misc\"]"
 msgstr ""
 "Jamming: temporarily limits the system by the half amount of charges spent. "
 "Cannot limit below 1 bar if the system level is 3 or more."
+
+#: src-en/data/text_tooltips.xml.append:91
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_auto\"]"
+msgstr ""
+"Auto mode: click to let the reactor trim its own control rod and hold the "
+"heat setpoint. Yellow side tabs mean it is on."
+
+#: src-en/data/text_tooltips.xml.append:92
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_scram\"]"
+msgstr ""
+"SCRAM: click to drive the control rod fully in, hold it there for 5 seconds "
+"and turn auto mode off."
+
+#: src-en/data/text_tooltips.xml.append:93
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_cable\"]"
+msgstr "Cable %s: click, then pick a system to route reactor power into."
+
+#: src-en/data/text_tooltips.xml.append:94
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_ability\"]"
+msgstr "%s"
+
+#: src-en/data/text_tooltips.xml.append:95
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cd\"]"
+msgstr "Cooldown: %s s"
+
+#: src-en/data/text_tooltips.xml.append:96
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cd_none\"]"
+msgstr "Cooldown: none"
+
+#: src-en/data/text_tooltips.xml.append:97
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_ready\"]"
+msgstr "Ready"
+
+#: src-en/data/text_tooltips.xml.append:98
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cooldown\"]"
+msgstr "Cooling down: %s s"
+
+#: src-en/data/text_tooltips.xml.append:99
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_active\"]"
+msgstr "Running: %s s left"
+
+#: src-en/data/text_tooltips.xml.append:100
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_tank\"]"
+msgstr "Running: burning the water tank"
+
+#: src-en/data/text_tooltips.xml.append:101
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_status\"]"
+msgstr "Core status: %s"
+
+#: src-en/data/text_tooltips.xml.append:102
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_heat\"]"
+msgstr "Heat: %s / %s (%s zone)"
+
+#: src-en/data/text_tooltips.xml.append:103
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_fission\"]"
+msgstr "Fission: %s (safe limit %s)"
+
+#: src-en/data/text_tooltips.xml.append:104
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_water\"]"
+msgstr "Water: %s%% of the tank"
+
+#: src-en/data/text_tooltips.xml.append:105
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_power\"]"
+msgstr "Output: %s of %s power"
+
+#: src-en/data/text_tooltips.xml.append:106
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_rod\"]"
+msgstr "Control rod: %s%% (commanded %s%%)"
+
+#: src-en/data/text_tooltips.xml.append:107
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_stability\"]"
+msgstr "Core stability: %s%%"
+
+#: src-en/data/text_tooltips.xml.append:108
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_on\"]"
+msgstr "Heatsink loop: connected. Click the left key to cut it."
+
+#: src-en/data/text_tooltips.xml.append:109
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_off\"]"
+msgstr "Heatsink loop: cut. Click the right key to reconnect it."
+
+#: src-en/data/text_tooltips.xml.append:110
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_aug\"]"
+msgstr "Heatsink loop: needs the Extra Heatsinks augment."
+
+#: src-en/data/text_tooltips.xml.append:111
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_locked\"]"
+msgstr "No ability"
+
+#: src-en/data/text_tooltips.xml.append:112
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_locked\"]"
+msgstr "Nothing is fitted. Choose one from the reactor's upgrade menu."
+
+#: src-en/data/text_tooltips.xml.append:113
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_rad\"]"
+msgstr "Radiation Vent"
+
+#: src-en/data/text_tooltips.xml.append:114
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_rad\"]"
+msgstr ""
+"Dumps heat and fission, and floods the reactor room and the decks around it "
+"with radiation. Crew caught in it, yours or a boarding party's, take the "
+"dose."
+
+#: src-en/data/text_tooltips.xml.append:115
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_water\"]"
+msgstr "Water Dump"
+
+#: src-en/data/text_tooltips.xml.append:116
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_water\"]"
+msgstr ""
+"Burns water to pull the core back down. Keeps running until the tank is "
+"nearly empty or the heat is back in the green."
+
+#: src-en/data/text_tooltips.xml.append:117
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_surge\"]"
+msgstr "Surge"
+
+#: src-en/data/text_tooltips.xml.append:118
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_surge\"]"
+msgstr ""
+"Feeds every cabled system extra power for %s s. Every cabled system takes an"
+" ion lock when the feed cuts."
+
+#: src-en/data/text_tooltips.xml.append:119
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_nuke\"]"
+msgstr "Nuke"
+
+#: src-en/data/text_tooltips.xml.append:120
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_nuke\"]"
+msgstr ""
+"Fires the core out of the ship as a warhead. The reactor stays dead until "
+"the housing is rebuilt."
+
+#: src-en/data/text_tooltips.xml.append:121
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_locked\"]"
+msgstr "Nothing fitted."
+
+#: src-en/data/text_tooltips.xml.append:122
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cooldown\"]"
+msgstr "Cooling down."
+
+#: src-en/data/text_tooltips.xml.append:123
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_water\"]"
+msgstr "Water low: the tank is nearly empty."
+
+#: src-en/data/text_tooltips.xml.append:124
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cold\"]"
+msgstr "The core is too cold to dump anything."
+
+#: src-en/data/text_tooltips.xml.append:125
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_fission\"]"
+msgstr "Fission is under 1% of the danger limit: nothing to vent."
+
+#: src-en/data/text_tooltips.xml.append:126
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_output\"]"
+msgstr "No electrical output to surge."
+
+#: src-en/data/text_tooltips.xml.append:127
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cables\"]"
+msgstr "No systems cabled to the reactor."
+
+#: src-en/data/text_tooltips.xml.append:128
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_critical\"]"
+msgstr "The core is not critical: raise fission or heat first."
+
+#: src-en/data/text_tooltips.xml.append:129
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_level\"]"
+msgstr "Needs a level %s reactor housing."
+
+#: src-en/data/text_tooltips.xml.append:130
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_missile\"]"
+msgstr "No missile in the rack to carry the core."

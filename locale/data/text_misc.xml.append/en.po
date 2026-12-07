@@ -62,42 +62,50 @@ msgstr "ECM Suite"
 msgid "data/text_misc.xml.append$//text[@name=\"lily_ecm_suite_installed\"]"
 msgstr "ECM Suite System installed"
 
-#: src-en/data/text_misc.xml.append:19
+#: src-en/data/text_misc.xml.append:17
+msgid "data/text_misc.xml.append$//text[@name=\"lily_aux_reactor\"]"
+msgstr "Aux. Compact Reactor"
+
+#: src-en/data/text_misc.xml.append:18
+msgid "data/text_misc.xml.append$//text[@name=\"lily_aux_reactor_installed\"]"
+msgstr "Aux. Compact Reactor System installed"
+
+#: src-en/data/text_misc.xml.append:21
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_medbay1\"]"
 msgstr "Medbay"
 
-#: src-en/data/text_misc.xml.append:20
+#: src-en/data/text_misc.xml.append:22
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_medbay2\"]"
 msgstr "Infusion Bay"
 
-#: src-en/data/text_misc.xml.append:21
+#: src-en/data/text_misc.xml.append:23
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_infusion_bay1\"]"
 msgstr "medbay"
 
-#: src-en/data/text_misc.xml.append:22
+#: src-en/data/text_misc.xml.append:24
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_infusion_bay2\"]"
 msgstr "infusion bay"
 
-#: src-en/data/text_misc.xml.append:23
+#: src-en/data/text_misc.xml.append:25
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_pds_disable1\"]"
 msgstr "Signal Diluter"
 
-#: src-en/data/text_misc.xml.append:24
+#: src-en/data/text_misc.xml.append:26
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_suite1\"]"
 msgstr "ECM Suite"
 
-#: src-en/data/text_misc.xml.append:26
+#: src-en/data/text_misc.xml.append:28
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_asb_salvage_choice\"]"
 msgstr "(ASB Scrambler) Proceed without fear of ASB."
 
-#: src-en/data/text_misc.xml.append:27
+#: src-en/data/text_misc.xml.append:29
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_asb_salvage\"]"
 msgstr ""
 "With your advanced ECM providing protection from ASB, you manage to salvage "
 "some resources safely."
 
-#: src-en/data/text_misc.xml.append:28
+#: src-en/data/text_misc.xml.append:30
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_asb_retarget\"]"
 msgstr "(ASB Scrambler) Retarget the ASB to fire at the enemy!"

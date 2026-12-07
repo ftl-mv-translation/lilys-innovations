@@ -4,14 +4,6 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-07 16:10+0000\n"
-"Last-Translator: Aleev <aleev1414@gmail.com>\n"
-"Language-Team: Russian <https://weblate.hyperq.be/projects/lilys-innovations/"
-"datatext_tooltipsxmlappend/ru/>\n"
-"Language: ru\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/text_tooltips.xml.append:2
 msgid ""
@@ -116,134 +108,143 @@ msgstr ""
 "Комплекс РЭБ: Проецирует сигналы, способные нарушить работу ваших дронов, "
 "ракет и систем."
 
+#: src-en/data/text_tooltips.xml.append:16
+msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor\"]"
+msgstr ""
+
 #: src-en/data/text_tooltips.xml.append:17
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_enemy\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:20
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_system_disabled\"]"
 msgstr "Отключен."
 
-#: src-en/data/text_tooltips.xml.append:19
+#: src-en/data/text_tooltips.xml.append:22
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_fiber_liner_level\"]"
 msgstr "Защита: %s урона"
 
-#: src-en/data/text_tooltips.xml.append:21
+#: src-en/data/text_tooltips.xml.append:24
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_system_bracers_level\"]"
 msgstr "ОЗ: %s"
 
-#: src-en/data/text_tooltips.xml.append:23
+#: src-en/data/text_tooltips.xml.append:26
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_disabled\"]"
 msgstr "Отключена. Инфузии не могут быть активированы."
 
-#: src-en/data/text_tooltips.xml.append:24
+#: src-en/data/text_tooltips.xml.append:27
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_level\"]"
 msgstr "%s Макс. зарядов, %sс / Зар."
 
-#: src-en/data/text_tooltips.xml.append:26
+#: src-en/data/text_tooltips.xml.append:29
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_level\"]"
 msgstr "Сила ядра: %s"
 
-#: src-en/data/text_tooltips.xml.append:27
+#: src-en/data/text_tooltips.xml.append:30
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_manning\"]"
 msgstr "Бонус обслуживания: +0.5/0.75/1 сила ядра."
 
-#: src-en/data/text_tooltips.xml.append:29
+#: src-en/data/text_tooltips.xml.append:32
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer_level\"]"
 msgstr "Скор.: %sx / Бонус энерг.: %s"
 
-#: src-en/data/text_tooltips.xml.append:31
+#: src-en/data/text_tooltips.xml.append:34
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_disabled\"]"
 msgstr "Регенерация отключена."
 
-#: src-en/data/text_tooltips.xml.append:32
+#: src-en/data/text_tooltips.xml.append:35
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level\"]"
 msgstr "ОЗ: %s /Регенерация: %sx"
 
-#: src-en/data/text_tooltips.xml.append:33
+#: src-en/data/text_tooltips.xml.append:36
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level2\"]"
 msgstr "ОЗ: %s/ Реген: %sx"
 
-#: src-en/data/text_tooltips.xml.append:34
+#: src-en/data/text_tooltips.xml.append:37
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level_ion\"]"
 msgstr "ОЗ: %s/Рег.: %sx/Сопр.и.: %s"
 
-#: src-en/data/text_tooltips.xml.append:35
+#: src-en/data/text_tooltips.xml.append:38
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level2_ion\"]"
 msgstr "ОЗ: %s / Реген.: %sx / Сопр. ионам: %s"
 
-#: src-en/data/text_tooltips.xml.append:36
+#: src-en/data/text_tooltips.xml.append:39
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_manning\"]"
 msgstr "Бонус обслуживания: на 20/40/60% быстрее регенерация."
 
-#: src-en/data/text_tooltips.xml.append:38
+#: src-en/data/text_tooltips.xml.append:41
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_disabled\"]"
 msgstr ""
 "Отключена: активные и пассивные эффекты отключены, и накопленные заряды "
 "быстро теряются."
 
-#: src-en/data/text_tooltips.xml.append:39
+#: src-en/data/text_tooltips.xml.append:42
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_level\"]"
 msgstr "%s Макс. зарядов, %sс / Зар."
 
-#: src-en/data/text_tooltips.xml.append:43
+#: src-en/data/text_tooltips.xml.append:46
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_locked\"]"
 msgstr "Эта инфузия в настоящее время заблокирована."
 
-#: src-en/data/text_tooltips.xml.append:44
+#: src-en/data/text_tooltips.xml.append:47
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_reconstitution\"]"
 msgstr "Активировать переносимые восстанавливающие инфузии. Эффекты:"
 
-#: src-en/data/text_tooltips.xml.append:45
+#: src-en/data/text_tooltips.xml.append:48
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_combatstimulant\"]"
 msgstr "Активировать переносимые боевые стимулирующие инфузии. Эффекты:"
 
-#: src-en/data/text_tooltips.xml.append:46
+#: src-en/data/text_tooltips.xml.append:49
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_gaseous\"]"
 msgstr "Активировать переносимые газообразные инфузии. Эффекты:"
 
-#: src-en/data/text_tooltips.xml.append:47
+#: src-en/data/text_tooltips.xml.append:50
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_overloaded\"]"
 msgstr "Активировать переносимые перегруженные инфузии. Эффекты:"
 
-#: src-en/data/text_tooltips.xml.append:48
+#: src-en/data/text_tooltips.xml.append:51
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_chaotic\"]"
 msgstr "Активировать переносимые хаотические инфузии. Эффекты:"
 
-#: src-en/data/text_tooltips.xml.append:49
+#: src-en/data/text_tooltips.xml.append:52
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_fireborne\"]"
 msgstr "Активировать переносимые огненные инфузии. Эффекты:"
 
-#: src-en/data/text_tooltips.xml.append:50
+#: src-en/data/text_tooltips.xml.append:53
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_explosive\"]"
 msgstr "Активировать переносимые взрывные инфузии. Эффекты:"
 
-#: src-en/data/text_tooltips.xml.append:51
+#: src-en/data/text_tooltips.xml.append:54
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_phoenix\"]"
 msgstr "Активировать переносимые инфузии Феникса. Эффекты:"
 
-#: src-en/data/text_tooltips.xml.append:52
+#: src-en/data/text_tooltips.xml.append:55
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_reconstitution\"]"
 msgstr ""
@@ -251,15 +252,15 @@ msgstr ""
 "здоровья, 0.5x скорость передвижения на время действия. 45 ОЗ/% исцеления, "
 "14 секунд болезни."
 
-#: src-en/data/text_tooltips.xml.append:53
+#: src-en/data/text_tooltips.xml.append:56
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_combatstimulant\"]"
 msgstr ""
-"Наносит 1.5х боевого урона, урона по дверям и скорости передвижения, который "
-"уменьшается по ходу действия эффекта (1.25х через 5 секунд, 1.1х через 10 "
+"Наносит 1.5х боевого урона, урона по дверям и скорости передвижения, который"
+" уменьшается по ходу действия эффекта (1.25х через 5 секунд, 1.1х через 10 "
 "секунд). 15 ОЗ/% исцеления, 21 секунда болезни."
 
-#: src-en/data/text_tooltips.xml.append:54
+#: src-en/data/text_tooltips.xml.append:57
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_gaseous\"]"
 msgstr ""
@@ -267,22 +268,22 @@ msgstr ""
 "одного корабля, но боевой урон уменьшается до 0.5x. 30 ОЗ/% лечения, 7 "
 "секунд болезни."
 
-#: src-en/data/text_tooltips.xml.append:55
+#: src-en/data/text_tooltips.xml.append:58
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_overloaded\"]"
 msgstr ""
 "Оглушает себя и всех ближайших членов экипажа на 5 секунд и наносит 2 "
-"единицы ионного урона системе. Системы на вашем корабле вместо этого снимают "
-"1 единицу иона. 30 ОЗ/% исцеления, 21 секунда болезни."
+"единицы ионного урона системе. Системы на вашем корабле вместо этого снимают"
+" 1 единицу иона. 30 ОЗ/% исцеления, 21 секунда болезни."
 
-#: src-en/data/text_tooltips.xml.append:56
+#: src-en/data/text_tooltips.xml.append:59
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_chaotic\"]"
 msgstr ""
 "Применяет эффект случайной другой инфузии. Надеемся, что это не повлияет на "
 "ваш экипаж. 15–75 ОЗ/% исцеления, 7 секунд болезни."
 
-#: src-en/data/text_tooltips.xml.append:57
+#: src-en/data/text_tooltips.xml.append:60
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_fireborne\"]"
 msgstr ""
@@ -290,7 +291,7 @@ msgstr ""
 "время действия, но также заставляет ваш экипаж быстро задыхаться, даже если "
 "они обычно иммунны к огню. 15 ОЗ/% лечения, 21 секунда болезни."
 
-#: src-en/data/text_tooltips.xml.append:58
+#: src-en/data/text_tooltips.xml.append:61
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_explosive\"]"
 msgstr ""
@@ -298,124 +299,120 @@ msgstr ""
 "вражеских кораблях получают 1 единицу урона, а на вашем корабле — 1 единицу "
 "ремонта. 15 ОЗ/% исцеления, 14 секунд болезни."
 
-#: src-en/data/text_tooltips.xml.append:59
+#: src-en/data/text_tooltips.xml.append:62
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_phoenix\"]"
 msgstr ""
 "Экипаж не может погибнуть в течение действия эффекта. Если они получают "
-"урон, который обычно привел бы к их гибели, они вместо этого получают полное "
-"восстановление здоровья и телепортируются в Инфузионный отсек. Когда этот "
+"урон, который обычно привел бы к их гибели, они вместо этого получают полное"
+" восстановление здоровья и телепортируются в Инфузионный отсек. Когда этот "
 "эффект срабатывает, союзники в том же отсеке получают 30 ОЗ/% исцеления, а "
 "Инфузионный отсек получает 1 единицу невосстанавливаемого ионного урона с "
 "двойной продолжительностью блокировки. Не спасет ваших абордажников, если "
 "вражеский корабль взорвется. 15 ОЗ/% исцеления, 14 секунд болезни."
 
-#: src-en/data/text_tooltips.xml.append:61
+#: src-en/data/text_tooltips.xml.append:64
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer_button\"]"
-msgstr ""
-"Выберите отсек для Шокового нейтрализатора.\\n"
-"Клавиша: %s"
+msgstr "Выберите отсек для Шокового нейтрализатора.\\nКлавиша: %s"
 
-#: src-en/data/text_tooltips.xml.append:63
+#: src-en/data/text_tooltips.xml.append:66
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_button\"]"
 msgstr ""
-"Выберите отсек, на которое будет нацеливаться Ядро целенаведение.\\n"
-"Клавиша: %s"
+"Выберите отсек, на которое будет нацеливаться Ядро целенаведение.\\nКлавиша:"
+" %s"
 
-#: src-en/data/text_tooltips.xml.append:64
+#: src-en/data/text_tooltips.xml.append:67
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_button_notready\"]"
 msgstr "Система не готова."
 
-#: src-en/data/text_tooltips.xml.append:65
+#: src-en/data/text_tooltips.xml.append:68
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_button_noship\"]"
 msgstr "Вражеского корабля для цели нет."
 
-#: src-en/data/text_tooltips.xml.append:67
+#: src-en/data/text_tooltips.xml.append:70
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_supercharge_locked\"]"
 msgstr "Заблокирован."
 
-#: src-en/data/text_tooltips.xml.append:68
+#: src-en/data/text_tooltips.xml.append:71
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_supercharge\"]"
 msgstr ""
 "Нажмите, чтобы включить режим \"Суперзаряд\". В этом режиме все активные "
 "способности системы отключаются и не могут быть активированы, но система "
-"получает заряды с удвоенной скоростью. \\n"
-"Длительность - 10 секунд, время перезарядки - 20 секунд. Автоматически "
-"отключается при достижении максимального количества зарядов."
-
-#: src-en/data/text_tooltips.xml.append:70
-msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_offdrones\"]"
-msgstr ""
-"Нажмите, чтобы включить \"Подавление атакующих дронов\". \\n"
-"Пока активен, атакующие дроны противника не смогут нацеливаться на ваш "
-"корабль, а абордажные дроны не смогут атаковать или двигаться. "
-"Длительность - 10 секунд, время перезарядки - 5 секунд. Требуется 2 заряда."
-
-#: src-en/data/text_tooltips.xml.append:71
-msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_defdrones\"]"
-msgstr ""
-"Нажмите, чтобы включить \"Подавление защитных дронов\". \\n"
-"Пока активен, вражеские защитные дроны не смогут ни на что нацеливаться. \\n"
-"Длительность - 10 секунд, время перезарядки - 5 секунд. Требуется 3 заряда."
-
-#: src-en/data/text_tooltips.xml.append:72
-msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_missiles\"]"
-msgstr ""
-"Нажмите, чтобы включить \"Подавление ракет\". \\n"
-"Пока активен, ракеты, выпущенные врагом по вашему кораблю, либо пролетят "
-"мимо, либо взорвутся в полете. Длительность - 5 секунд, время перезарядки - "
-"10 секунд. Требуется 2 заряда."
+"получает заряды с удвоенной скоростью. \\nДлительность - 10 секунд, время "
+"перезарядки - 20 секунд. Автоматически отключается при достижении "
+"максимального количества зарядов."
 
 #: src-en/data/text_tooltips.xml.append:73
 msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_counter\"]"
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_offdrones\"]"
 msgstr ""
-"Нажмите, чтобы включить режим РЭЗ. \\n"
-"Пока активен, он автоматически противодействует способностям РЭБ противника, "
-"расходуя количество зарядов, равное количеству, потраченному противником. "
-"Если зарядов недостаточно, эффекта не будет. Также противодействует Контролю "
-"разума и Взломщику противника, расходуя соответственно 2 и 3 заряда. "
-"Длительность - 20 секунд, время перезарядки - 10 секунд. Требуется 1 заряд."
+"Нажмите, чтобы включить \"Подавление атакующих дронов\". \\nПока активен, "
+"атакующие дроны противника не смогут нацеливаться на ваш корабль, а "
+"абордажные дроны не смогут атаковать или двигаться. Длительность - 10 "
+"секунд, время перезарядки - 5 секунд. Требуется 2 заряда."
 
 #: src-en/data/text_tooltips.xml.append:74
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_defdrones\"]"
+msgstr ""
+"Нажмите, чтобы включить \"Подавление защитных дронов\". \\nПока активен, "
+"вражеские защитные дроны не смогут ни на что нацеливаться. \\nДлительность -"
+" 10 секунд, время перезарядки - 5 секунд. Требуется 3 заряда."
+
+#: src-en/data/text_tooltips.xml.append:75
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_missiles\"]"
+msgstr ""
+"Нажмите, чтобы включить \"Подавление ракет\". \\nПока активен, ракеты, "
+"выпущенные врагом по вашему кораблю, либо пролетят мимо, либо взорвутся в "
+"полете. Длительность - 5 секунд, время перезарядки - 10 секунд. Требуется 2 "
+"заряда."
+
+#: src-en/data/text_tooltips.xml.append:76
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_counter\"]"
+msgstr ""
+"Нажмите, чтобы включить режим РЭЗ. \\nПока активен, он автоматически "
+"противодействует способностям РЭБ противника, расходуя количество зарядов, "
+"равное количеству, потраченному противником. Если зарядов недостаточно, "
+"эффекта не будет. Также противодействует Контролю разума и Взломщику "
+"противника, расходуя соответственно 2 и 3 заряда. Длительность - 20 секунд, "
+"время перезарядки - 10 секунд. Требуется 1 заряд."
+
+#: src-en/data/text_tooltips.xml.append:77
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_jammer\"]"
 msgstr ""
 "Нажмите, чтобы выбрать отсек для подавления системного сигнала. Пока "
 "активен, выбранная система противника будет нарушена, работая с пониженной "
 "эффективностью или ограничена количеством энергии, равным половине "
-"потраченных зарядов. \\n"
-"Невозможно ограничить Кислород и любую систему уровня 3 (или выше) до 0 "
-"единиц. \\n"
-"Длительность - 10 секунд, время перезарядки - 15 секунд. Требуется 2/4/6/8 "
-"зарядов (варьируется)."
+"потраченных зарядов. \\nНевозможно ограничить Кислород и любую систему "
+"уровня 3 (или выше) до 0 единиц. \\nДлительность - 10 секунд, время "
+"перезарядки - 15 секунд. Требуется 2/4/6/8 зарядов (варьируется)."
 
-#: src-en/data/text_tooltips.xml.append:75
+#: src-en/data/text_tooltips.xml.append:78
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_electro\"]"
 msgstr ""
 "Нажмите, чтобы выбрать отсек для Системного ЭМ нарушения. Пока активен, "
 "выбранная вражеская система будет рассеивать ионы (включая перезарядку) на "
-"50% медленнее (10 сек. за каждый ионный урон). \\n"
-"Длительность - 20 секунд, время перезарядки - 10 секунд. Требуется 4 заряда."
+"50% медленнее (10 сек. за каждый ионный урон). \\nДлительность - 20 секунд, "
+"время перезарядки - 10 секунд. Требуется 4 заряда."
 
-#: src-en/data/text_tooltips.xml.append:77
+#: src-en/data/text_tooltips.xml.append:80
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_shields\"]"
 msgstr ""
 "Подавление щитов: снижает скорость перезарядки щитов противника до x0.7 за "
 "каждые 2 потраченных заряда. Накапливается умножительно."
 
-#: src-en/data/text_tooltips.xml.append:78
+#: src-en/data/text_tooltips.xml.append:81
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_weapons\"]"
 msgstr ""
@@ -423,15 +420,15 @@ msgstr ""
 "за каждые 2 потраченных заряда. Накапливается умножительно. Также применяет "
 "дополнительный штраф к точности -2.5% за каждый потраченный заряд."
 
-#: src-en/data/text_tooltips.xml.append:79
+#: src-en/data/text_tooltips.xml.append:82
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_artillery\"]"
 msgstr ""
-"Подавление артиллерии: временно ограничивает систему количеством потраченных "
-"зарядов. Также применяет дополнительный штраф к точности -5% за каждый "
+"Подавление артиллерии: временно ограничивает систему количеством потраченных"
+" зарядов. Также применяет дополнительный штраф к точности -5% за каждый "
 "потраченный заряд."
 
-#: src-en/data/text_tooltips.xml.append:80
+#: src-en/data/text_tooltips.xml.append:83
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_drones\"]"
 msgstr ""
@@ -439,16 +436,217 @@ msgstr ""
 "зарядов. Также применяет дополнительный штраф к точности дронов -5% за "
 "каждый потраченный заряд."
 
-#: src-en/data/text_tooltips.xml.append:81
+#: src-en/data/text_tooltips.xml.append:84
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_oxygen\"]"
 msgstr ""
 "Подавление кислорода: временно ограничивает систему на половину потраченных "
 "зарядов. Не может ограничивать ниже 1 энергии."
 
-#: src-en/data/text_tooltips.xml.append:82
+#: src-en/data/text_tooltips.xml.append:85
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_misc\"]"
 msgstr ""
 "Подавление: временно ограничивает систему на половину потраченных зарядов. "
-"Не может ограничивать ниже 1 энергии, если уровень системы равен 3 или более."
+"Не может ограничивать ниже 1 энергии, если уровень системы равен 3 или "
+"более."
+
+#: src-en/data/text_tooltips.xml.append:91
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_auto\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:92
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_scram\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:93
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_cable\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:94
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_ability\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:95
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cd\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:96
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cd_none\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:97
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_ready\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:98
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cooldown\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:99
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_active\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:100
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_tank\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:101
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_status\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:102
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_heat\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:103
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_fission\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:104
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_water\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:105
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_power\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:106
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_rod\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:107
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_stability\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:108
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_on\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:109
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_off\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:110
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_aug\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:111
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_locked\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:112
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_locked\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:113
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_rad\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:114
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_rad\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:115
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_water\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:116
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_water\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:117
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_surge\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:118
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_surge\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:119
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_nuke\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:120
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_nuke\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:121
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_locked\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:122
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cooldown\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:123
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_water\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:124
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cold\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:125
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_fission\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:126
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_output\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:127
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cables\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:128
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_critical\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:129
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_level\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:130
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_missile\"]"
+msgstr ""

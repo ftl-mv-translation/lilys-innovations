@@ -72,257 +72,466 @@ msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_enemy\"]"
 msgstr ""
 
+#: src-en/data/text_tooltips.xml.append:16
+msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor\"]"
+msgstr ""
+
 #: src-en/data/text_tooltips.xml.append:17
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_enemy\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:20
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_system_disabled\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:19
+#: src-en/data/text_tooltips.xml.append:22
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_fiber_liner_level\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:21
+#: src-en/data/text_tooltips.xml.append:24
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_system_bracers_level\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:23
+#: src-en/data/text_tooltips.xml.append:26
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_disabled\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:24
+#: src-en/data/text_tooltips.xml.append:27
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_level\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:26
+#: src-en/data/text_tooltips.xml.append:29
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_level\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:27
+#: src-en/data/text_tooltips.xml.append:30
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_manning\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:29
+#: src-en/data/text_tooltips.xml.append:32
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer_level\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:31
+#: src-en/data/text_tooltips.xml.append:34
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_disabled\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:32
+#: src-en/data/text_tooltips.xml.append:35
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:33
+#: src-en/data/text_tooltips.xml.append:36
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level2\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:34
+#: src-en/data/text_tooltips.xml.append:37
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level_ion\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:35
+#: src-en/data/text_tooltips.xml.append:38
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_level2_ion\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:36
+#: src-en/data/text_tooltips.xml.append:39
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ablative_armor_manning\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:38
+#: src-en/data/text_tooltips.xml.append:41
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_disabled\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:39
+#: src-en/data/text_tooltips.xml.append:42
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_level\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:43
+#: src-en/data/text_tooltips.xml.append:46
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_locked\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:44
+#: src-en/data/text_tooltips.xml.append:47
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_reconstitution\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:45
+#: src-en/data/text_tooltips.xml.append:48
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_combatstimulant\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:46
+#: src-en/data/text_tooltips.xml.append:49
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_gaseous\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:47
+#: src-en/data/text_tooltips.xml.append:50
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_overloaded\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:48
+#: src-en/data/text_tooltips.xml.append:51
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_chaotic\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:49
+#: src-en/data/text_tooltips.xml.append:52
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_fireborne\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:50
+#: src-en/data/text_tooltips.xml.append:53
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_explosive\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:51
+#: src-en/data/text_tooltips.xml.append:54
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_phoenix\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:52
+#: src-en/data/text_tooltips.xml.append:55
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_reconstitution\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:53
+#: src-en/data/text_tooltips.xml.append:56
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_combatstimulant\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:54
+#: src-en/data/text_tooltips.xml.append:57
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_gaseous\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:55
+#: src-en/data/text_tooltips.xml.append:58
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_overloaded\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:56
+#: src-en/data/text_tooltips.xml.append:59
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_chaotic\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:57
+#: src-en/data/text_tooltips.xml.append:60
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_fireborne\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:58
+#: src-en/data/text_tooltips.xml.append:61
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_explosive\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:59
+#: src-en/data/text_tooltips.xml.append:62
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_phoenix\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:61
+#: src-en/data/text_tooltips.xml.append:64
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer_button\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:63
+#: src-en/data/text_tooltips.xml.append:66
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_button\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:64
+#: src-en/data/text_tooltips.xml.append:67
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_button_notready\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:65
+#: src-en/data/text_tooltips.xml.append:68
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_targeting_core_button_noship\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:67
+#: src-en/data/text_tooltips.xml.append:70
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_supercharge_locked\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:68
+#: src-en/data/text_tooltips.xml.append:71
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_supercharge\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:70
+#: src-en/data/text_tooltips.xml.append:73
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_offdrones\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:71
+#: src-en/data/text_tooltips.xml.append:74
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_defdrones\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:72
+#: src-en/data/text_tooltips.xml.append:75
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_missiles\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:73
+#: src-en/data/text_tooltips.xml.append:76
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_counter\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:74
+#: src-en/data/text_tooltips.xml.append:77
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_jammer\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:75
+#: src-en/data/text_tooltips.xml.append:78
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_electro\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:77
+#: src-en/data/text_tooltips.xml.append:80
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_shields\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:78
+#: src-en/data/text_tooltips.xml.append:81
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_weapons\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:79
+#: src-en/data/text_tooltips.xml.append:82
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_artillery\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:80
+#: src-en/data/text_tooltips.xml.append:83
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_drones\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:81
+#: src-en/data/text_tooltips.xml.append:84
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_oxygen\"]"
 msgstr ""
 
-#: src-en/data/text_tooltips.xml.append:82
+#: src-en/data/text_tooltips.xml.append:85
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_jammer_misc\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:91
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_auto\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:92
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_scram\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:93
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_cable\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:94
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_ability\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:95
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cd\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:96
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cd_none\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:97
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_ready\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:98
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cooldown\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:99
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_active\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:100
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_tank\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:101
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_status\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:102
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_heat\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:103
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_fission\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:104
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_water\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:105
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_power\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:106
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_rod\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:107
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_stability\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:108
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_on\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:109
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_off\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:110
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_aug\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:111
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_locked\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:112
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_locked\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:113
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_rad\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:114
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_rad\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:115
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_water\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:116
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_water\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:117
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_surge\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:118
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_surge\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:119
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_nuke\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:120
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_nuke\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:121
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_locked\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:122
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cooldown\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:123
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_water\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:124
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cold\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:125
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_fission\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:126
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_output\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:127
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cables\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:128
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_critical\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:129
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_level\"]"
+msgstr ""
+
+#: src-en/data/text_tooltips.xml.append:130
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_missile\"]"
 msgstr ""

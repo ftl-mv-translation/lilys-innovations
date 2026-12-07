@@ -59,9 +59,9 @@ msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
 "append:choice[3]/event/text"
 msgstr ""
-"\"ECM Suite - so v-v-versatile and innovatve! Enemy [drones]: no longer pose"
-" a threat to you! For your effecive c-c-countermeasures: I provide Grant of "
-"ECM! Grant of ECM! Save it - for the future!\""
+"\"ECM Suite - so v-v-versatile and innovative! Enemy [drones]: no longer "
+"pose a threat to you! For your effective c-c-countermeasures: I provide "
+"Grant of ECM! Grant of ECM! Save it - for the future!\""
 
 #: src-en/data/events_special_multiverse.xml.append:38
 msgid ""
@@ -153,4 +153,25 @@ msgstr ""
 msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
 "append:choice[7]/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_special_multiverse.xml.append:96
+msgid ""
+"data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
+"append:choice[8]/text"
+msgstr "Present your Aux. Compact Reactor."
+
+#: src-en/data/events_special_multiverse.xml.append:98
+msgid ""
+"data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
+"append:choice[8]/event/text"
+msgstr ""
+"\"This: a reactor! Non-standard, does not look s-s-safe. But: a lot of power"
+" it does provide! For your courage: I provide Grant of I-Irradiation! Grant "
+"of Irradiation! Save it - for the future! And keep your crew away from it.\""
+
+#: src-en/data/events_special_multiverse.xml.append:103
+msgid ""
+"data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
+"append:choice[8]/event/choice/text"
 msgstr "Continue..."

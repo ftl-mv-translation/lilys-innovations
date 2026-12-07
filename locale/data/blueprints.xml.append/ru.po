@@ -4,14 +4,6 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-07 16:10+0000\n"
-"Last-Translator: Aleev <aleev1414@gmail.com>\n"
-"Language-Team: Russian <https://weblate.hyperq.be/projects/lilys-innovations/"
-"datablueprintsxmlappend/ru/>\n"
-"Language: ru\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/blueprints.xml.append:12
 msgid ""
@@ -22,8 +14,8 @@ msgstr "Абляционная броня"
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_ablative_armor\"]/desc"
 msgstr ""
-"Обеспечивает ваш корабль слоем брони, который поглощает урон до того, как он "
-"достигнет корпуса, и медленно ремонтируется. Более высокие уровни дают "
+"Обеспечивает ваш корабль слоем брони, который поглощает урон до того, как он"
+" достигнет корпуса, и медленно ремонтируется. Более высокие уровни дают "
 "больше очков брони, быструю регенерацию и ионное сопротивление. Использует "
 "уровни обслуживания при ремонте."
 
@@ -36,15 +28,9 @@ msgstr "С.Я.Ц."
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_targeting_core\"]/desc"
 msgstr ""
-"Специализированное ядро целенаведения захватывает отсеки вражеского корабля. "
-"Захваченные отсеки с большей вероятностью становятся целью дронов, всегда "
-"остаются в поле зрения, а снаряды, направленные на них, получают бонус к "
-"точности.\n"
-"\tКаждая сила ядра обеспечивает +5% к точности и может иметь другие эффекты "
-"с внутренними улучшениями.\n"
-"Когда враг скрыт, бонус к точности, предоставляемый системой, удваивается, "
-"оружие заряжается со скоростью, равной силе ядра * 20%, и появляется "
-"голограмма, обеспечивающая видимость в помещении."
+"Специализированное ядро целенаведения захватывает отсеки вражеского корабля. Захваченные отсеки с большей вероятностью становятся целью дронов, всегда остаются в поле зрения, а снаряды, направленные на них, получают бонус к точности.\n"
+"\tКаждая сила ядра обеспечивает +5% к точности и может иметь другие эффекты с внутренними улучшениями.\n"
+"Когда враг скрыт, бонус к точности, предоставляемый системой, удваивается, оружие заряжается со скоростью, равной силе ядра * 20%, и появляется голограмма, обеспечивающая видимость в помещении."
 
 #: src-en/data/blueprints.xml.append:57
 msgid ""
@@ -62,10 +48,20 @@ msgstr ""
 
 #: src-en/data/blueprints.xml.append:75
 msgid ""
+"data/blueprints.xml.append$//systemBlueprint[@name=\"lily_aux_reactor\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:76
+msgid ""
+"data/blueprints.xml.append$//systemBlueprint[@name=\"lily_aux_reactor\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:95
+msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_infusion_bay\"]/title"
 msgstr "Инфузионный отсек"
 
-#: src-en/data/blueprints.xml.append:76
+#: src-en/data/blueprints.xml.append:96
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_infusion_bay\"]/desc"
 msgstr ""
@@ -73,24 +69,24 @@ msgstr ""
 "отсек, подбирает и переносит инфузию, если она доступна. Инфузии, "
 "переносимые экипажем, могут быть активированы позже через интерфейс системы."
 
-#: src-en/data/blueprints.xml.append:90
+#: src-en/data/blueprints.xml.append:110
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_ecm_suite\"]/title"
 msgstr "Комплекс РЭБ"
 
-#: src-en/data/blueprints.xml.append:91
+#: src-en/data/blueprints.xml.append:111
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_ecm_suite\"]/desc"
 msgstr ""
 "Предоставляет набор активируемых способностей для уничтожения вражеских "
 "дронов, снарядов или систем. Особенно эффективен против дронов."
 
-#: src-en/data/blueprints.xml.append:104
+#: src-en/data/blueprints.xml.append:124
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_system_bracers\"]/title"
 msgstr "Система наручи"
 
-#: src-en/data/blueprints.xml.append:105
+#: src-en/data/blueprints.xml.append:125
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_system_bracers\"]/desc"
 msgstr ""
@@ -98,1577 +94,1564 @@ msgstr ""
 "сама не будет уничтожена). Однако она ремонтируется только с половиной от "
 "обычной скорости по сравнению с другими системами."
 
-#: src-en/data/blueprints.xml.append:120
+#: src-en/data/blueprints.xml.append:140
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_fiber_liner\"]/title"
 msgstr "Волокнистый лайнер"
 
-#: src-en/data/blueprints.xml.append:121
+#: src-en/data/blueprints.xml.append:141
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_fiber_liner\"]/desc"
 msgstr ""
 "Защищает ваш экипаж от урона, уменьшая урон наносимый экипажу от снарядов и "
 "лучей, попадающих в корабль, на величину, зависящую от уровня системы. С "
-"вероятностью 20% получит 1 системный урон за каждый поглощенный урон экипажа."
+"вероятностью 20% получит 1 системный урон за каждый поглощенный урон "
+"экипажа."
 
-#: src-en/data/blueprints.xml.append:136
+#: src-en/data/blueprints.xml.append:156
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_BRACERS\"]/title"
 msgstr "Укрепление наручей"
 
-#: src-en/data/blueprints.xml.append:137
+#: src-en/data/blueprints.xml.append:157
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_BRACERS\"]/desc"
 msgstr "ВЫ НИКОГДА НЕ ДОЛЖНЫ ЭТО ВИДЕТЬ"
 
-#: src-en/data/blueprints.xml.append:143
+#: src-en/data/blueprints.xml.append:163
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_BRACERS\"]/title"
 msgstr "Укрепление наручей [В]"
 
-#: src-en/data/blueprints.xml.append:144
+#: src-en/data/blueprints.xml.append:164
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_BRACERS\"]/desc"
 msgstr ""
-"Союзный экипаж в системе Наручи получает половину урона от всех источников, "
-"а вражеский экипаж саботирует ее с половинной скоростью.\n"
+"Союзный экипаж в системе Наручи получает половину урона от всех источников, а вражеский экипаж саботирует ее с половинной скоростью.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:153
+#: src-en/data/blueprints.xml.append:173
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_DRONE_BOARDING_SMART\"]/title"
 msgstr "Умное развертывание абордажа"
 
-#: src-en/data/blueprints.xml.append:154
+#: src-en/data/blueprints.xml.append:174
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_DRONE_BOARDING_SMART\"]/desc"
 msgstr "ВЫ НИКОГДА НЕ ДОЛЖНЫ ЭТО ВИДЕТЬ"
 
-#: src-en/data/blueprints.xml.append:160
+#: src-en/data/blueprints.xml.append:180
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_DRONE_BOARDING_SMART\"]/title"
 msgstr "Умное развертывание абордажа [В]"
 
-#: src-en/data/blueprints.xml.append:161
+#: src-en/data/blueprints.xml.append:181
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_DRONE_BOARDING_SMART\"]/desc"
 msgstr ""
-"Заставляет ваши абордажные дроны отдавать приоритет посадке в важных "
-"вражеских отсеках.\n"
+"Заставляет ваши абордажные дроны отдавать приоритет посадке в важных вражеских отсеках.\n"
 "    \n"
-"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но "
-"занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю "
-"версию из категории Бортовых технологий меню Встроенных улучшений."
+"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:171
+#: src-en/data/blueprints.xml.append:191
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"CREW_OXYGEN\"]/title"
 msgstr "Продвинутая вентиляция [В]"
 
-#: src-en/data/blueprints.xml.append:172
+#: src-en/data/blueprints.xml.append:192
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"CREW_OXYGEN\"]/desc"
 msgstr ""
-"Кислородная установка теперь уделяет приоритетное внимание вашему экипажу, "
-"пополняя запасы кислорода на 80% быстрее в отсеках, где находится экипаж. "
-"Оказывает противоположное воздействие на экипаж противника и пожары, истощая "
-"запасы кислорода. Требует питания от системы и масштабируется в зависимости "
-"от мощности.\n"
+"Кислородная установка теперь уделяет приоритетное внимание вашему экипажу, пополняя запасы кислорода на 80% быстрее в отсеках, где находится экипаж. Оказывает противоположное воздействие на экипаж противника и пожары, истощая запасы кислорода. Требует питания от системы и масштабируется в зависимости от мощности.\n"
 "\n"
-"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но "
-"занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю "
-"версию из категории Бортовых технологий меню Встроенных улучшений."
+"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:182
+#: src-en/data/blueprints.xml.append:202
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_CREW_OXYGEN\"]/title"
 msgstr "Продв. вентиляция"
 
-#: src-en/data/blueprints.xml.append:183
+#: src-en/data/blueprints.xml.append:203
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_CREW_OXYGEN\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:190
+#: src-en/data/blueprints.xml.append:210
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_FLORAL\"]/title"
 msgstr "Рассеивание частиц"
 
-#: src-en/data/blueprints.xml.append:191
+#: src-en/data/blueprints.xml.append:211
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_FLORAL\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:198
+#: src-en/data/blueprints.xml.append:218
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_FACTORY\"]/title"
 msgstr "Заводская смазка"
 
-#: src-en/data/blueprints.xml.append:199
+#: src-en/data/blueprints.xml.append:219
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_FACTORY\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:206
+#: src-en/data/blueprints.xml.append:226
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_METAL\"]/title"
 msgstr "Метал и порох"
 
-#: src-en/data/blueprints.xml.append:207
+#: src-en/data/blueprints.xml.append:227
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_METAL\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:214
+#: src-en/data/blueprints.xml.append:234
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_ARCTIC\"]/title"
 msgstr "Арктический ветер"
 
-#: src-en/data/blueprints.xml.append:215
+#: src-en/data/blueprints.xml.append:235
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_ARCTIC\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:222
+#: src-en/data/blueprints.xml.append:242
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_LAZULI\"]/title"
 msgstr "Ляпис-лазурь"
 
-#: src-en/data/blueprints.xml.append:223
+#: src-en/data/blueprints.xml.append:243
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_LAZULI\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:230
+#: src-en/data/blueprints.xml.append:250
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_BATTERY\"]/title"
 msgstr "9-вольтовая батарея"
 
-#: src-en/data/blueprints.xml.append:231
+#: src-en/data/blueprints.xml.append:251
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_BATTERY\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:238
+#: src-en/data/blueprints.xml.append:258
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_ALPHA\"]/title"
 msgstr "Альфа-метилфенил."
 
-#: src-en/data/blueprints.xml.append:239
+#: src-en/data/blueprints.xml.append:259
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_ALPHA\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:247
+#: src-en/data/blueprints.xml.append:267
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_DOORS\"]/title"
 msgstr "Укрепление дверей"
 
-#: src-en/data/blueprints.xml.append:248
+#: src-en/data/blueprints.xml.append:268
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_DOORS\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:254
+#: src-en/data/blueprints.xml.append:274
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_DOORS\"]/title"
 msgstr "Дверное Укрепление [В]"
 
-#: src-en/data/blueprints.xml.append:255
+#: src-en/data/blueprints.xml.append:275
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_DOORS\"]/desc"
 msgstr ""
-"Союзный экипаж в отсеке Дверей получает половину урона от всех источников, а "
-"вражеский экипаж саботирует ее с половинной скоростью.\n"
+"Союзный экипаж в отсеке Дверей получает половину урона от всех источников, а вражеский экипаж саботирует ее с половинной скоростью.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:264
+#: src-en/data/blueprints.xml.append:284
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_BACKUP\"]/title"
 msgstr "Резервный кислород"
 
-#: src-en/data/blueprints.xml.append:265
+#: src-en/data/blueprints.xml.append:285
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_OXYGEN_BACKUP\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:271
+#: src-en/data/blueprints.xml.append:291
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_OXYGEN_BACKUP\"]/title"
 msgstr "Резервный кислород [В]"
 
-#: src-en/data/blueprints.xml.append:272
+#: src-en/data/blueprints.xml.append:292
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_OXYGEN_BACKUP\"]/desc"
 msgstr ""
-"Кислородная установка обеспечивает небольшое количество кислорода в своем "
-"отсеке, даже если она разрушена или отключена.\n"
+"Кислородная установка обеспечивает небольшое количество кислорода в своем отсеке, даже если она разрушена или отключена.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:281
+#: src-en/data/blueprints.xml.append:301
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_DOORS_FAILSAFE\"]/title"
-msgstr "Дверная отказоуст."
-
-#: src-en/data/blueprints.xml.append:282
-msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_DOORS_FAILSAFE\"]/desc"
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CASING\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:288
+#: src-en/data/blueprints.xml.append:302
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_DOORS_FAILSAFE\"]/title"
-msgstr "Дверная отказоустойчивость [В]"
-
-#: src-en/data/blueprints.xml.append:289
-msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_DOORS_FAILSAFE\"]/desc"
-msgstr ""
-"Все двери и шлюзы автоматически закрываются, если система дверей разрушена "
-"или отключена.\n"
-"    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
-
-#: src-en/data/blueprints.xml.append:298
-msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SURGE_OVERDRIVE\"]/title"
-msgstr "Выброс-перегрузка бат."
-
-#: src-en/data/blueprints.xml.append:299
-msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SURGE_OVERDRIVE\"]/desc"
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CASING\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:305
+#: src-en/data/blueprints.xml.append:308
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SURGE_OVERDRIVE\"]/title"
-msgstr "Выброс-перегрузка бат. [В]"
-
-#: src-en/data/blueprints.xml.append:306
-msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SURGE_OVERDRIVE\"]/desc"
-msgstr ""
-"Пока резервная батарея активна, вы получаете +10% к скорости зарядки оружия, "
-"+20% к скорости перезарядки щитов и +5% к уклонению за каждый уровень "
-"резервной батареи.\n"
-"Несовместимо с улучшением характеристик батареи.\n"
-"    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
-
-#: src-en/data/blueprints.xml.append:316
-msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SOLAR_POWER\"]/title"
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CASING\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:317
+#: src-en/data/blueprints.xml.append:309
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SOLAR_POWER\"]/desc"
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CASING\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:323
+#: src-en/data/blueprints.xml.append:318
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SOLAR_POWER\"]/title"
-msgstr "Солнечная батарея [В]"
-
-#: src-en/data/blueprints.xml.append:324
-msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SOLAR_POWER\"]/desc"
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CONTAINMENT\"]/title"
 msgstr ""
-"При нахождении вблизи солнца резервная батарея может работать неограниченное "
-"время.\n"
-"    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:334
+#: src-en/data/blueprints.xml.append:319
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_PILOT_FOCUS\"]/title"
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CONTAINMENT\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:325
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CONTAINMENT\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:326
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CONTAINMENT\"]/desc"
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:335
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_PILOT_FOCUS\"]/desc"
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_AETHER\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:341
+#: src-en/data/blueprints.xml.append:336
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_PILOT_FOCUS\"]/title"
-msgstr "Защита разума [В]"
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_AETHER\"]/desc"
+msgstr ""
 
 #: src-en/data/blueprints.xml.append:342
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_PILOT_FOCUS\"]/desc"
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_AETHER\"]/title"
 msgstr ""
-"Экипаж в Рулевой рубке становится невосприимчивым к контролю разума и "
-"оглушению.\n"
-"    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+
+#: src-en/data/blueprints.xml.append:343
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_AETHER\"]/desc"
+msgstr ""
 
 #: src-en/data/blueprints.xml.append:352
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_PILOT\"]/title"
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_ABILITIES\"]/title"
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:353
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_PILOT\"]/desc"
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_ABILITIES\"]/desc"
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:359
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_PILOT\"]/title"
-msgstr "И.Н.С. (Руль) [В]"
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_ABILITIES\"]/title"
+msgstr ""
 
 #: src-en/data/blueprints.xml.append:360
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_PILOT\"]/desc"
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_ABILITIES\"]/desc"
 msgstr ""
-"Интегрированная нейронная сеть может обслуживать подсистему Рулевая рубка "
-"даже в отсутствие экипажа.\n"
-"    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
 #: src-en/data/blueprints.xml.append:369
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_SENSORS\"]/title"
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_HEATSINKS\"]/title"
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:370
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_SENSORS\"]/desc"
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_HEATSINKS\"]/desc"
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:376
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_SENSORS\"]/title"
-msgstr "И.Н.С. (Сенсоры) [В]"
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_HEATSINKS\"]/title"
+msgstr ""
 
 #: src-en/data/blueprints.xml.append:377
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_SENSORS\"]/desc"
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_HEATSINKS\"]/desc"
 msgstr ""
-"Интегрированная нейронная сеть может обслуживать подсистему Сенсоры даже в "
-"отсутствие экипажа.\n"
-"    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
 #: src-en/data/blueprints.xml.append:386
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_DOORS\"]/title"
-msgstr ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_DOORS_FAILSAFE\"]/title"
+msgstr "Дверная отказоуст."
 
 #: src-en/data/blueprints.xml.append:387
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_DOORS\"]/desc"
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_DOORS_FAILSAFE\"]/desc"
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:393
 msgid ""
-"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_DOORS\"]/title"
-msgstr "И.Н.С. (Двери) [В]"
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_DOORS_FAILSAFE\"]/title"
+msgstr "Дверная отказоустойчивость [В]"
 
 #: src-en/data/blueprints.xml.append:394
 msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_DOORS_FAILSAFE\"]/desc"
+msgstr ""
+"Все двери и шлюзы автоматически закрываются, если система дверей разрушена или отключена.\n"
+"    \n"
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+
+#: src-en/data/blueprints.xml.append:403
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SURGE_OVERDRIVE\"]/title"
+msgstr "Выброс-перегрузка бат."
+
+#: src-en/data/blueprints.xml.append:404
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SURGE_OVERDRIVE\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:410
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SURGE_OVERDRIVE\"]/title"
+msgstr "Выброс-перегрузка бат. [В]"
+
+#: src-en/data/blueprints.xml.append:411
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SURGE_OVERDRIVE\"]/desc"
+msgstr ""
+"Пока резервная батарея активна, вы получаете +10% к скорости зарядки оружия, +20% к скорости перезарядки щитов и +5% к уклонению за каждый уровень резервной батареи.\n"
+"Несовместимо с улучшением характеристик батареи.\n"
+"    \n"
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+
+#: src-en/data/blueprints.xml.append:421
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SOLAR_POWER\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:422
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BATTERY_SOLAR_POWER\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:428
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SOLAR_POWER\"]/title"
+msgstr "Солнечная батарея [В]"
+
+#: src-en/data/blueprints.xml.append:429
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BATTERY_SOLAR_POWER\"]/desc"
+msgstr ""
+"При нахождении вблизи солнца резервная батарея может работать неограниченное время.\n"
+"    \n"
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+
+#: src-en/data/blueprints.xml.append:439
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_PILOT_FOCUS\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:440
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_PILOT_FOCUS\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:446
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_PILOT_FOCUS\"]/title"
+msgstr "Защита разума [В]"
+
+#: src-en/data/blueprints.xml.append:447
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_PILOT_FOCUS\"]/desc"
+msgstr ""
+"Экипаж в Рулевой рубке становится невосприимчивым к контролю разума и оглушению.\n"
+"    \n"
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+
+#: src-en/data/blueprints.xml.append:457
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_PILOT\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:458
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_PILOT\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:464
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_PILOT\"]/title"
+msgstr "И.Н.С. (Руль) [В]"
+
+#: src-en/data/blueprints.xml.append:465
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_PILOT\"]/desc"
+msgstr ""
+"Интегрированная нейронная сеть может обслуживать подсистему Рулевая рубка даже в отсутствие экипажа.\n"
+"    \n"
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+
+#: src-en/data/blueprints.xml.append:474
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_SENSORS\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:475
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_SENSORS\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:481
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_SENSORS\"]/title"
+msgstr "И.Н.С. (Сенсоры) [В]"
+
+#: src-en/data/blueprints.xml.append:482
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_SENSORS\"]/desc"
+msgstr ""
+"Интегрированная нейронная сеть может обслуживать подсистему Сенсоры даже в отсутствие экипажа.\n"
+"    \n"
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+
+#: src-en/data/blueprints.xml.append:491
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_DOORS\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:492
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INN_DOORS\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:498
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_DOORS\"]/title"
+msgstr "И.Н.С. (Двери) [В]"
+
+#: src-en/data/blueprints.xml.append:499
+msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_DOORS\"]/desc"
 msgstr ""
-"Интегрированная нейронная сеть может обслуживать подсистему Дверей даже в "
-"отсутствие экипажа.\n"
+"Интегрированная нейронная сеть может обслуживать подсистему Дверей даже в отсутствие экипажа.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:408
+#: src-en/data/blueprints.xml.append:513
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_POLISHED_ARMOR\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:409
+#: src-en/data/blueprints.xml.append:514
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_POLISHED_ARMOR\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:415
+#: src-en/data/blueprints.xml.append:520
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_POLISHED_ARMOR\"]/title"
 msgstr "Полированная броня [В]"
 
-#: src-en/data/blueprints.xml.append:416
+#: src-en/data/blueprints.xml.append:521
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_POLISHED_ARMOR\"]/desc"
 msgstr ""
 "Уменьшает урон, получаемый Абляционной броней от лучей на 1.\n"
 "    \n"
-"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но "
-"занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю "
-"версию из категории Бортовых технологий меню Встроенных улучшений."
+"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:424
+#: src-en/data/blueprints.xml.append:529
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTIVE_ARMOR\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:425
+#: src-en/data/blueprints.xml.append:530
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTIVE_ARMOR\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:431
+#: src-en/data/blueprints.xml.append:536
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTIVE_ARMOR\"]/title"
 msgstr "Реактивная броня [В]"
 
-#: src-en/data/blueprints.xml.append:432
+#: src-en/data/blueprints.xml.append:537
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTIVE_ARMOR\"]/desc"
 msgstr ""
-"Когда Абляционная броня поглощает урон, она будет выбрасывать обломки, чтобы "
-"перехватить летящие снаряды или дроны.\n"
+"Когда Абляционная броня поглощает урон, она будет выбрасывать обломки, чтобы перехватить летящие снаряды или дроны.\n"
 "    \n"
-"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но "
-"занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю "
-"версию из категории Бортовых технологий меню Встроенных улучшений."
+"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:440
+#: src-en/data/blueprints.xml.append:545
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_STRONG_ARMOR\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:441
+#: src-en/data/blueprints.xml.append:546
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_STRONG_ARMOR\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:447
+#: src-en/data/blueprints.xml.append:552
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_STRONG_ARMOR\"]/title"
 msgstr "Броня двойной прочности [В]"
 
-#: src-en/data/blueprints.xml.append:448
+#: src-en/data/blueprints.xml.append:553
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_STRONG_ARMOR\"]/desc"
 msgstr ""
 "Увеличивает шанс Абляционной брони поглотить урон от системы или экипажа.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:456
+#: src-en/data/blueprints.xml.append:561
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REGEN_ARMOR\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:457
+#: src-en/data/blueprints.xml.append:562
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REGEN_ARMOR\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:463
+#: src-en/data/blueprints.xml.append:568
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REGEN_ARMOR\"]/title"
 msgstr "Ремонтная броня [В]"
 
-#: src-en/data/blueprints.xml.append:464
+#: src-en/data/blueprints.xml.append:569
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REGEN_ARMOR\"]/desc"
 msgstr ""
-"Если установлена система Абляционной брони, каждый прыжок восстанавливает 2 "
-"прочности корпуса.\n"
+"Если установлена система Абляционной брони, каждый прыжок восстанавливает 2 прочности корпуса.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:473
+#: src-en/data/blueprints.xml.append:578
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_VENGEANCE_ARMOR\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:474
+#: src-en/data/blueprints.xml.append:579
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_VENGEANCE_ARMOR\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:480
+#: src-en/data/blueprints.xml.append:585
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_VENGEANCE_ARMOR\"]/title"
 msgstr "Адаптер мести [В]"
 
-#: src-en/data/blueprints.xml.append:481
+#: src-en/data/blueprints.xml.append:586
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_VENGEANCE_ARMOR\"]/desc"
 msgstr ""
-"Позволяет эффектам, которые срабатывают при повреждении корпуса, срабатывать "
-"также при повреждении брони.\n"
+"Позволяет эффектам, которые срабатывают при повреждении корпуса, срабатывать также при повреждении брони.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:490
+#: src-en/data/blueprints.xml.append:595
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_ARMOR\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:491
+#: src-en/data/blueprints.xml.append:596
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_ARMOR\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:497
+#: src-en/data/blueprints.xml.append:602
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_ARMOR\"]/title"
 msgstr "Укрепление [В]"
 
-#: src-en/data/blueprints.xml.append:498
+#: src-en/data/blueprints.xml.append:603
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BUNKER_ARMOR\"]/desc"
 msgstr ""
-"Союзный экипаж в Абляционной броне получает половину урона от всех "
-"источников, а вражеский экипаж саботирует ее с половинной скоростью.\n"
+"Союзный экипаж в Абляционной броне получает половину урона от всех источников, а вражеский экипаж саботирует ее с половинной скоростью.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:507
+#: src-en/data/blueprints.xml.append:612
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_AETHER_ARMOR\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:508
+#: src-en/data/blueprints.xml.append:613
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_AETHER_ARMOR\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:514
+#: src-en/data/blueprints.xml.append:619
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_AETHER_ARMOR\"]/title"
 msgstr "Броня пропит. эфиром [В]"
 
-#: src-en/data/blueprints.xml.append:515
+#: src-en/data/blueprints.xml.append:620
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_AETHER_ARMOR\"]/desc"
 msgstr ""
-"Увеличивает шанс сопротивления урону брони и корпуса на 10% и позволяет "
-"слоям Абляционной брони получать преимущество от шанса сопротивления.\n"
+"Увеличивает шанс сопротивления урону брони и корпуса на 10% и позволяет слоям Абляционной брони получать преимущество от шанса сопротивления.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:542
+#: src-en/data/blueprints.xml.append:647
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SECONDARY_ION_FIELD\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:543
+#: src-en/data/blueprints.xml.append:648
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SECONDARY_ION_FIELD\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:549
+#: src-en/data/blueprints.xml.append:654
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SECONDARY_ION_FIELD\"]/title"
 msgstr "Втор. ионное поле [В]"
 
-#: src-en/data/blueprints.xml.append:550
+#: src-en/data/blueprints.xml.append:655
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SECONDARY_ION_FIELD\"]/desc"
 msgstr ""
-"Защищает корабль от ионного урона, давая 30% шанс его проигнорировать. "
-"Складывается.\n"
+"Защищает корабль от ионного урона, давая 30% шанс его проигнорировать. Складывается.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:559
+#: src-en/data/blueprints.xml.append:664
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_WIDE_NEUTRALIZE\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:560
+#: src-en/data/blueprints.xml.append:665
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_WIDE_NEUTRALIZE\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:566
+#: src-en/data/blueprints.xml.append:671
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_WIDE_NEUTRALIZE\"]/title"
 msgstr "Расширенное поле [В]"
 
-#: src-en/data/blueprints.xml.append:567
+#: src-en/data/blueprints.xml.append:672
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_WIDE_NEUTRALIZE\"]/desc"
 msgstr ""
-"Шоковый нейтрализатор также предоставляет половину своего бонуса соседним "
-"отсекам рядом с целью.\n"
+"Шоковый нейтрализатор также предоставляет половину своего бонуса соседним отсекам рядом с целью.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:576
+#: src-en/data/blueprints.xml.append:681
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_PLASMA_NEUTRALIZE\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:577
+#: src-en/data/blueprints.xml.append:682
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_PLASMA_NEUTRALIZE\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:583
+#: src-en/data/blueprints.xml.append:688
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_PLASMA_NEUTRALIZE\"]/title"
 msgstr "Защитный выброс [В]"
 
-#: src-en/data/blueprints.xml.append:584
+#: src-en/data/blueprints.xml.append:689
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_PLASMA_NEUTRALIZE\"]/desc"
 msgstr ""
-"Защищает ваш корабль от урона плазмой, давая 100% шанс на нейтрализацию "
-"урона системе при попадании в щиты и 50% при прямом попадании.\n"
+"Защищает ваш корабль от урона плазмой, давая 100% шанс на нейтрализацию урона системе при попадании в щиты и 50% при прямом попадании.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:593
+#: src-en/data/blueprints.xml.append:698
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_STUN_NEUTRALIZE\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:594
+#: src-en/data/blueprints.xml.append:699
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_STUN_NEUTRALIZE\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:600
+#: src-en/data/blueprints.xml.append:705
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_STUN_NEUTRALIZE\"]/title"
 msgstr "Нейронный нейтрализатор [В]"
 
-#: src-en/data/blueprints.xml.append:601
+#: src-en/data/blueprints.xml.append:706
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_STUN_NEUTRALIZE\"]/desc"
 msgstr ""
 "Шоковый нейтрализатор теперь также влияет на время оглушения экипажа.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:612
+#: src-en/data/blueprints.xml.append:717
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_OVERLOADED_UNLOCK\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:613
+#: src-en/data/blueprints.xml.append:718
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_OVERLOADED_UNLOCK\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:619
+#: src-en/data/blueprints.xml.append:724
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_CHAOTIC_UNLOCK\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:620
+#: src-en/data/blueprints.xml.append:725
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_CHAOTIC_UNLOCK\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:626
+#: src-en/data/blueprints.xml.append:731
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_FIREBORNE_UNLOCK\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:627
+#: src-en/data/blueprints.xml.append:732
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_FIREBORNE_UNLOCK\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:633
+#: src-en/data/blueprints.xml.append:738
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_EXPLOSIVE_UNLOCK\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:634
+#: src-en/data/blueprints.xml.append:739
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_EXPLOSIVE_UNLOCK\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:640
+#: src-en/data/blueprints.xml.append:745
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_PHOENIX_UNLOCK\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:641
+#: src-en/data/blueprints.xml.append:746
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_PHOENIX_UNLOCK\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:648
+#: src-en/data/blueprints.xml.append:753
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SICKNESS_RECOVERY\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:649
+#: src-en/data/blueprints.xml.append:754
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SICKNESS_RECOVERY\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:655
+#: src-en/data/blueprints.xml.append:760
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SICKNESS_RECOVERY\"]/title"
 msgstr "Лечение болезней [В]"
 
-#: src-en/data/blueprints.xml.append:656
+#: src-en/data/blueprints.xml.append:761
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SICKNESS_RECOVERY\"]/desc"
 msgstr ""
-"Экипаж в Инфузионном отсеке восстанавливается от инфузионной болезни с "
-"увеличенной скоростью, соответствующей его текущей энергии.\n"
-"1 энергия: скорость восстановления от инфузионной болезни увеличивается в "
-"1,75 раза.\n"
-"2 энергии: скорость восстановления от инфузионной болезни увеличивается в "
-"2,5 раза.\n"
-"3 энергии: скорость восстановления от инфузионной болезни увеличивается в "
-"3,25 раза.\n"
+"Экипаж в Инфузионном отсеке восстанавливается от инфузионной болезни с увеличенной скоростью, соответствующей его текущей энергии.\n"
+"1 энергия: скорость восстановления от инфузионной болезни увеличивается в 1,75 раза.\n"
+"2 энергии: скорость восстановления от инфузионной болезни увеличивается в 2,5 раза.\n"
+"3 энергии: скорость восстановления от инфузионной болезни увеличивается в 3,25 раза.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:670
+#: src-en/data/blueprints.xml.append:775
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_HAVEN\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:671
+#: src-en/data/blueprints.xml.append:776
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_INFUSION_HAVEN\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:677
+#: src-en/data/blueprints.xml.append:782
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INFUSION_HAVEN\"]/title"
 msgstr "Протоколы безоп. убежища [В]"
 
-#: src-en/data/blueprints.xml.append:678
+#: src-en/data/blueprints.xml.append:783
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INFUSION_HAVEN\"]/desc"
 msgstr ""
-"Экипаж в Инфузионном отсеке становится невосприимчивым к удушью и огню, а "
-"также восстанавливает дополнительно 1 ОЗ/с.\n"
+"Экипаж в Инфузионном отсеке становится невосприимчивым к удушью и огню, а также восстанавливает дополнительно 1 ОЗ/с.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:689
+#: src-en/data/blueprints.xml.append:794
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_THERMAL\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:690
+#: src-en/data/blueprints.xml.append:795
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_THERMAL\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:696
+#: src-en/data/blueprints.xml.append:801
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_THERMAL\"]/title"
 msgstr "Термокинетические разрядники [В]"
 
-#: src-en/data/blueprints.xml.append:697
+#: src-en/data/blueprints.xml.append:802
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_THERMAL\"]/desc"
 msgstr ""
-"Система наручи имеют 50% шанс не терять прочность, а вместо этого "
-"воспламеняться при поглощении урона.\n"
+"Система наручи имеют 50% шанс не терять прочность, а вместо этого воспламеняться при поглощении урона.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:707
+#: src-en/data/blueprints.xml.append:812
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_REGEN\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:708
+#: src-en/data/blueprints.xml.append:813
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_REGEN\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:714
+#: src-en/data/blueprints.xml.append:819
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_REGEN\"]/title"
 msgstr "Наручи из живого металла [В]"
 
-#: src-en/data/blueprints.xml.append:715
+#: src-en/data/blueprints.xml.append:820
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_REGEN\"]/desc"
 msgstr ""
 "Система наручи медленно ремонтируется даже в отсутствие экипажа.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:725
+#: src-en/data/blueprints.xml.append:830
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_COVERAGE\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:726
+#: src-en/data/blueprints.xml.append:831
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_COVERAGE\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:732
+#: src-en/data/blueprints.xml.append:837
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_COVERAGE\"]/title"
 msgstr "Генератор поля целостности [В]"
 
-#: src-en/data/blueprints.xml.append:733
+#: src-en/data/blueprints.xml.append:838
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_COVERAGE\"]/desc"
 msgstr ""
-"Системы наручи теперь защищают системы от других источников урона, таких как "
-"саботаж и пожары.\n"
+"Системы наручи теперь защищают системы от других источников урона, таких как саботаж и пожары.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:743
+#: src-en/data/blueprints.xml.append:848
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_AETHER\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:744
+#: src-en/data/blueprints.xml.append:849
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BRACERS_AETHER\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:750
+#: src-en/data/blueprints.xml.append:855
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_AETHER\"]/title"
 msgstr "Поле целостности эфира [В]"
 
-#: src-en/data/blueprints.xml.append:751
+#: src-en/data/blueprints.xml.append:856
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_AETHER\"]/desc"
 msgstr ""
-"Системы, защищенные Системой наручей, теперь саботируются с половинной "
-"скоростью и наносят посторонним урон со скоростью 2 ОЗ/С.\n"
+"Системы, защищенные Системой наручей, теперь саботируются с половинной скоростью и наносят посторонним урон со скоростью 2 ОЗ/С.\n"
 "\n"
-"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но "
-"занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю "
-"версию из категории Бортовых технологий меню Встроенных улучшений."
+"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:762
+#: src-en/data/blueprints.xml.append:867
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SENSORS_MAPWIDE\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:763
+#: src-en/data/blueprints.xml.append:868
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SENSORS_MAPWIDE\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:769
+#: src-en/data/blueprints.xml.append:874
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SENSORS_MAPWIDE\"]/title"
 msgstr "Картографический набор [В]"
 
-#: src-en/data/blueprints.xml.append:770
+#: src-en/data/blueprints.xml.append:875
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SENSORS_MAPWIDE\"]/desc"
 msgstr ""
-"Позволяет собирать информацию о маяках всего сектора. Требуется, чтобы "
-"корабль находился в неподвижном состоянии в течение определенного времени.\n"
+"Позволяет собирать информацию о маяках всего сектора. Требуется, чтобы корабль находился в неподвижном состоянии в течение определенного времени.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:779
+#: src-en/data/blueprints.xml.append:884
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SECTOR_SCANNER\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:780
+#: src-en/data/blueprints.xml.append:885
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SECTOR_SCANNER\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:786
+#: src-en/data/blueprints.xml.append:891
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SECTOR_SCANNER\"]/title"
 msgstr "Сканер секторов [В]"
 
-#: src-en/data/blueprints.xml.append:787
+#: src-en/data/blueprints.xml.append:892
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SECTOR_SCANNER\"]/desc"
 msgstr ""
-"Позволяет собирать больше информации о секторах во время путешествия, "
-"раскрывая точные названия всех из них при переходе между секторами.\n"
+"Позволяет собирать больше информации о секторах во время путешествия, раскрывая точные названия всех из них при переходе между секторами.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:796
+#: src-en/data/blueprints.xml.append:901
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SENSORS_EARLYWARNING\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:902
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SENSORS_EARLYWARNING\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:908
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SENSORS_EARLYWARNING\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:909
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SENSORS_EARLYWARNING\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:918
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TELEPORT_RECALL\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:797
+#: src-en/data/blueprints.xml.append:919
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TELEPORT_RECALL\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:803
+#: src-en/data/blueprints.xml.append:925
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TELEPORT_RECALL\"]/title"
 msgstr "Экстренный телепорт-вызов [В]"
 
-#: src-en/data/blueprints.xml.append:804
+#: src-en/data/blueprints.xml.append:926
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TELEPORT_RECALL\"]/desc"
 msgstr ""
-"Автоматически телепортирует ваш экипаж обратно на корабль, если вражеский "
-"корабль уничтожен или прыгает.\n"
+"Автоматически телепортирует ваш экипаж обратно на корабль, если вражеский корабль уничтожен или прыгает.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:813
+#: src-en/data/blueprints.xml.append:935
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_CLONEBAY_REGEN\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:814
+#: src-en/data/blueprints.xml.append:936
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_CLONEBAY_REGEN\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:820
+#: src-en/data/blueprints.xml.append:942
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_CLONEBAY_REGEN\"]/title"
 msgstr "Резервные протоколы ремонта [В]"
 
-#: src-en/data/blueprints.xml.append:821
+#: src-en/data/blueprints.xml.append:943
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_CLONEBAY_REGEN\"]/desc"
 msgstr ""
 "Медленно ремонтирует ваш Клон-отсек даже при отсутствии экипажа.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:831
+#: src-en/data/blueprints.xml.append:953
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_ANTICLOAK\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:832
+#: src-en/data/blueprints.xml.append:954
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_ANTICLOAK\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:838
+#: src-en/data/blueprints.xml.append:960
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_ANTICLOAK\"]/title"
 msgstr "Массив полного спектра [В]"
 
-#: src-en/data/blueprints.xml.append:839
+#: src-en/data/blueprints.xml.append:961
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_ANTICLOAK\"]/desc"
 msgstr ""
-"Удваивает бонус к точности Ядра целенаведения и позволяет заряжать оружие со "
-"скоростью 20% от обычной скорости за каждую силу ядра, когда цель в "
-"маскировке. Также расширяет поле зрения на соседние отсеки.\n"
+"Удваивает бонус к точности Ядра целенаведения и позволяет заряжать оружие со скоростью 20% от обычной скорости за каждую силу ядра, когда цель в маскировке. Также расширяет поле зрения на соседние отсеки.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:848
+#: src-en/data/blueprints.xml.append:970
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_AUTOLOCK\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:849
+#: src-en/data/blueprints.xml.append:971
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_AUTOLOCK\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:855
+#: src-en/data/blueprints.xml.append:977
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_AUTOLOCK\"]/title"
 msgstr "Упреждающая фиксация [В]"
 
-#: src-en/data/blueprints.xml.append:856
+#: src-en/data/blueprints.xml.append:978
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_AUTOLOCK\"]/desc"
 msgstr ""
-"Если вражеский корабль имеет систему маскировки, С.Я.Ц. автоматически и "
-"мгновенно фиксируется на нем в начале боя.\n"
+"Если вражеский корабль имеет систему маскировки, С.Я.Ц. автоматически и мгновенно фиксируется на нем в начале боя.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:866
+#: src-en/data/blueprints.xml.append:988
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_STATUS\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:867
+#: src-en/data/blueprints.xml.append:989
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_STATUS\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:873
+#: src-en/data/blueprints.xml.append:995
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_STATUS\"]/title"
 msgstr "Расширенная настройка оружия [В]"
 
-#: src-en/data/blueprints.xml.append:874
+#: src-en/data/blueprints.xml.append:996
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_STATUS\"]/desc"
 msgstr ""
-"Если оружие имеет шанс огня/пробоины/оглушения, этот шанс увеличивается на "
-"5% от силы ядра (Округляется до ближайших 10%).\n"
+"Если оружие имеет шанс огня/пробоины/оглушения, этот шанс увеличивается на 5% от силы ядра (Округляется до ближайших 10%).\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:885
+#: src-en/data/blueprints.xml.append:1007
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_RELOAD\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:886
+#: src-en/data/blueprints.xml.append:1008
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_RELOAD\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:892
+#: src-en/data/blueprints.xml.append:1014
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_RELOAD\"]/title"
 msgstr "Оптимизация зарядки оружия [В]"
 
-#: src-en/data/blueprints.xml.append:893
+#: src-en/data/blueprints.xml.append:1015
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_RELOAD\"]/desc"
 msgstr ""
-"Специализированное ядро целенаведения теперь обеспечивает дополнительный 5% "
-"бонус к перезарядке оружия за каждую силу ядра.\n"
+"Специализированное ядро целенаведения теперь обеспечивает дополнительный 5% бонус к перезарядке оружия за каждую силу ядра.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:903
+#: src-en/data/blueprints.xml.append:1025
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_HOMING\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:904
+#: src-en/data/blueprints.xml.append:1026
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_HOMING\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:910
+#: src-en/data/blueprints.xml.append:1032
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_HOMING\"]/title"
 msgstr "Нано-наводящая система [В]"
 
-#: src-en/data/blueprints.xml.append:911
+#: src-en/data/blueprints.xml.append:1033
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_HOMING\"]/desc"
 msgstr ""
-"Оружие с разбросом (например осколочное) теперь будет пытаться поразить цель "
-"ближе, на 10 единиц за каждую силу ядра.\n"
+"Оружие с разбросом (например осколочное) теперь будет пытаться поразить цель ближе, на 10 единиц за каждую силу ядра.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:920
+#: src-en/data/blueprints.xml.append:1042
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_UPLINK\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:921
+#: src-en/data/blueprints.xml.append:1043
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_UPLINK\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:927
+#: src-en/data/blueprints.xml.append:1049
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_UPLINK\"]/title"
 msgstr "Слабое место передачи данных [В]"
 
-#: src-en/data/blueprints.xml.append:928
+#: src-en/data/blueprints.xml.append:1050
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_UPLINK\"]/desc"
 msgstr ""
-"Союзные члены экипажа в целевых помещениях будут наносить на 20% больше "
-"урона саботажа и на 5% больше урона в бою за каждую силу ядра.\n"
+"Союзные члены экипажа в целевых помещениях будут наносить на 20% больше урона саботажа и на 5% больше урона в бою за каждую силу ядра.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:937
+#: src-en/data/blueprints.xml.append:1059
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_OVERCLOCK\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:938
+#: src-en/data/blueprints.xml.append:1060
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_OVERCLOCK\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:944
+#: src-en/data/blueprints.xml.append:1066
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_OVERCLOCK\"]/title"
 msgstr "Разгон процессора [В]"
 
-#: src-en/data/blueprints.xml.append:945
+#: src-en/data/blueprints.xml.append:1067
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_OVERCLOCK\"]/desc"
 msgstr ""
-"Сокращает время, необходимое для фиксации комнаты Специализированноым ядром "
-"целенаведения, с 6 до 1.5 секунд.\n"
+"Сокращает время, необходимое для фиксации комнаты Специализированноым ядром целенаведения, с 6 до 1.5 секунд.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:954
+#: src-en/data/blueprints.xml.append:1076
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_MULTITHREAD\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:955
+#: src-en/data/blueprints.xml.append:1077
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_TARGETING_MULTITHREAD\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:961
+#: src-en/data/blueprints.xml.append:1083
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_MULTITHREAD\"]/title"
 msgstr "Многопоточное прицеливание [В]"
 
-#: src-en/data/blueprints.xml.append:962
+#: src-en/data/blueprints.xml.append:1084
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_TARGETING_MULTITHREAD\"]/desc"
 msgstr ""
-"Специализированное ядро целенаведения теперь также применяет свои полные "
-"эффекты к соседним комнатам, непосредственно связанным с целью.\n"
+"Специализированное ядро целенаведения теперь также применяет свои полные эффекты к соседним комнатам, непосредственно связанным с целью.\n"
 "    \n"
-"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный "
-"эффект, но занимает слот модуля. Может быть бесплатно конвертировано во "
-"внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
+"\t\tТак как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:973
+#: src-en/data/blueprints.xml.append:1095
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ANTIDRONE\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:974
+#: src-en/data/blueprints.xml.append:1096
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ANTIDRONE\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:980
+#: src-en/data/blueprints.xml.append:1102
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ANTIDRONE\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:981
+#: src-en/data/blueprints.xml.append:1103
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ANTIDRONE\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:990
+#: src-en/data/blueprints.xml.append:1112
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_CAPACITY\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:991
+#: src-en/data/blueprints.xml.append:1113
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_CAPACITY\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:997
+#: src-en/data/blueprints.xml.append:1119
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_CAPACITY\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:998
+#: src-en/data/blueprints.xml.append:1120
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_CAPACITY\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1007
+#: src-en/data/blueprints.xml.append:1129
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_RETARGET\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1008
+#: src-en/data/blueprints.xml.append:1130
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_RETARGET\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1014
+#: src-en/data/blueprints.xml.append:1136
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_RETARGET\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1015
+#: src-en/data/blueprints.xml.append:1137
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_RETARGET\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1024
+#: src-en/data/blueprints.xml.append:1146
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_SUPERCHARGE\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1025
+#: src-en/data/blueprints.xml.append:1147
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_SUPERCHARGE\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1031
+#: src-en/data/blueprints.xml.append:1153
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_SUPERCHARGE\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1032
+#: src-en/data/blueprints.xml.append:1154
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_SUPERCHARGE\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1041
+#: src-en/data/blueprints.xml.append:1163
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ASB_SCRAMBLER\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1042
+#: src-en/data/blueprints.xml.append:1164
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ASB_SCRAMBLER\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1048
+#: src-en/data/blueprints.xml.append:1170
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ASB_SCRAMBLER\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1049
+#: src-en/data/blueprints.xml.append:1171
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ASB_SCRAMBLER\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1058
+#: src-en/data/blueprints.xml.append:1180
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ELECTRO_FIELD\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1059
+#: src-en/data/blueprints.xml.append:1181
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_ELECTRO_FIELD\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1065
+#: src-en/data/blueprints.xml.append:1187
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ELECTRO_FIELD\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1066
+#: src-en/data/blueprints.xml.append:1188
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_ELECTRO_FIELD\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1075
+#: src-en/data/blueprints.xml.append:1197
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_JAMMER_FIELD\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1076
+#: src-en/data/blueprints.xml.append:1198
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_ECM_JAMMER_FIELD\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1082
+#: src-en/data/blueprints.xml.append:1204
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_JAMMER_FIELD\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1083
+#: src-en/data/blueprints.xml.append:1205
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_JAMMER_FIELD\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1092
+#: src-en/data/blueprints.xml.append:1214
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"AUG_LILY_ULTRA_ECM\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1093
+#: src-en/data/blueprints.xml.append:1215
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"AUG_LILY_ULTRA_ECM\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1101
+#: src-en/data/blueprints.xml.append:1223
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"LILY_ECM_TMP_SCRAMBLER\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1102
+#: src-en/data/blueprints.xml.append:1224
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"LILY_ECM_TMP_SCRAMBLER\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1111
+#: src-en/data/blueprints.xml.append:1233
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_FIBER\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1112
+#: src-en/data/blueprints.xml.append:1234
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_BUNKER_FIBER\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1120
+#: src-en/data/blueprints.xml.append:1242
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_STRONG\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1121
+#: src-en/data/blueprints.xml.append:1243
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_STRONG\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1127
+#: src-en/data/blueprints.xml.append:1249
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_STRONG\"]/title"
 msgstr "Двойное плетение [В]"
 
-#: src-en/data/blueprints.xml.append:1128
+#: src-en/data/blueprints.xml.append:1250
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_STRONG\"]/desc"
 msgstr ""
-"Защита Волокнистого лайнера теперь в два раза эффективнее, но ее ремонт "
-"экипажем выполняется в два раза медленнее.\n"
+"Защита Волокнистого лайнера теперь в два раза эффективнее, но ее ремонт экипажем выполняется в два раза медленнее.\n"
 "\n"
-"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но "
-"занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю "
-"версию из категории Бортовых технологий меню Встроенных улучшений."
+"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:1137
+#: src-en/data/blueprints.xml.append:1259
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_HAZARD\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1138
+#: src-en/data/blueprints.xml.append:1260
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_HAZARD\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1144
+#: src-en/data/blueprints.xml.append:1266
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_HAZARD\"]/title"
 msgstr "Слой опасной среды [В]"
 
-#: src-en/data/blueprints.xml.append:1145
+#: src-en/data/blueprints.xml.append:1267
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_HAZARD\"]/desc"
 msgstr ""
-"Волокнистый лайнер теперь также снижает вероятность получения статуса "
-"(пожар, пробоина, оглушение) от попадания снарядов и лучей в корпус.\n"
+"Волокнистый лайнер теперь также снижает вероятность получения статуса (пожар, пробоина, оглушение) от попадания снарядов и лучей в корпус.\n"
 "\n"
-"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но "
-"занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю "
-"версию из категории Бортовых технологий меню Встроенных улучшений."
+"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:1154
+#: src-en/data/blueprints.xml.append:1276
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_PRIORITY\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1155
+#: src-en/data/blueprints.xml.append:1277
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_PRIORITY\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1161
+#: src-en/data/blueprints.xml.append:1283
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_PRIORITY\"]/title"
 msgstr "Динамический приоритет [В]"
 
-#: src-en/data/blueprints.xml.append:1162
+#: src-en/data/blueprints.xml.append:1284
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_PRIORITY\"]/desc"
 msgstr ""
-"Волокнистый лайнер теперь применяет свою защиту (и, следовательно, получает "
-"урон) только в отсеках, где присутствуют союзные члены экипажа.\n"
+"Волокнистый лайнер теперь применяет свою защиту (и, следовательно, получает урон) только в отсеках, где присутствуют союзные члены экипажа.\n"
 "\n"
-"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но "
-"занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю "
-"версию из категории Бортовых технологий меню Встроенных улучшений."
+"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:1171
+#: src-en/data/blueprints.xml.append:1293
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_REGEN\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1172
+#: src-en/data/blueprints.xml.append:1294
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_REGEN\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1178
+#: src-en/data/blueprints.xml.append:1300
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_REGEN\"]/title"
 msgstr "Живые волокна [В]"
 
-#: src-en/data/blueprints.xml.append:1179
+#: src-en/data/blueprints.xml.append:1301
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_REGEN\"]/desc"
 msgstr ""
-"Особый материал из живых волокнистых лайнеров способен компенсировать утечки "
-"энергии на вашем корабле и восстанавливаться естественным образом даже при "
-"отсутствии экипажа.\n"
+"Особый материал из живых волокнистых лайнеров способен компенсировать утечки энергии на вашем корабле и восстанавливаться естественным образом даже при отсутствии экипажа.\n"
 "\n"
-"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но "
-"занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю "
-"версию из категории Бортовых технологий меню Встроенных улучшений."
+"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:1189
+#: src-en/data/blueprints.xml.append:1311
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_AETHER\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1190
+#: src-en/data/blueprints.xml.append:1312
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_FIBER_AETHER\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1196
+#: src-en/data/blueprints.xml.append:1318
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_AETHER\"]/title"
 msgstr "Одежда из эфирного волокна [В]"
 
-#: src-en/data/blueprints.xml.append:1197
+#: src-en/data/blueprints.xml.append:1319
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_AETHER\"]/desc"
 msgstr ""
-"Особая одежда из живых волокон, пропитанных эфиром. Обеспечивает вашему "
-"экипажу 20% снижение урона от всех источников и постоянную регенерацию 2 ОЗ/"
-"с. Экипаж, который обеспечивает бонусную энергию, дополнительно получает "
-"+30% к урону и ремонту.\n"
+"Особая одежда из живых волокон, пропитанных эфиром. Обеспечивает вашему экипажу 20% снижение урона от всех источников и постоянную регенерацию 2 ОЗ/с. Экипаж, который обеспечивает бонусную энергию, дополнительно получает +30% к урону и ремонту.\n"
 "\n"
-"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но "
-"занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю "
-"версию из категории Бортовых технологий меню Встроенных улучшений."
+"Так как это улучшение - [В]нешнее, оно предоставляет свой обычный эффект, но занимает слот модуля. Может быть бесплатно конвертировано во внутреннюю версию из категории Бортовых технологий меню Встроенных улучшений."
 
-#: src-en/data/blueprints.xml.append:1269
+#: src-en/data/blueprints.xml.append:1334
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_ABLATIVE_ARMOR\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1270
+#: src-en/data/blueprints.xml.append:1335
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_ABLATIVE_ARMOR\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1277
+#: src-en/data/blueprints.xml.append:1342
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_SHOCK_NEUTRALIZER\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1278
+#: src-en/data/blueprints.xml.append:1343
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_SHOCK_NEUTRALIZER\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1285
+#: src-en/data/blueprints.xml.append:1350
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_TARGETING_CORE\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1286
+#: src-en/data/blueprints.xml.append:1351
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_TARGETING_CORE\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1293
+#: src-en/data/blueprints.xml.append:1358
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_INFUSION_BAY\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1294
+#: src-en/data/blueprints.xml.append:1359
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_INFUSION_BAY\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1301
+#: src-en/data/blueprints.xml.append:1366
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_ECM_SUITE\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1302
+#: src-en/data/blueprints.xml.append:1367
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_ECM_SUITE\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1309
+#: src-en/data/blueprints.xml.append:1374
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_SYSTEM_BRACERS\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1310
+#: src-en/data/blueprints.xml.append:1375
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_SYSTEM_BRACERS\"]/desc"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1317
+#: src-en/data/blueprints.xml.append:1382
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_AUX_REACTOR\"]/title"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:1383
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_AUX_REACTOR\"]/desc"
+msgstr ""
+
+#: src-en/data/blueprints.xml.append:1391
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_FIBER_LINER\"]/title"
 msgstr ""
 
-#: src-en/data/blueprints.xml.append:1318
+#: src-en/data/blueprints.xml.append:1392
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_FIBER_LINER\"]/desc"
 msgstr ""
