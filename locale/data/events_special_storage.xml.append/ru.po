@@ -4,8 +4,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-07 18:20+0000\n"
-"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"PO-Revision-Date: 2026-12-10 05:33+0000\n"
+"Last-Translator: Aleev <aleev1414@gmail.com>\n"
 "Language-Team: Russian <https://weblate.hyperq.be/projects/lilys-innovations/"
 "dataevents_special_storagexmlappend/ru/>\n"
 "Language: ru\n"
@@ -675,7 +675,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_SENSORS_LILY_SENSORS_EARLYWARNING\"]/choice[@req=\"sensors\""
 " and @lvl=\"2\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:567
 msgid ""
@@ -696,7 +696,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:576
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_SENSORS_LILY_SENSORS_EARLYWARNING\"]/choice[@req=\"EX_LILY_SENSORS_EARLYWARNING\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:582
 msgid ""
@@ -4842,7 +4842,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4129
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_ABILITY\"]/choice[1]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4135
 msgid ""
@@ -4857,7 +4857,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4140
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_ABILITY\"]/choice[2]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4146
 msgid ""
@@ -4872,7 +4872,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4151
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_ABILITY\"]/choice[3]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4158
 msgid ""
@@ -4887,7 +4887,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4163
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_ABILITY\"]/choice[4]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4169
 msgid ""
@@ -4915,7 +4915,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_HEATSINKS\"]/choice[@req=\"lily_aux_reactor\""
 " and @lvl=\"3\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4192
 msgid ""
@@ -4936,7 +4936,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4201
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_HEATSINKS\"]/choice[@req=\"EX_LILY_REACTOR_HEATSINKS\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4207
 msgid ""
@@ -4964,7 +4964,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_CONTAINMENT\"]/choice[@req=\"lily_aux_reactor\""
 " and @lvl=\"2\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4242
 msgid ""
@@ -4985,7 +4985,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4251
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_CONTAINMENT\"]/choice[@req=\"EX_LILY_REACTOR_CONTAINMENT\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4257
 msgid ""
@@ -5013,7 +5013,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_CASING\"]/choice[@req=\"lily_aux_reactor\""
 " and @lvl=\"2\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4292
 msgid ""
@@ -5034,7 +5034,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4301
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_CASING\"]/choice[@req=\"EX_LILY_REACTOR_CASING\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4307
 msgid ""
@@ -5062,7 +5062,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_ABILITIES\"]/choice[@req=\"lily_aux_reactor\""
 " and @lvl=\"5\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4342
 msgid ""
@@ -5083,7 +5083,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4351
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_LILY_AUX_REACTOR_ABILITIES\"]/choice[@req=\"EX_LILY_REACTOR_ABILITIES\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4357
 msgid ""
@@ -5111,7 +5111,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_AETHER_LILY_REACTOR_AETHER\"]/choice[@req=\"lily_aux_reactor\""
 " and @lvl=\"6\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4395
 msgid ""
@@ -5132,7 +5132,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4404
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_AETHER_LILY_REACTOR_AETHER\"]/choice[@req=\"EX_LILY_REACTOR_AETHER\"]/event/choice/text"
-msgstr ""
+msgstr "Продолжить..."
 
 #: src-en/data/events_special_storage.xml.append:4410
 msgid ""
