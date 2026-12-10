@@ -107,3 +107,20 @@ msgstr ""
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_asb_retarget\"]"
 msgstr ""
+
+#: src-en/data/text_misc.xml.append:32
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_aux_reactor\"]"
+msgstr ""
+
+#: src-en/data/text_misc.xml.append:33
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_reactor_system\"]"
+msgstr ""
+
+#: src-en/data/text_misc.xml.append:34
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_battery\"]"
+msgstr ""
+
+#: src-en/data/text_misc.xml.append:35
+msgid ""
+"data/text_misc.xml.append$//text[@name=\"lily_eventtext_battery_subsystem\"]"
+msgstr ""

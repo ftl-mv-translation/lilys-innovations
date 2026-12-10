@@ -107,3 +107,20 @@ msgstr "고성능 전자전 시스템이 대함 포대(ASB)로부터 함선을 �
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_asb_retarget\"]"
 msgstr "(전자전 제어실 - ASB 교란기) 대함 포대(ASB)의 표적을 재설정하여 적함을 사격한다!"
+
+#: src-en/data/text_misc.xml.append:32
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_aux_reactor\"]"
+msgstr ""
+
+#: src-en/data/text_misc.xml.append:33
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_reactor_system\"]"
+msgstr ""
+
+#: src-en/data/text_misc.xml.append:34
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_battery\"]"
+msgstr ""
+
+#: src-en/data/text_misc.xml.append:35
+msgid ""
+"data/text_misc.xml.append$//text[@name=\"lily_eventtext_battery_subsystem\"]"
+msgstr ""

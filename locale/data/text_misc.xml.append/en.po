@@ -109,3 +109,20 @@ msgstr ""
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_asb_retarget\"]"
 msgstr "(ASB Scrambler) Retarget the ASB to fire at the enemy!"
+
+#: src-en/data/text_misc.xml.append:32
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_aux_reactor\"]"
+msgstr "Aux. Reactor"
+
+#: src-en/data/text_misc.xml.append:33
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_reactor_system\"]"
+msgstr "reactor"
+
+#: src-en/data/text_misc.xml.append:34
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_battery\"]"
+msgstr "Backup Battery"
+
+#: src-en/data/text_misc.xml.append:35
+msgid ""
+"data/text_misc.xml.append$//text[@name=\"lily_eventtext_battery_subsystem\"]"
+msgstr "battery subsystem"

@@ -107,3 +107,20 @@ msgstr "在你的先进电子对抗系统保护下，你成功安全地回收了
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_asb_retarget\"]"
 msgstr "（ASB扰频器）将ASB重新定位，瞄准敌方开火！"
+
+#: src-en/data/text_misc.xml.append:32
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_aux_reactor\"]"
+msgstr ""
+
+#: src-en/data/text_misc.xml.append:33
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_reactor_system\"]"
+msgstr ""
+
+#: src-en/data/text_misc.xml.append:34
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_battery\"]"
+msgstr ""
+
+#: src-en/data/text_misc.xml.append:35
+msgid ""
+"data/text_misc.xml.append$//text[@name=\"lily_eventtext_battery_subsystem\"]"
+msgstr ""
