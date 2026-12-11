@@ -4,8 +4,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-10 06:02+0000\n"
-"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"PO-Revision-Date: 2026-12-12 00:28+0000\n"
+"Last-Translator: 土豆老年人 <2685455659@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
 "projects/lilys-innovations/datatext_tooltipsxmlappend/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -27,7 +27,6 @@ msgstr ""
 "统或船员伤害的几率。"
 
 #: src-en/data/text_tooltips.xml.append:4
-#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer\"]"
 msgstr ""
@@ -35,7 +34,6 @@ msgstr ""
 "量。受影响的舱室带有蓝绿色边框。"
 
 #: src-en/data/text_tooltips.xml.append:5
-#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_shock_neutralizer_enemy\"]"
 msgstr ""
@@ -66,14 +64,12 @@ msgstr ""
 "一半。"
 
 #: src-en/data/text_tooltips.xml.append:10
-#, fuzzy
 msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_fiber_liner\"]"
 msgstr ""
 "碳纤维内衬： 通过降低击穿舰船外壳的射弹对船员造成的伤害，来保护你的船员。其自"
 "身会根据吸收的船员伤害值而受损。"
 
 #: src-en/data/text_tooltips.xml.append:11
-#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_fiber_liner_enemy\"]"
 msgstr ""
@@ -105,12 +101,12 @@ msgstr "ECM套件： 发射干扰信号，可影响你方的无人机、导弹�
 
 #: src-en/data/text_tooltips.xml.append:16
 msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor\"]"
-msgstr ""
+msgstr "辅助紧凑型反应堆：为你的飞船系统提供额外电力。受损时具有危险性。"
 
 #: src-en/data/text_tooltips.xml.append:17
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_enemy\"]"
-msgstr ""
+msgstr "辅助紧凑型反应堆：为敌方飞船的系统提供额外电力。受损时具有危险性。"
 
 #: src-en/data/text_tooltips.xml.append:20
 msgid ""
@@ -183,7 +179,6 @@ msgid ""
 msgstr "操控加成： 再生速率提升 20/40/60%。"
 
 #: src-en/data/text_tooltips.xml.append:41
-#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_disabled\"]"
 msgstr "已停用： 主动与被动效果均被禁用，且正在迅速流失累积的充能。"
@@ -204,7 +199,6 @@ msgid ""
 msgstr "激活所携带的重构注射剂。效果："
 
 #: src-en/data/text_tooltips.xml.append:48
-#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_activate_combatstimulant\"]"
 msgstr "激活所携带的战斗兴奋注射剂。效果："
@@ -255,7 +249,6 @@ msgstr ""
 "态。"
 
 #: src-en/data/text_tooltips.xml.append:57
-#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_gaseous\"]"
 msgstr ""
@@ -270,7 +263,6 @@ msgstr ""
 "，则改为移除舰上系统1层离子效果。）治疗 30%生命值，附带 21秒 虚弱状态。"
 
 #: src-en/data/text_tooltips.xml.append:59
-#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_chaotic\"]"
 msgstr ""
@@ -285,7 +277,6 @@ msgstr ""
 "快速窒息，即使他们通常免疫窒息效果。治疗 15%生命值，附带 21秒 虚弱状态。"
 
 #: src-en/data/text_tooltips.xml.append:61
-#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_explosive\"]"
 msgstr ""
@@ -293,7 +284,6 @@ msgstr ""
 "方舰船上的系统则改为修复1格。治疗 15%生命值，附带 14秒 虚弱状态。"
 
 #: src-en/data/text_tooltips.xml.append:62
-#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_infusion_bay_effect_phoenix\"]"
 msgstr ""
@@ -373,7 +363,6 @@ msgstr ""
 "。"
 
 #: src-en/data/text_tooltips.xml.append:78
-#, fuzzy
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_ecm_suite_button_electro\"]"
 msgstr ""
@@ -425,198 +414,206 @@ msgstr ""
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_auto\"]"
 msgstr ""
+"自动模式：点击后让反应堆自行调节控制棒并保持热量设定值。黄色侧边标签表示已开"
+"启。"
 
 #: src-en/data/text_tooltips.xml.append:92
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_scram\"]"
-msgstr ""
+msgstr "紧急停堆：点击后将控制棒完全插入，保持5秒并关闭自动模式。"
 
 #: src-en/data/text_tooltips.xml.append:93
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_cable\"]"
-msgstr ""
+msgstr "电缆%s：点击，然后选择一个系统将反应堆电力输送到其中。"
 
 #: src-en/data/text_tooltips.xml.append:94
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_btn_ability\"]"
-msgstr ""
+msgstr "%s"
 
 #: src-en/data/text_tooltips.xml.append:95
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cd\"]"
-msgstr ""
+msgstr "冷却：%s秒"
 
 #: src-en/data/text_tooltips.xml.append:96
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cd_none\"]"
-msgstr ""
+msgstr "冷却：无"
 
 #: src-en/data/text_tooltips.xml.append:97
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_ready\"]"
-msgstr ""
+msgstr "就绪"
 
 #: src-en/data/text_tooltips.xml.append:98
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_cooldown\"]"
-msgstr ""
+msgstr "冷却中：%s秒"
 
 #: src-en/data/text_tooltips.xml.append:99
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_active\"]"
-msgstr ""
+msgstr "运行中：剩余%s秒"
 
 #: src-en/data/text_tooltips.xml.append:100
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_ability_tank\"]"
-msgstr ""
+msgstr "运行中：正在消耗水箱"
 
 #: src-en/data/text_tooltips.xml.append:101
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_status\"]"
-msgstr ""
+msgstr "堆芯状态：%s"
 
 #: src-en/data/text_tooltips.xml.append:102
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_heat\"]"
-msgstr ""
+msgstr "热量：%s / %s（%s区）"
 
 #: src-en/data/text_tooltips.xml.append:103
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_fission\"]"
-msgstr ""
+msgstr "裂变：%s（安全上限%s）"
 
 #: src-en/data/text_tooltips.xml.append:104
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_water\"]"
-msgstr ""
+msgstr "水量：水箱的%s%%"
 
 #: src-en/data/text_tooltips.xml.append:105
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_power\"]"
-msgstr ""
+msgstr "输出：%s / %s电力"
 
 #: src-en/data/text_tooltips.xml.append:106
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_rod\"]"
-msgstr ""
+msgstr "控制棒：%s%%（指令值%s%%）"
 
 #: src-en/data/text_tooltips.xml.append:107
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_stability\"]"
-msgstr ""
+msgstr "堆芯稳定性：%s%%"
 
 #: src-en/data/text_tooltips.xml.append:108
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_on\"]"
-msgstr ""
+msgstr "散热器回路：已连接。点击左侧按键以切断。"
 
 #: src-en/data/text_tooltips.xml.append:109
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_off\"]"
-msgstr ""
+msgstr "散热器回路：已切断。点击右侧按键以重新连接。"
 
 #: src-en/data/text_tooltips.xml.append:110
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_tip_hs_aug\"]"
-msgstr ""
+msgstr "散热器回路：需要额外散热器增强部件。"
 
 #: src-en/data/text_tooltips.xml.append:111
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_locked\"]"
-msgstr ""
+msgstr "无技能"
 
 #: src-en/data/text_tooltips.xml.append:112
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_locked\"]"
-msgstr ""
+msgstr "未安装任何能力。请从反应堆升级菜单中选择一项。"
 
 #: src-en/data/text_tooltips.xml.append:113
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_rad\"]"
-msgstr ""
+msgstr "辐射排放"
 
 #: src-en/data/text_tooltips.xml.append:114
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_rad\"]"
 msgstr ""
+"排出热量和裂变，并向反应堆舱室及其周围甲板释放辐射。身处其中的船员——无论是你"
+"的还是登舰队的——都会受到辐射伤害。"
 
 #: src-en/data/text_tooltips.xml.append:115
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_water\"]"
-msgstr ""
+msgstr "排水"
 
 #: src-en/data/text_tooltips.xml.append:116
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_water\"]"
-msgstr ""
+msgstr "燃烧水以将堆芯温度拉回下降。持续运行，直到水箱几乎排空或热量回到绿色区域。"
 
 #: src-en/data/text_tooltips.xml.append:117
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_surge\"]"
-msgstr ""
+msgstr "涌流"
 
 #: src-en/data/text_tooltips.xml.append:118
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_surge\"]"
 msgstr ""
+"为每一条已连接电缆的系统提供%s秒额外电力。供电切断时，每条已连接电缆的系统都"
+"会受到离子锁定。"
 
 #: src-en/data/text_tooltips.xml.append:119
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abname_nuke\"]"
-msgstr ""
+msgstr "核爆"
 
 #: src-en/data/text_tooltips.xml.append:120
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_abdesc_nuke\"]"
 msgstr ""
+"将堆芯作为弹头从飞船发射出去。反应堆会一直处于失效状态，直到反应堆外壳被重建"
+"。"
 
 #: src-en/data/text_tooltips.xml.append:121
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_locked\"]"
-msgstr ""
+msgstr "未安装任何能力。"
 
 #: src-en/data/text_tooltips.xml.append:122
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cooldown\"]"
-msgstr ""
+msgstr "冷却中。"
 
 #: src-en/data/text_tooltips.xml.append:123
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_water\"]"
-msgstr ""
+msgstr "水量不足：水箱几乎排空。"
 
 #: src-en/data/text_tooltips.xml.append:124
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cold\"]"
-msgstr ""
+msgstr "堆芯温度过低，无法排放任何物质。"
 
 #: src-en/data/text_tooltips.xml.append:125
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_fission\"]"
-msgstr ""
+msgstr "裂变低于危险上限的1%：无可排放。"
 
 #: src-en/data/text_tooltips.xml.append:126
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_output\"]"
-msgstr ""
+msgstr "无可用于涌流的电力输出。"
 
 #: src-en/data/text_tooltips.xml.append:127
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_cables\"]"
-msgstr ""
+msgstr "没有系统连接到反应堆电缆。"
 
 #: src-en/data/text_tooltips.xml.append:128
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_critical\"]"
-msgstr ""
+msgstr "堆芯未达临界：请先提高裂变或热量。"
 
 #: src-en/data/text_tooltips.xml.append:129
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_level\"]"
-msgstr ""
+msgstr "需要等级%s的反应堆外壳。"
 
 #: src-en/data/text_tooltips.xml.append:130
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"tooltip_lily_aux_reactor_why_missile\"]"
-msgstr ""
+msgstr "导弹架中没有可搭载堆芯的导弹。"
