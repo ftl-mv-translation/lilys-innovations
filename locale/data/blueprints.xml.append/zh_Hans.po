@@ -4,8 +4,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-10 06:02+0000\n"
-"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"PO-Revision-Date: 2026-12-12 00:28+0000\n"
+"Last-Translator: 土豆老年人 <2685455659@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
 "projects/lilys-innovations/datablueprintsxmlappend/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -55,12 +55,16 @@ msgstr ""
 #: src-en/data/blueprints.xml.append:75
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_aux_reactor\"]/title"
-msgstr ""
+msgstr "辅助紧凑型反应堆"
 
 #: src-en/data/blueprints.xml.append:76
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"lily_aux_reactor\"]/desc"
 msgstr ""
+"作为主反应堆的补充而额外安装的辅助反应堆，功率强大但稳定性较差。通过水、热量"
+"和裂变循环发电。4根输出电缆将电力输送至飞船各系统。温度区域：停滞（蓝色）、加"
+"热（黄色）、正常（绿色）、警告（橙色）、危险（红色）、熔毁（黑色）。受损时存"
+"在辐射危险。在极端高温下会熔毁。熔毁后必须完全修复才能重新启动。"
 
 #: src-en/data/blueprints.xml.append:95
 msgid ""
@@ -302,102 +306,129 @@ msgstr ""
 #: src-en/data/blueprints.xml.append:301
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CASING\"]/title"
-msgstr ""
+msgstr "加固外壳"
 
 #: src-en/data/blueprints.xml.append:302
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CASING\"]/desc"
-msgstr ""
+msgstr "开发人员信息"
 
 #: src-en/data/blueprints.xml.append:308
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CASING\"]/title"
-msgstr ""
+msgstr "加固外壳 [X]"
 
 #: src-en/data/blueprints.xml.append:309
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CASING\"]/desc"
 msgstr ""
+"为辅助反应堆提供30%完全无视系统损坏，将受到攻击时的稳定性损失减半，并将破坏速"
+"度减半。\n"
+"\n"
+"\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理"
+"中，内部升级选项下的舰载设备类别中免费内置化。"
 
 #: src-en/data/blueprints.xml.append:318
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CONTAINMENT\"]/title"
-msgstr ""
+msgstr "隔离协议"
 
 #: src-en/data/blueprints.xml.append:319
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_CONTAINMENT\"]/desc"
-msgstr ""
+msgstr "开发人员信息"
 
 #: src-en/data/blueprints.xml.append:325
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CONTAINMENT\"]/title"
-msgstr ""
+msgstr "隔离协议 [X]"
 
 #: src-en/data/blueprints.xml.append:326
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_CONTAINMENT\"]/desc"
 msgstr ""
+"将辅助反应堆舱室的起火几率降低60%，并将船员的辐射伤害降低50%。\n"
+"\n"
+"\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理"
+"中，内部升级选项下的舰载设备类别中免费内置化。"
 
 #: src-en/data/blueprints.xml.append:335
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_AETHER\"]/title"
-msgstr ""
+msgstr "以太控制棒"
 
 #: src-en/data/blueprints.xml.append:336
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_AETHER\"]/desc"
-msgstr ""
+msgstr "开发人员信息"
 
 #: src-en/data/blueprints.xml.append:342
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_AETHER\"]/title"
-msgstr ""
+msgstr "以太控制棒 [X]"
 
 #: src-en/data/blueprints.xml.append:343
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_AETHER\"]/desc"
 msgstr ""
+"为辅助反应堆配备一根以太锻造的控制棒。堆芯通过温度自我调节：热量使反应减弱，"
+"低温使反应增强，因此控制棒的设置稳定在某个温度上，而非某个速率上，炽热的堆芯"
+"会自行平息而非失控。低温堆芯则处于最灵敏状态，快速拔出控制棒仍会引发功率骤增—"
+"—但快速插入控制棒现在会关闭堆芯而非引发功率骤增，且无论控制棒拔出多远，堆芯都"
+"无法被驱动至超过轰鸣状态。需要以太科技。\n"
+"\n"
+"\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理"
+"中，内部升级选项下的舰载设备类别中免费内置化。"
 
 #: src-en/data/blueprints.xml.append:352
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_ABILITIES\"]/title"
-msgstr ""
+msgstr "反应堆能力"
 
 #: src-en/data/blueprints.xml.append:353
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_ABILITIES\"]/desc"
-msgstr ""
+msgstr "开发人员信息"
 
 #: src-en/data/blueprints.xml.append:359
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_ABILITIES\"]/title"
-msgstr ""
+msgstr "反应堆能力 [X]"
 
 #: src-en/data/blueprints.xml.append:360
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_ABILITIES\"]/desc"
 msgstr ""
+"解锁辅助反应堆的能力键，并允许安装和切换一项能力。可用能力：排水、辐射排放、"
+"涌流和核爆。\n"
+"\n"
+"\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理"
+"中，内部升级选项下的舰载设备类别中免费内置化。"
 
 #: src-en/data/blueprints.xml.append:369
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_HEATSINKS\"]/title"
-msgstr ""
+msgstr "额外散热器"
 
 #: src-en/data/blueprints.xml.append:370
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_REACTOR_HEATSINKS\"]/desc"
-msgstr ""
+msgstr "开发者信息"
 
 #: src-en/data/blueprints.xml.append:376
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_HEATSINKS\"]/title"
-msgstr ""
+msgstr "额外散热器 [X]"
 
 #: src-en/data/blueprints.xml.append:377
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_REACTOR_HEATSINKS\"]/desc"
 msgstr ""
+"为辅助反应堆增加一个散热器组件。已连接的散热器会将热量从堆芯中抽出，但随着充"
+"满会导致饱和并使导热变差。可在反应堆面板上切换。\n"
+"\n"
+"\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管理"
+"中，内部升级选项下的舰载设备类别中免费内置化。"
 
 #: src-en/data/blueprints.xml.append:386
 msgid ""
@@ -513,7 +544,6 @@ msgid ""
 msgstr "集成神经链路网络(驾驶系统) [X]"
 
 #: src-en/data/blueprints.xml.append:465
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_PILOT\"]/desc"
 msgstr ""
@@ -538,7 +568,6 @@ msgid ""
 msgstr "集成神经链路网络 (传感器) [X]"
 
 #: src-en/data/blueprints.xml.append:482
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_SENSORS\"]/desc"
 msgstr ""
@@ -563,7 +592,6 @@ msgid ""
 msgstr "集成神经链路网络 (舱门系统) [X]"
 
 #: src-en/data/blueprints.xml.append:499
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_INN_DOORS\"]/desc"
 msgstr ""
@@ -734,7 +762,6 @@ msgid ""
 msgstr "以太灌注装甲 [X]"
 
 #: src-en/data/blueprints.xml.append:620
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_AETHER_ARMOR\"]/desc"
 msgstr ""
@@ -984,7 +1011,6 @@ msgid ""
 msgstr "活性金属支架 [X]"
 
 #: src-en/data/blueprints.xml.append:820
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_BRACERS_REGEN\"]/desc"
 msgstr ""
@@ -1083,7 +1109,6 @@ msgid ""
 msgstr "星区扫描仪 [X]"
 
 #: src-en/data/blueprints.xml.append:892
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SECTOR_SCANNER\"]/desc"
 msgstr ""
@@ -1096,22 +1121,26 @@ msgstr ""
 #: src-en/data/blueprints.xml.append:901
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SENSORS_EARLYWARNING\"]/title"
-msgstr ""
+msgstr "预警系统"
 
 #: src-en/data/blueprints.xml.append:902
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"UPG_LILY_SENSORS_EARLYWARNING\"]/desc"
-msgstr ""
+msgstr "开发人员信息"
 
 #: src-en/data/blueprints.xml.append:908
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SENSORS_EARLYWARNING\"]/title"
-msgstr ""
+msgstr "预警系统 [X]"
 
 #: src-en/data/blueprints.xml.append:909
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_SENSORS_EARLYWARNING\"]/desc"
 msgstr ""
+"显示指示器，敌方的弹丸抵达你的飞船之前标示其来袭方向。需要传感器等级2。\n"
+"\n"
+"\t\t[外] - 作为外置部件，该部件将正常提供效果，但占用一个部件槽位。可在星舰管"
+"理中，内部升级选项下的舰载设备类别中免费内置化。"
 
 #: src-en/data/blueprints.xml.append:918
 msgid ""
@@ -1153,7 +1182,6 @@ msgid ""
 msgstr "备用维修协议[X]"
 
 #: src-en/data/blueprints.xml.append:943
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_CLONEBAY_REGEN\"]/desc"
 msgstr ""
@@ -1446,7 +1474,6 @@ msgid ""
 msgstr "超载协议[X]"
 
 #: src-en/data/blueprints.xml.append:1154
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_ECM_SUPERCHARGE\"]/desc"
 msgstr ""
@@ -1536,7 +1563,6 @@ msgid ""
 msgstr "明科夫斯基张量效应器"
 
 #: src-en/data/blueprints.xml.append:1215
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"AUG_LILY_ULTRA_ECM\"]/desc"
 msgstr ""
@@ -1654,7 +1680,6 @@ msgid ""
 msgstr "活体纤维 [X]"
 
 #: src-en/data/blueprints.xml.append:1301
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_LILY_FIBER_REGEN\"]/desc"
 msgstr ""
@@ -1752,12 +1777,12 @@ msgstr "开发人员信息"
 #: src-en/data/blueprints.xml.append:1382
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_AUX_REACTOR\"]/title"
-msgstr ""
+msgstr "辅助反应堆予礼"
 
 #: src-en/data/blueprints.xml.append:1383
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"BOON_LILY_AUX_REACTOR\"]/desc"
-msgstr ""
+msgstr "开发者信息"
 
 #: src-en/data/blueprints.xml.append:1391
 msgid ""
