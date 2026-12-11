@@ -4,8 +4,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-10 06:02+0000\n"
-"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"PO-Revision-Date: 2026-12-12 00:28+0000\n"
+"Last-Translator: 土豆老年人 <2685455659@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
 "projects/lilys-innovations/dataevents_special_mainxmlappend/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -19,7 +19,6 @@ msgid ""
 msgstr "Lily的革新宣传海报。"
 
 #: src-en/data/events_special_main.xml.append:29
-#, fuzzy
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/text"
 msgstr ""
@@ -29,7 +28,7 @@ msgstr ""
 "\n"
 "附注：优惠活动细则：\n"
 "1） 欲享受本优惠，您的星舰必须已配备以下 任一 “标准”系统：护盾、医疗舱、克隆"
-"舱、备用电池。\n"
+"舱、黑客、备用电池。\n"
 "2） 相应的原有系统（特殊情况下除外**）将被移除，以便为您全新的创新系统腾出空"
 "间。\n"
 "3） 本优惠活动 每艘飞船/每位船长仅限参与一次。\n"
@@ -37,7 +36,7 @@ msgstr ""
 "附加优惠：系统拓展器\n"
 "一项全新的尖端技术，让您的飞船能够额外支持一整套全新系统！\n"
 "今日即免费获取！\n"
-"（注：额外的系统槽位将通过削弱船体结构 三分之一 来获得必要空间。）\n"
+"（注：该额外槽位以牺牲你三分之一的船体值为代价，以便为其腾出空间）\n"
 "\n"
 "你注意到海报下方有一个输入接口，它已经识别了你和你的星舰身份码。"
 
@@ -72,7 +71,6 @@ msgid ""
 msgstr "（护盾）安装烧蚀装甲系统。"
 
 #: src-en/data/events_special_main.xml.append:66
-#, fuzzy
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"shields\"]/event/text"
@@ -101,7 +99,6 @@ msgid ""
 msgstr "（黑客）安装ECM套件系统。"
 
 #: src-en/data/events_special_main.xml.append:84
-#, fuzzy
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"hacking\"]/event/text"
@@ -130,7 +127,6 @@ msgid ""
 msgstr "（医疗舱）安装强化注射舱系统。"
 
 #: src-en/data/events_special_main.xml.append:102
-#, fuzzy
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"medbay\"]/event/text"
@@ -159,7 +155,6 @@ msgid ""
 msgstr "（克隆舱）安装强化注射舱系统。"
 
 #: src-en/data/events_special_main.xml.append:120
-#, fuzzy
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"clonebay\"]/event/text"
@@ -188,7 +183,6 @@ msgid ""
 msgstr "（备用电池）安装震荡中和器子系统。"
 
 #: src-en/data/events_special_main.xml.append:138
-#, fuzzy
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"battery\"]/event/text"
@@ -214,19 +208,21 @@ msgstr ""
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"lily_aux_reactor\"]/text"
-msgstr ""
+msgstr "（无辅助反应堆）安装辅助紧凑型反应堆系统。"
 
 #: src-en/data/events_special_main.xml.append:156
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"lily_aux_reactor\"]/event/text"
 msgstr ""
+"您指示终端为您星舰安装新系统。\n"
+"\"确认。对您星舰的改装工作即将开始……\""
 
 #: src-en/data/events_special_main.xml.append:159
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"lily_aux_reactor\"]/event/choice/text"
-msgstr ""
+msgstr "继续..."
 
 #: src-en/data/events_special_main.xml.append:161
 msgid ""
@@ -234,6 +230,8 @@ msgid ""
 " and "
 "@lvl=\"0\"]/event/choice[@req=\"lily_aux_reactor\"]/event/choice/event/text"
 msgstr ""
+"系统开始对您的飞船进行改装，并迅速完成。\n"
+"“既定工作额度：已完成。与您合作愉快。”"
 
 #: src-en/data/events_special_main.xml.append:173
 msgid ""
@@ -254,7 +252,6 @@ msgid ""
 msgstr "安装一个附加系统槽位。"
 
 #: src-en/data/events_special_main.xml.append:187
-#, fuzzy
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"mods_lilyinno_systemslotbonus\""
 " and @lvl=\"0\"]/event/text"
