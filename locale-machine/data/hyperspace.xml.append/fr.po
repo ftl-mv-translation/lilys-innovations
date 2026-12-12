@@ -5,45 +5,45 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src-en/data/hyperspace.xml.append:1737
+#: src-en/data/hyperspace.xml.append:1847
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[7]/mod-"
 "append:page/section/@text"
 msgstr "Dons de Corby (LilyInno)"
 
-#: src-en/data/hyperspace.xml.append:1739
+#: src-en/data/hyperspace.xml.append:1849
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_ABLATIVE_ARMOR\"]/name"
 msgstr "Don d'Ablation"
 
-#: src-en/data/hyperspace.xml.append:1740
+#: src-en/data/hyperspace.xml.append:1850
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_ABLATIVE_ARMOR\"]/secretDescription"
 msgstr "Recevez le Don d'Ablation de Corby."
 
-#: src-en/data/hyperspace.xml.append:1741
+#: src-en/data/hyperspace.xml.append:1851
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_ABLATIVE_ARMOR\"]/description"
 msgstr ""
 "Montrez un système de blindage ablatif amélioré à Corby. Tant qu'il est en "
 "effet ; Répare 1 point de coque gratuitement à chaque saut."
 
-#: src-en/data/hyperspace.xml.append:1742
+#: src-en/data/hyperspace.xml.append:1852
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_ABLATIVE_ARMOR\"]/header"
 msgstr "Don reçu"
 
-#: src-en/data/hyperspace.xml.append:1747
+#: src-en/data/hyperspace.xml.append:1857
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_TARGETING_CORE\"]/name"
 msgstr "Don de Ciblage"
 
-#: src-en/data/hyperspace.xml.append:1748
+#: src-en/data/hyperspace.xml.append:1858
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_TARGETING_CORE\"]/secretDescription"
 msgstr "Recevez le Don de Ciblage de Corby."
 
-#: src-en/data/hyperspace.xml.append:1749
+#: src-en/data/hyperspace.xml.append:1859
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_TARGETING_CORE\"]/description"
 msgstr ""
@@ -51,22 +51,22 @@ msgstr ""
 " en effet ; Accorde +10 de précision supplémentaire à toutes vos armes et "
 "drones."
 
-#: src-en/data/hyperspace.xml.append:1750
+#: src-en/data/hyperspace.xml.append:1860
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_TARGETING_CORE\"]/header"
 msgstr "Don reçu"
 
-#: src-en/data/hyperspace.xml.append:1755
+#: src-en/data/hyperspace.xml.append:1865
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_INFUSION_BAY\"]/name"
 msgstr "Don d'Infusion"
 
-#: src-en/data/hyperspace.xml.append:1756
+#: src-en/data/hyperspace.xml.append:1866
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_INFUSION_BAY\"]/secretDescription"
 msgstr "Recevez le Don d'Infusion de Corby."
 
-#: src-en/data/hyperspace.xml.append:1757
+#: src-en/data/hyperspace.xml.append:1867
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_INFUSION_BAY\"]/description"
 msgstr ""
@@ -74,22 +74,22 @@ msgstr ""
 "effet ; x0.75 santé max et x0.5 tous les dégâts subis dans vos installations"
 " médicales."
 
-#: src-en/data/hyperspace.xml.append:1758
+#: src-en/data/hyperspace.xml.append:1868
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_INFUSION_BAY\"]/header"
 msgstr "Don reçu"
 
-#: src-en/data/hyperspace.xml.append:1763
+#: src-en/data/hyperspace.xml.append:1873
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_ECM_SUITE\"]/name"
 msgstr "Don de GÉ"
 
-#: src-en/data/hyperspace.xml.append:1764
+#: src-en/data/hyperspace.xml.append:1874
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_ECM_SUITE\"]/secretDescription"
 msgstr "Recevez le Don de GÉ de Corby."
 
-#: src-en/data/hyperspace.xml.append:1765
+#: src-en/data/hyperspace.xml.append:1875
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_ECM_SUITE\"]/description"
 msgstr ""
@@ -97,22 +97,22 @@ msgstr ""
 "; -10% et -20% sur la vitesse de recharge des armes et des boucliers ennemis"
 " respectivement."
 
-#: src-en/data/hyperspace.xml.append:1766
+#: src-en/data/hyperspace.xml.append:1876
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_ECM_SUITE\"]/header"
 msgstr "Don reçu"
 
-#: src-en/data/hyperspace.xml.append:1771
+#: src-en/data/hyperspace.xml.append:1881
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_SHOCK_NEUTRALIZER\"]/name"
 msgstr "Don de Neutralisation"
 
-#: src-en/data/hyperspace.xml.append:1772
+#: src-en/data/hyperspace.xml.append:1882
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_SHOCK_NEUTRALIZER\"]/secretDescription"
 msgstr "Recevez le Don de Neutralisation de Corby."
 
-#: src-en/data/hyperspace.xml.append:1773
+#: src-en/data/hyperspace.xml.append:1883
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_SHOCK_NEUTRALIZER\"]/description"
 msgstr ""
@@ -120,22 +120,22 @@ msgstr ""
 " est en effet ; Les minuteurs d'ions sur votre vaisseau se dissipent 10% "
 "plus vite."
 
-#: src-en/data/hyperspace.xml.append:1774
+#: src-en/data/hyperspace.xml.append:1884
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_SHOCK_NEUTRALIZER\"]/header"
 msgstr "Don reçu"
 
-#: src-en/data/hyperspace.xml.append:1779
+#: src-en/data/hyperspace.xml.append:1889
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_SYSTEM_BRACERS\"]/name"
 msgstr "Don de Renforcement"
 
-#: src-en/data/hyperspace.xml.append:1780
+#: src-en/data/hyperspace.xml.append:1890
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_SYSTEM_BRACERS\"]/secretDescription"
 msgstr "Recevez le Don de Renforcement de Corby."
 
-#: src-en/data/hyperspace.xml.append:1781
+#: src-en/data/hyperspace.xml.append:1891
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_SYSTEM_BRACERS\"]/description"
 msgstr ""
@@ -143,40 +143,64 @@ msgstr ""
 " en effet ; Le malus de vitesse de réparation des renforts système est "
 "supprimé."
 
-#: src-en/data/hyperspace.xml.append:1782
+#: src-en/data/hyperspace.xml.append:1892
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_SYSTEM_BRACERS\"]/header"
 msgstr "Don reçu"
 
-#: src-en/data/hyperspace.xml.append:1787
+#: src-en/data/hyperspace.xml.append:1897
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_FIBER_LINER\"]/name"
 msgstr "Don de Fibres"
 
-#: src-en/data/hyperspace.xml.append:1788
+#: src-en/data/hyperspace.xml.append:1898
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_FIBER_LINER\"]/secretDescription"
 msgstr "Recevez le Don de Fibres de Corby."
 
-#: src-en/data/hyperspace.xml.append:1789
+#: src-en/data/hyperspace.xml.append:1899
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_FIBER_LINER\"]/description"
 msgstr ""
 "Montrez un sous-système de doublure en fibre amélioré à Corby. Tant qu'il "
 "est en effet ; Votre équipage subit x0.85 dégâts de toutes les sources."
 
-#: src-en/data/hyperspace.xml.append:1790
+#: src-en/data/hyperspace.xml.append:1900
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_FIBER_LINER\"]/header"
 msgstr "Don reçu"
 
-#: src-en/data/hyperspace.xml.append:1813
+#: src-en/data/hyperspace.xml.append:1905
+msgid ""
+"data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_AUX_REACTOR\"]/name"
+msgstr "Don d'Irradiation"
+
+#: src-en/data/hyperspace.xml.append:1906
+msgid ""
+"data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_AUX_REACTOR\"]/secretDescription"
+msgstr "Recevoir le Don d'Irradiation de Corby."
+
+#: src-en/data/hyperspace.xml.append:1907
+msgid ""
+"data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_AUX_REACTOR\"]/description"
+msgstr ""
+"Montrer un réacteur auxiliaire compact amélioré à Corby. Tant qu'il est "
+"actif ; l'équipage ennemi à bord de votre vaisseau subit 1 point de dégâts "
+"par seconde, et 4 points supplémentaires par seconde dans la salle du "
+"réacteur. Les drones ennemis ne subissent que x0,1."
+
+#: src-en/data/hyperspace.xml.append:1908
+msgid ""
+"data/hyperspace.xml.append$//achievement[@name=\"ACH_BOON_LILY_AUX_REACTOR\"]/header"
+msgstr "Don reçu"
+
+#: src-en/data/hyperspace.xml.append:1931
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod:findLike/mod-"
 "append:category[1]/customTitle"
 msgstr "SYSTÈMES D'INNOVATION"
 
-#: src-en/data/hyperspace.xml.append:1830
+#: src-en/data/hyperspace.xml.append:1948
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod:findLike/mod-"
 "append:category[2]/customTitle"

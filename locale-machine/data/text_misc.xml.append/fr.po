@@ -62,42 +62,67 @@ msgstr "Suite de guerre électronique"
 msgid "data/text_misc.xml.append$//text[@name=\"lily_ecm_suite_installed\"]"
 msgstr "Système de suite de GÉ installé"
 
-#: src-en/data/text_misc.xml.append:19
+#: src-en/data/text_misc.xml.append:17
+msgid "data/text_misc.xml.append$//text[@name=\"lily_aux_reactor\"]"
+msgstr "Réacteur auxiliaire compact"
+
+#: src-en/data/text_misc.xml.append:18
+msgid "data/text_misc.xml.append$//text[@name=\"lily_aux_reactor_installed\"]"
+msgstr "Système de réacteur auxiliaire compact installé"
+
+#: src-en/data/text_misc.xml.append:21
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_medbay1\"]"
 msgstr ""
 
-#: src-en/data/text_misc.xml.append:20
+#: src-en/data/text_misc.xml.append:22
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_medbay2\"]"
 msgstr "Baie d'infusion"
 
-#: src-en/data/text_misc.xml.append:21
+#: src-en/data/text_misc.xml.append:23
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_infusion_bay1\"]"
 msgstr "infirmerie"
 
-#: src-en/data/text_misc.xml.append:22
+#: src-en/data/text_misc.xml.append:24
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_infusion_bay2\"]"
 msgstr "baie d'infusion"
 
-#: src-en/data/text_misc.xml.append:23
+#: src-en/data/text_misc.xml.append:25
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_pds_disable1\"]"
 msgstr "Dilueur de signal"
 
-#: src-en/data/text_misc.xml.append:24
+#: src-en/data/text_misc.xml.append:26
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_suite1\"]"
 msgstr "Suite de guerre électronique"
 
-#: src-en/data/text_misc.xml.append:26
+#: src-en/data/text_misc.xml.append:28
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_asb_salvage_choice\"]"
 msgstr "(Brouilleur de BAV) Continuez sans crainte de la BAV."
 
-#: src-en/data/text_misc.xml.append:27
+#: src-en/data/text_misc.xml.append:29
 msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_asb_salvage\"]"
 msgstr ""
 "Avec votre GÉ avancée vous protégeant de la BAV, vous réussissez à récupérer"
 " des ressources en toute sécurité."
 
-#: src-en/data/text_misc.xml.append:28
+#: src-en/data/text_misc.xml.append:30
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"lily_eventtext_ecm_asb_retarget\"]"
 msgstr "(Brouilleur de BAV) Reciblez la BAV pour tirer sur l'ennemi !"
+
+#: src-en/data/text_misc.xml.append:32
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_aux_reactor\"]"
+msgstr "Réacteur aux."
+
+#: src-en/data/text_misc.xml.append:33
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_reactor_system\"]"
+msgstr "réacteur"
+
+#: src-en/data/text_misc.xml.append:34
+msgid "data/text_misc.xml.append$//text[@name=\"lily_eventtext_battery\"]"
+msgstr "Batterie de secours"
+
+#: src-en/data/text_misc.xml.append:35
+msgid ""
+"data/text_misc.xml.append$//text[@name=\"lily_eventtext_battery_subsystem\"]"
+msgstr "sous-système de batterie"
