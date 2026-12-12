@@ -23,10 +23,11 @@ msgstr ""
 msgid ""
 "data/events_special_boons.xml.append$//event[@name=\"BOON_SELECT_LILY_TARGETING_CORE\"]/text"
 msgstr ""
-"De nulle part, vous entendez une voix vous parler. \"Don de [Ciblage] i-i-"
-"installé. Installé ! Le don fournit : +10 (%) de précision supplémentaire à "
-"toutes vos armes et drones.. Si -vous- voyez un p-p-précédent challenger ; "
-"remerciez-le. Je vous conseille de -me- visiter également.\""
+"De nulle part, vous entendez une voix vous parler. \" Don de [Ciblage] i-i-"
+"installé. Installé ! Le don fournit : +10 (%) de précision supplémentaire "
+"pour toutes vos armes et drones. Si -vous- êtes témoin d'un p-p-précédent "
+"challenger ; remerciez-le. Je vous conseille de me -rendre- visite "
+"également. \""
 
 #: src-en/data/events_special_boons.xml.append:16
 msgid ""
@@ -104,4 +105,20 @@ msgstr ""
 #: src-en/data/events_special_boons.xml.append:66
 msgid ""
 "data/events_special_boons.xml.append$//event[@name=\"BOON_SELECT_LILY_FIBER_LINER\"]/choice/text"
+msgstr ""
+
+#: src-en/data/events_special_boons.xml.append:73
+msgid ""
+"data/events_special_boons.xml.append$//event[@name=\"BOON_SELECT_LILY_AUX_REACTOR\"]/text"
+msgstr ""
+"De nulle part, vous entendez une voix vous parler. \" Don d'[Irradiation] "
+"i-i-installé. Installé ! Le don fournit : l'équipage ennemi à bord de votre "
+"vaisseau perd 1 PV par seconde, et 4 dans la salle du r-r-réacteur. Leurs "
+"drones dépérissent dix fois plus lentement. Si -vous- êtes témoin d'un p-p-"
+"précédent challenger ; remerciez-le. Je vous conseille de me -rendre- visite"
+" également. \""
+
+#: src-en/data/events_special_boons.xml.append:76
+msgid ""
+"data/events_special_boons.xml.append$//event[@name=\"BOON_SELECT_LILY_AUX_REACTOR\"]/choice/text"
 msgstr ""

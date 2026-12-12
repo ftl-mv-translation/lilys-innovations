@@ -1,7 +1,7 @@
 {
   "lang": "fr",
   "originalLang": "en",
-  "version": "1.8.5",
+  "version": "1.9.1",
   "translation": {
     "Ablative Armor": {
       "advanced": {
@@ -87,6 +87,28 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Augmente le taux de dissipation ionique de la salle ciblée, aidant soit à récupérer des armes ioniques, soit à réduire le temps de recharge. Fournit également de l'énergie bonus à cette salle pendant les tempêtes ioniques ou près des pulsars."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Aux. Compact Reactor": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Réacteur auxiliaire compact"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "An extra reactor installed to supplement the main one, powerful but less stable. Produces power from a water, heat and fission cycle. 4 output cables route power to ship systems. Heat zones: Stall (blue), Heating (yellow), Nominal (green), Warning (orange), Danger (red), Meltdown (black). Radiation hazard when damaged. Melts down at extreme heat. Must be fully repaired to restart after meltdown.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Un réacteur supplémentaire installé pour compléter le réacteur principal, puissant mais moins stable. Il produit de l'énergie à partir d'un cycle eau, chaleur et fission. 4 câbles de sortie acheminent l'énergie vers les systèmes du vaisseau. Zones de température : Arrêt (bleu), Chauffage (jaune), Nominal (vert), Avertissement (orange), Danger (rouge), Fusion (noir). Risque de radiation lorsqu'il est endommagé. Entre en fusion en cas de chaleur extrême. Doit être entièrement réparé pour redémarrer après une fusion."
         }
       },
       "deepl": "",
@@ -534,6 +556,171 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Le système d'oxygène fournit une petite quantité d'oxygène dans la salle du système même s'il est détruit ou désactivé.\n\n[X] - En tant qu'amélioration externe, cette augmentation fournit son effet normal mais occupe un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie technologie de bord."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Reinforced Casing": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Revêtement renforcé"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Reinforced Casing [X]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Revêtement renforcé [X]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Provides the reactor with a 30% chance to shrug off system damage outright, halves the stability lost when it is hit, and halves sabotage speed.\n    \n        [X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Offre au réacteur 30 % de chances d'ignorer les dégâts au système, divise par deux la perte de stabilité lorsqu'il est touché et divise par deux la vitesse de sabotage.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Containment Protocols": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Protocoles de confinement"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Containment Protocols [X]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Protocoles de confinement [X]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Reduces fire start chance in the reactor room by 60% and crew radiation damage by 50%.\n    \n        [X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Réduit de 60 % le risque d'incendie dans la salle du réacteur et de 50 % les dégâts de radiation subis par l'équipage.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Aether Control Rod": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Barre de contrôle à l'éther"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Aether Control Rod [X]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Barre de contrôle à l'éther [X]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Fits the reactor with an aether-forged control rod. The core regulates itself by temperature: heat dulls the reaction and cold sharpens it, so a rod setting settles at a temperature instead of at a rate, and a hot core will quieten itself rather than run away. A cold core is the sharp end, and a fast rod pull still spikes it - but a fast rod insertion now shuts the core down instead of spiking it, and the core cannot be driven past a dull roar no matter how far the rod is pulled. Requires aether tech.\n\n        [X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Équipe le réacteur d'une barre de contrôle forgée à l'éther. Le cœur s'autorégule en fonction de la température : la chaleur ralentit la réaction et le froid l'accélère. Le réglage de la barre se stabilise donc sur une température plutôt que sur un taux, et un cœur chaud se calmera plutôt que de s'emballer. Un cœur froid est le point critique, et retirer rapidement la barre provoque toujours un pic, mais insérer rapidement la barre éteint maintenant le cœur au lieu de provoquer un pic, et le cœur ne peut pas dépasser un niveau modéré, peu importe à quel point la barre est retirée. Requiert une technologie éthérée.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Reactor Abilities": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Capacités du réacteur"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Reactor Abilities [X]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Capacités du réacteur [X]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Unlocks the reactor's ability key and allows one ability to be installed and swapped. Available abilities: Water Dump, Radiation Vent, Surge and Nuke.\n\n        [X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Déverrouille la touche de capacité du réacteur et permet d'installer et d'échanger une capacité. Capacités disponibles : Vidange d'eau, Évent de radiation, Surcharge et Nuke.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Extra Heatsinks": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Dissipateurs thermiques supplémentaires"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Extra Heatsinks [X]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Dissipateurs thermiques supplémentaires [X]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Adds a heatsink bank to the reactor. A connected sink pulls heat out of the core, but saturates and conducts worse as it fills. Toggle it from the reactor panel.\n    \n        [X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Ajoute une batterie de dissipateurs thermiques au réacteur. Un dissipateur connecté extrait la chaleur du cœur, mais se sature et conduit moins bien à mesure qu'il se remplit. Activez-le depuis le panneau du réacteur.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
         }
       },
       "deepl": "",
@@ -1065,15 +1252,11 @@
       "machine": "",
       "done": false
     },
-    "Allows effects that trigger on hull damage trigger on armor damage as well.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+    "Allows effects that trigger on hull damage to trigger on armor damage as well.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Permet aux effets qui se déclenchent sur les dégâts de coque de se déclencher également sur les dégâts de blindage.\n    \n\t\t[X] - Amélioration externe fournissant son effet mais occupant un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologies embarquées."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Permet aux effets qui se déclenchent sur les dégâts de coque de se déclencher également sur les dégâts de blindage.\n\n[X] - En tant qu'amélioration externe, cette augmentation fournit son effet normal mais occupe un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie technologie de bord."
+          "text": "Permet aux effets qui se déclenchent en cas de dégâts à la coque de se déclencher également en cas de dégâts à l'armure.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
         }
       },
       "deepl": "",
@@ -1155,15 +1338,11 @@
       "machine": "",
       "done": false
     },
-    "Increases chance to resist armor and hull damage by 10% and allows Ablative Armor layers benefit from resist chance.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+    "Increases chance to resist armor and hull damage by 10% and allows Ablative Armor layers to benefit from resist chance.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Augmente les chances de résister aux dégâts de blindage et de coque de 10% et permet aux couches de Blindage Ablatif de bénéficier des chances de résistance.\n    \n\t\t[X] - Amélioration externe fournissant son effet mais occupant un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologies embarquées."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Augmente les chances de résister aux dégâts de blindage et de coque de 10% et permet aux couches de blindage ablatif de bénéficier des chances de résistance.\n\n[X] - En tant qu'amélioration externe, cette augmentation fournit son effet normal mais occupe un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie technologie de bord."
+          "text": "Augmente de 10 % les chances de résister aux dégâts de l'armure et de la coque et permet aux couches d'armure ablative de bénéficier des chances de résistance.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
         }
       },
       "deepl": "",
@@ -1245,15 +1424,11 @@
       "machine": "",
       "done": false
     },
-    "Shock Neutralizer also provide half of its bonus to rooms adjancent to target.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+    "Shock Neutralizer also provides half of its bonus to rooms adjacent to the target.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Le Neutraliseur de Choc fournit également la moitié de son bonus aux pièces adjacentes à la cible.\n    \n\t\t[X] - Amélioration externe fournissant son effet mais occupant un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologies embarquées."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Le neutraliseur de choc fournit également la moitié de son bonus aux salles adjacentes à la cible.\n\n[X] - En tant qu'amélioration externe, cette augmentation fournit son effet normal mais occupe un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie technologie de bord."
+          "text": "Le neutralisateur de choc fournit également la moitié de son bonus aux pièces adjacentes à la cible.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
         }
       },
       "deepl": "",
@@ -1761,15 +1936,44 @@
       "machine": "",
       "done": false
     },
-    "Allows you to collect more information about sectors on you journey, revealing the exact names of all of them when making an inter-sector jump.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+    "Allows you to collect more information about sectors on your journey, revealing the exact names of all of them when making an inter-sector jump.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous permet de collecter plus d'informations sur les secteurs de votre voyage, révélant les noms exacts de tous lors d'un saut inter-secteurs.\n    \n\t\t[X] - Amélioration externe fournissant son effet mais occupant un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologies embarquées."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous permet de collecter plus d'informations sur les secteurs de votre voyage, révélant les noms exacts de chacun lors d'un saut inter-secteur.\n\n[X] - En tant qu'amélioration externe, cette augmentation fournit son effet normal mais occupe un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie technologie de bord."
+          "text": "Vous permet de collecter plus d'informations sur les secteurs au cours de votre voyage, révélant le nom exact de chacun d'eux lors d'un saut intersectoriel.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Early Warning System": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Système d'alerte précoce"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Early Warning System [X]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Système d'alerte précoce [X]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Displays indicators showing the direction from which incoming enemy projectiles will arrive before they reach your ship. Requires Sensors level 2.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Affiche des indicateurs montrant la direction d'où arriveront les projectiles ennemis entrants avant qu'ils n'atteignent votre vaisseau. Requiert des capteurs de niveau 2.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
         }
       },
       "deepl": "",
@@ -1851,15 +2055,11 @@
       "machine": "",
       "done": false
     },
-    "Slowly repairs your clonebay system even with absence of crew.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+    "Slowly repairs your clonebay system even in the absence of crew.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Répare lentement votre salle des clones même en l'absence d'équipage.\n    \n\t\t[X] - Amélioration externe fournissant son effet mais occupant un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologies de Bord."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Répare lentement votre système de salle des clones même en l'absence d'équipage.\n\n[X] - En tant qu'amélioration externe, cette augmentation fournit son effet normal mais occupe un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie technologie de bord."
+          "text": "Répare lentement votre salle des clones même en l'absence d'équipage.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
         }
       },
       "deepl": "",
@@ -2391,15 +2591,11 @@
       "machine": "",
       "done": false
     },
-    "ECM gains an ability that temporary doubles its recharge speed, but prevents use of other abilities while it's active.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+    "ECM gains an ability that temporarily doubles its recharge speed, but prevents use of other abilities while it's active.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "L'ECM gagne une capacité qui double temporairement sa vitesse de recharge, mais empêche l'utilisation d'autres capacités tant qu'elle est active.\n    \n\t\t[X] - Amélioration externe fournissant son effet mais occupant un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologies embarquées."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "La suite de guerre électronique gagne une capacité qui double temporairement sa vitesse de recharge, mais empêche l'utilisation d'autres capacités tant qu'elle est active.\n\n[X] - En tant qu'amélioration externe, cette augmentation fournit son effet normal mais occupe un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie technologie de bord."
+          "text": "Le module ECM gagne une capacité qui double temporairement sa vitesse de recharge, mais empêche l'utilisation d'autres capacités tant qu'il est actif.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
         }
       },
       "deepl": "",
@@ -2541,30 +2737,22 @@
       "machine": "",
       "done": false
     },
-    "Minkovsky Tensor Effector": {
+    "Minkowski Tensor Effector": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Effecteur Tensoriel de Minkowski"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Effecteur tenseur de Minkovsky"
+          "text": "Effecteur de tenseur de Minkowski"
         }
       },
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "An advanced ECM module designed outside the base cluster that use relativistic effects to amplify the system disruption. While ECM system is powered, drones disruption abilities are always active. Additionally prevents enemy ASBs from hitting your ship, reduces enemy ion resistance by 50% and their weapon accuracy by 15%.": {
+    "An advanced ECM module designed outside the base cluster that uses relativistic effects to amplify the system disruption. While ECM system is powered, drone disruption abilities are always active. Additionally prevents enemy ASBs from hitting your ship, reduces enemy ion resistance by 50% and their weapon accuracy by 15%.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Un module ECM avancé conçu en dehors du cluster de base qui utilise des effets relativistes pour amplifier la perturbation du système. Tant que le système ECM est alimenté, les capacités de perturbation des drones sont toujours actives. De plus, empêche les Batteries Anti-Vaisseau (ASB) ennemies de frapper votre vaisseau, réduit la résistance ionique ennemie de 50% et la précision de leurs armes de 15%."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Un module de guerre électronique avancé conçu en dehors du cluster de base qui utilise des effets relativistes pour amplifier la perturbation du système. Tant que le système de guerre électronique est alimenté, les capacités de perturbation de drones sont toujours actives. Empêche en outre les BAV ennemies de frapper votre vaisseau, réduit la résistance ionique ennemie de 50% et la précision de leurs armes de 15%."
+          "text": "Un module ECM avancé conçu en dehors du cluster de base qui utilise des effets relativistes pour amplifier la perturbation du système. Lorsque le système ECM est alimenté, les capacités de perturbation des drones sont toujours actives. Empêche en outre les ASB ennemis de toucher votre vaisseau, réduit la résistance ionique des ennemis de 50 % et la précision de leurs armes de 15 %."
         }
       },
       "deepl": "",
@@ -2766,15 +2954,11 @@
       "machine": "",
       "done": false
     },
-    "A special living fiber liner material is capable of feeding off power leaks on your ship, and regenerate itself naturally even in the absence of crew.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
+    "A special living fiber liner material is capable of feeding off power leaks on your ship, and regenerating itself naturally even in the absence of crew.\n    \n\t\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu, in the On-board Tech category.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Un matériau spécial de revêtement en fibre vivante est capable de se nourrir des fuites d'énergie de votre vaisseau, et de se régénérer naturellement même en l'absence d'équipage.\n    \n\t\t[X] - Amélioration externe fournissant son effet mais occupant un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologies embarquées."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Un matériau de doublure en fibre vivante spécial capable de se nourrir des fuites d'énergie sur votre vaisseau, et de se régénérer naturellement même en l'absence d'équipage.\n\n[X] - En tant qu'amélioration externe, cette augmentation fournit son effet normal mais occupe un emplacement. Peut être converti gratuitement en version interne dans le menu des améliorations internes, dans la catégorie technologie de bord."
+          "text": "Un matériau de revêtement en fibre vivante spécial est capable de se nourrir des fuites d'énergie de votre vaisseau et de se régénérer naturellement même en l'absence d'équipage.\n\n[X] - En tant qu'amélioration système externe, cette augmentation fournit son effet normal mais occupe un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes, dans la catégorie Technologie de bord."
         }
       },
       "deepl": "",
@@ -2901,6 +3085,17 @@
       "machine": "",
       "done": false
     },
+    "Aux. Reactor Grant": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Don de réacteur auxiliaire"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Fiber Liner Grant": {
       "advanced": {
         "9": {
@@ -2970,30 +3165,22 @@
       "machine": "",
       "done": false
     },
-    "(Particulate Dispersal) Share some stumulants.": {
+    "(Particulate Dispersal) Share some stimulants.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "(Dispersion de Particules) Partagez des stimulants."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "(Dispersion particulaire) Partager des stimulants."
+          "text": "(Dispersion de particules) Partager quelques stimulants."
         }
       },
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "The stumulant particulate dispersal works just fine - and you share some of the stuff to the Engi and their Slug companions. Immediately the partygoers start to get more energetic and excited. The Engi, who is visibly shaking, pays you before rushing off to join their Slug companions, who seem to be bouncing around the room.": {
+    "The stimulant particulate dispersal works just fine - and you share some of the stuff to the Engi and their Slug companions. Immediately the partygoers start to get more energetic and excited. The Engi, who is visibly shaking, pays you before rushing off to join their Slug companions, who seem to be bouncing around the room.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "La dispersion de particules stimulantes fonctionne parfaitement - et vous en partagez avec l'Engi et ses compagnons Limaces. Immédiatement, les fêtards deviennent plus énergiques et excités. L'Engi, qui tremble visiblement, vous paie avant de se précipiter pour rejoindre ses compagnons Limaces, qui semblent rebondir dans la pièce."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "La dispersion particulaire stimulante fonctionne très bien - et vous en partagez une partie avec l'Engi et ses compagnons Limaces. Immédiatement, les fêtards deviennent plus énergiques et excités. L'Engi, qui tremble visiblement, vous paie avant de se précipiter pour rejoindre ses compagnons Limaces, qui semblent rebondir dans la pièce."
+          "text": "La dispersion de particules stimulantes fonctionne très bien - et vous en partagez une partie avec les Engis et leurs compagnons Limaces. Immédiatement, les fêtards deviennent plus énergiques et excités. L'Engi, qui tremble visiblement, vous paie avant de se précipiter pour rejoindre ses compagnons Limaces, qui semblent rebondir dans toute la pièce."
         }
       },
       "deepl": "",
@@ -3021,15 +3208,11 @@
       "machine": "",
       "done": true
     },
-    "From nowhere, you hear a voice speaking to you. \"Grant of [Targeting] i-i-installed. Installed! Grant provides: +10 (%) extra accuracy to all your weapons and drones.. If -you- witness p-p-previous challenger; provide thanks. I advise you -visit- me as well.\"": {
+    "From nowhere, you hear a voice speaking to you. \"Grant of [Targeting] i-i-installed. Installed! Grant provides: +10 (%) extra accuracy to all your weapons and drones. If -you- witness p-p-previous challenger; provide thanks. I advise you -visit- me as well.\"": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "De nulle part, vous entendez une voix qui vous parle. \"Faveur de [Targeting] i-i-installée. Installée ! La Faveur fournit : +10 (%) de précision supplémentaire à toutes vos armes et drones. Si -vous- témoignez du p-p-précédent challenger ; rendez grâce. Je vous conseille de -me- rendre visite également.\""
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "De nulle part, vous entendez une voix vous parler. \"Don de [Ciblage] i-i-installé. Installé ! Le don fournit : +10 (%) de précision supplémentaire à toutes vos armes et drones.. Si -vous- voyez un p-p-précédent challenger ; remerciez-le. Je vous conseille de -me- visiter également.\""
+          "text": "De nulle part, vous entendez une voix vous parler. « Don de [Ciblage] i-i-installé. Installé ! Le don fournit : +10 (%) de précision supplémentaire pour toutes vos armes et drones. Si -vous- êtes témoin d'un p-p-précédent challenger ; remerciez-le. Je vous conseille de me -rendre- visite également. »"
         }
       },
       "deepl": "",
@@ -3111,6 +3294,17 @@
       "machine": "",
       "done": false
     },
+    "From nowhere, you hear a voice speaking to you. \"Grant of [Irradiation] i-i-installed. Installed! Grant provides: Enemy crew aboard your ship lose 1 HP a second, and 4 in the r-r-reactor room. Their drones wither at a tenth of that. If -you- witness p-p-previous challenger; provide thanks. I advise you -visit- me as well.\"": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "De nulle part, vous entendez une voix vous parler. « Don d'[Irradiation] i-i-installé. Installé ! Le don fournit : l'équipage ennemi à bord de votre vaisseau perd 1 PV par seconde, et 4 dans la salle du r-r-réacteur. Leurs drones dépérissent dix fois plus lentement. Si -vous- êtes témoin d'un p-p-précédent challenger ; remerciez-le. Je vous conseille de me -rendre- visite également. »"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "A Lily's Innovations promotion poster.": {
       "advanced": {
         "9": {
@@ -3126,15 +3320,11 @@
       "machine": "",
       "done": false
     },
-    "You approach the promotional poster to examine it further:\nLily's Innovations presents:\nSPECIAL PROMOTIONAL OFFER - GET YOUR NEW INNOVATIVE SYSTEM OF CHOICE FOR FREE* TODAY!\n\nNote: Promotional offer's rules:\n1) In order to be eligible for the offer, your ship must possess one of the \"standard\" systems already - included systems are: Shields, Medbay, Clonebay, Backup Battery\n2) The corresponding system, barring special cases**, will be removed to make space for your new INNOVATIVE one.\n3) The offer applies only ONCE per ship/captain.\n\nADDITIONAL OFFER: SYSTEM EXPANDER\nA new cutting edge technology that will allow your ship to support the whole new extra system!\nGet one for free today!\n(Note: the extra slot comes at the expense of weakening hull integrity by 1/3 to make necessarry room for it)\n\nYou notice an input interface located below the poster, which has already recognized you and your ship's ID.": {
+    "You approach the promotional poster to examine it further:\nLily's Innovations presents:\nSPECIAL PROMOTIONAL OFFER - GET YOUR NEW INNOVATIVE SYSTEM OF CHOICE FOR FREE* TODAY!\n\nNote: Promotional offer's rules:\n1) In order to be eligible for the offer, your ship must possess one of the \"standard\" systems already - included systems are: Shields, Medbay, Clonebay, Hacking, Backup Battery\n2) The corresponding system, barring special cases**, will be removed to make space for your new INNOVATIVE one.\n3) The offer applies only ONCE per ship/captain.\n4) If you are not interested in replacing your system, you can alternatively receive our new high-quality*** INNOVATIVE Aux. Compact Reactor.\n(Warranty void if Aux. Compact Reactor is damaged, turned on or observed in any way.)\n\nADDITIONAL OFFER: SYSTEM EXPANDER\nA new cutting edge technology that will allow your ship to support the whole new extra system!\nGet one for free today!\n(Note: the extra slot comes at the expense of a third of your hull integrity, to make room for it)\n\nYou notice an input interface located below the poster, which has already recognized you and your ship's ID.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous approchez de l'affiche promotionnelle pour l'examiner de plus près :\nLily's Innovations présente :\nOFFRE PROMOTIONNELLE SPÉCIALE - OBTENEZ VOTRE NOUVEAU SYSTÈME INNOVANT DE VOTRE CHOIX GRATUITEMENT* AUJOURD'HUI !\n\nNote : Règles de l'offre promotionnelle :\n1) Pour être éligible à l'offre, votre vaisseau doit déjà posséder l'un des systèmes \"standards\" - les systèmes inclus sont : Boucliers, Infirmerie, Salle des clones, Batterie de secours\n2) Le système correspondant, sauf cas spéciaux**, sera retiré pour faire de la place à votre nouveau système INNOVANT.\n3) L'offre s'applique UNE SEULE FOIS par vaisseau/capitaine.\n\nOFFRE SUPPLÉMENTAIRE : EXTENSEUR DE SYSTÈME\nUne nouvelle technologie de pointe qui permettra à votre vaisseau de supporter un tout nouveau système supplémentaire !\nObtenez-en un gratuitement aujourd'hui !\n(Note : l'emplacement supplémentaire se fait au détriment de l'intégrité de la coque, affaiblie de 1/3 pour faire la place nécessaire)\n\nVous remarquez une interface de saisie située sous l'affiche, qui vous a déjà reconnu ainsi que l'ID de votre vaisseau."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous approchez de l'affiche promotionnelle pour l'examiner de plus près :\nLily's Innovations présente :\nOFFRE PROMOTIONNELLE SPÉCIALE - OBTENEZ VOTRE NOUVEAU SYSTÈME INNOVANT AU CHOIX GRATUITEMENT* DÈS AUJOURD'HUI !\n\nNote : Règles de l'offre promotionnelle :\n1) Pour être éligible à l'offre, votre vaisseau doit déjà posséder l'un des systèmes \"standard\" - les systèmes inclus sont : Boucliers, Infirmerie, Salle des clones, Batterie de secours\n2) Le système correspondant, sauf cas spéciaux**, sera supprimé pour faire place à votre nouveau système INNOVANT.\n3) L'offre ne s'applique qu'UNE SEULE FOIS par vaisseau/capitaine.\n\nOFFRE SUPPLÉMENTAIRE : EXTENSEUR DE SYSTÈME\nUne nouvelle technologie de pointe qui permettra à votre vaisseau de supporter tout un système supplémentaire !\nObtenez-en un gratuitement dès aujourd'hui !\n(Note : l'emplacement supplémentaire se fait au prix d'un affaiblissement de l'intégrité de la coque d'un tiers pour faire la place nécessaire)\n\nVous remarquez une interface de saisie située sous l'affiche, qui vous a déjà reconnu, vous et l'identifiant de votre vaisseau."
+          "text": "Vous vous approchez de l'affiche promotionnelle pour l'examiner plus en détail :\nLily's Innovations présente :\nOFFRE PROMOTIONNELLE SPÉCIALE - OBTENEZ VOTRE NOUVEAU SYSTÈME INNOVANT AU CHOIX GRATUITEMENT* DÈS AUJOURD'HUI !\n\nNote : Règles de l'offre promotionnelle :\n1) Pour être éligible à l'offre, votre vaisseau doit déjà posséder l'un des systèmes « standard » - les systèmes inclus sont : Boucliers, Infirmerie, Salle des clones, Piratage, Batterie de secours\n2) Le système correspondant, sauf cas particuliers**, sera retiré pour laisser place à votre nouveau système INNOVANT.\n3) L'offre ne s'applique qu'UNE SEULE FOIS par vaisseau/capitaine.\n4) Si vous n'êtes pas intéressé par le remplacement de votre système, vous pouvez alternativement recevoir notre nouveau réacteur auxiliaire compact INNOVANT de haute qualité***.\n(Garantie annulée si le réacteur auxiliaire compact est endommagé, allumé ou observé de quelque manière que ce soit.)\n\nOFFRE SUPPLÉMENTAIRE : EXTENSEUR DE SYSTÈME\nUne nouvelle technologie de pointe qui permettra à votre vaisseau de prendre en charge un tout nouveau système supplémentaire !\nObtenez-en un gratuitement dès aujourd'hui !\n(Note : l'emplacement supplémentaire se fait au prix d'un tiers de l'intégrité de votre coque, pour faire de la place)\n\nVous remarquez une interface de saisie située sous l'affiche, qui vous a déjà reconnu, vous et l'identifiant de votre vaisseau."
         }
       },
       "deepl": "",
@@ -3216,15 +3406,11 @@
       "machine": "",
       "done": false
     },
-    "You prompt the terminal to install the new system on you ship.\n\"Acknowledged. The work on your ship will begin shortly...\"": {
+    "You prompt the terminal to install the new system on your ship.\n\"Acknowledged. The work on your ship will begin shortly...\"": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous demandez au terminal d'installer le nouveau système sur votre vaisseau.\n\"Reconnu. Les travaux sur votre vaisseau commenceront sous peu...\""
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous demandez au terminal d'installer le nouveau système sur votre vaisseau.\n\"Reçu. Le travail sur votre vaisseau commencera sous peu...\""
+          "text": "Vous invitez le terminal à installer le nouveau système sur votre vaisseau.\n« Reçu. Les travaux sur votre vaisseau commenceront sous peu... »"
         }
       },
       "deepl": "",
@@ -3306,15 +3492,22 @@
       "machine": "",
       "done": false
     },
-    "You prompt the terminal to install the new subsystem on you ship.\n\"Acknowledged. The work on your ship will begin shortly...\"": {
+    "You prompt the terminal to install the new subsystem on your ship.\n\"Acknowledged. The work on your ship will begin shortly...\"": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous demandez au terminal d'installer le nouveau sous-système sur votre vaisseau.\n\"Reconnu. Les travaux sur votre vaisseau commenceront sous peu...\""
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous demandez au terminal d'installer le nouveau sous-système sur votre vaisseau.\n\"Reçu. Le travail sur votre vaisseau commencera sous peu...\""
+          "text": "Vous invitez le terminal à installer le nouveau sous-système sur votre vaisseau.\n« Reçu. Les travaux sur votre vaisseau commenceront sous peu... »"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "(No Aux. Reactor) Install the Aux. Compact Reactor system.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "(Pas de réacteur auxiliaire) Installer le système de réacteur auxiliaire compact."
         }
       },
       "deepl": "",
@@ -3357,15 +3550,11 @@
       "machine": "",
       "done": false
     },
-    "You prompt the terminal to increase yous ships's system capacity.\n\"Acknowledged. The work on your ship will begin shortly...\"": {
+    "You prompt the terminal to increase your ship's system capacity.\n\"Acknowledged. The work on your ship will begin shortly...\"": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous demandez au terminal d'augmenter la capacité de système de votre vaisseau.\n\"Reconnu. Les travaux sur votre vaisseau commenceront sous peu...\""
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous demandez au terminal d'augmenter la capacité système de votre vaisseau.\n\"Reçu. Le travail sur votre vaisseau commencera sous peu...\""
+          "text": "Vous invitez le terminal à augmenter la capacité système de votre vaisseau.\n« Reçu. Les travaux sur votre vaisseau commenceront sous peu... »"
         }
       },
       "deepl": "",
@@ -3462,15 +3651,11 @@
       "machine": "",
       "done": false
     },
-    "\"ECM Suite - so v-v-versatile and innovatve! Enemy [drones]: no longer pose a threat to you! For your effecive c-c-countermeasures: I provide Grant of ECM! Grant of ECM! Save it - for the future!\"": {
+    "\"ECM Suite - so v-v-versatile and innovative! Enemy [drones]: no longer pose a threat to you! For your effective c-c-countermeasures: I provide Grant of ECM! Grant of ECM! Save it - for the future!\"": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "\"Suite ECM - si v-v-polyvalente et innovante ! Les [drones] ennemis : ne vous représentent plus une menace ! Pour vos c-c-contre-mesures efficaces : je fournis la Faveur d'ECM ! Faveur d'ECM ! Gardez-la - pour l'avenir !\""
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "\"Suite de GÉ - si v-v-versatile et innovante ! Les [drones] ennemis : ne représentent plus une menace pour vous ! Pour vos c-c-contre-mesures efficaces : je fournis le Don de la GÉ ! Don de la GÉ ! Gardez-le - pour le futur !\""
+          "text": "« Suite ECM - si v-v-polyvalente et innovante ! Les [drones] ennemis : ne représentent plus une menace pour vous ! Pour vos c-c-contre-mesures efficaces : je vous offre le Don d'ECM ! Don d'ECM ! Gardez-le - pour le futur ! »"
         }
       },
       "deepl": "",
@@ -3597,6 +3782,28 @@
       "machine": "",
       "done": false
     },
+    "Present your Aux. Compact Reactor.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Présenter votre réacteur auxiliaire compact."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "\"This: a reactor! Non-standard, does not look s-s-safe. But: a lot of power it does provide! For your courage: I provide Grant of I-Irradiation! Grant of Irradiation! Save it - for the future! And keep your crew away from it.\"": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "« Ceci : un réacteur ! Non standard, ne semble pas s-s-sûr. Mais : il fournit beaucoup d'énergie ! Pour votre courage : je vous offre le Don d'I-Irradiation ! Don d'Irradiation ! Gardez-le - pour le futur ! Et tenez votre équipage à l'écart. »"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Ablative Armor.": {
       "advanced": {
         "9": {
@@ -3696,6 +3903,17 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Doublure en fibre."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Aux. Compact Reactor.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Réacteur auxiliaire compact."
         }
       },
       "deepl": "",
@@ -3822,6 +4040,28 @@
       "machine": "",
       "done": false
     },
+    "Aether Control Rods. [ALREADY INSTALLED]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Barres de contrôle à l'éther. [DÉJÀ INSTALLÉES]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Aether Control Rods. [Cost: 50~, 8{, 2|]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Barres de contrôle à l'éther. [Coût : 50~, 8{, 2|]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Smart Boarding. [ALREADY INSTALLED]": {
       "advanced": {
         "9": {
@@ -3882,15 +4122,11 @@
       "machine": "",
       "done": false
     },
-    "You are about to install the Backup Repair Protocols upgrade.\n\t[Effects: Slowly repairs your clonebay system even with absence of crew.]": {
+    "You are about to install the Backup Repair Protocols upgrade.\n\t[Effects: Slowly repairs your clonebay system even in the absence of crew.]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous êtes sur le point d'installer l'amélioration Protocoles de Réparation de Secours.\n\t[Effets : Répare lentement votre salle des clones même en l'absence d'équipage.]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration des Protocoles de réparation de secours.\n[Effets : Répare lentement votre système de salle des clones même en l'absence d'équipage.]"
+          "text": "Vous êtes sur le point d'installer l'amélioration Protocoles de réparation de secours.\n[Effets : Répare lentement votre salle des clones même en l'absence d'équipage.]"
         }
       },
       "deepl": "",
@@ -4212,6 +4448,28 @@
       "machine": "",
       "done": false
     },
+    "Early Warning System. [ALREADY INSTALLED]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Système d'alerte précoce. [DÉJÀ INSTALLÉ]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Early Warning System. [Cost: 30~, 3|]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Système d'alerte précoce. [Coût : 30~, 3|]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "What upgrade do you want to install?": {
       "advanced": {},
       "deepl": "",
@@ -4278,15 +4536,11 @@
       "machine": "",
       "done": false
     },
-    "You are about to install the Sector Scanner upgrade.\n\t[Effects: Allows you to collect more information about sectors on you journey, revealing the exact names of all of them when making an inter-sector jump.]": {
+    "You are about to install the Sector Scanner upgrade.\n\t[Effects: Allows you to collect more information about sectors on your journey, revealing the exact names of all of them when making an inter-sector jump.]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous êtes sur le point d'installer l'amélioration Scanner de Secteur.\n\t[Effets : Vous permet de collecter plus d'informations sur les secteurs de votre voyage, révélant les noms exacts de tous lors d'un saut inter-secteurs.]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration du Scanner de secteur.\n[Effets : Vous permet de collecter plus d'informations sur les secteurs de votre voyage, révélant les noms exacts de chacun lors d'un saut inter-secteur.]"
+          "text": "Vous êtes sur le point d'installer l'amélioration Scanner de secteur.\n[Effets : Vous permet de collecter plus d'informations sur les secteurs au cours de votre voyage, révélant le nom exact de chacun d'eux lors d'un saut intersectoriel.]"
         }
       },
       "deepl": "",
@@ -4317,6 +4571,17 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Cette amélioration est indisponible. Vous avez besoin des capteurs niveau 2."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You are about to install the Early Warning System upgrade.\n\t[Effects: Displays indicators showing the direction from which incoming enemy projectiles will arrive before they reach your ship.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer l'amélioration Système d'alerte précoce.\n[Effets : Affiche des indicateurs montrant la direction d'où arriveront les projectiles ennemis entrants avant qu'ils n'atteignent votre vaisseau.]"
         }
       },
       "deepl": "",
@@ -5124,15 +5389,11 @@
       "machine": "",
       "done": false
     },
-    "You are about to install the Expanded Field upgrade.\n\t[Effects: Shock Neutralizer also provide half of its bonus to rooms adjacent to target. LvL 2 also provides bonus to diagonal rooms.]": {
+    "You are about to install the Expanded Field upgrade.\n\t[Effects: Shock Neutralizer also provides half of its bonus to rooms adjacent to target. LvL 2 also provides bonus to diagonal rooms.]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous êtes sur le point d'installer l'amélioration Champ Étendu.\n\t[Effets : Le Neutraliseur de Choc fournit également la moitié de son bonus aux pièces adjacentes à la cible. Le Niv. 2 fournit également un bonus aux pièces diagonales.]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration du Champ étendu.\n[Effets : Le neutraliseur de choc fournit également la moitié de son bonus aux salles adjacentes à la cible. Le niv. 2 fournit aussi un bonus aux salles en diagonale.]"
+          "text": "Vous êtes sur le point d'installer l'amélioration Champ étendu.\n[Effets : Le neutralisateur de choc fournit également la moitié de son bonus aux pièces adjacentes à la cible. Le niveau 2 fournit également un bonus aux pièces diagonales.]"
         }
       },
       "deepl": "",
@@ -5820,15 +6081,11 @@
       "machine": "",
       "done": false
     },
-    "You are about to install the Chaotic Infusions upgrade.\n\t[Infusion Effects: Applies an effect of a random other infusion. Hopefully there isn't any adverse effects on your crew.\n15 - 75 HP/% heal, 7 second sickness.]": {
+    "You are about to install the Chaotic Infusions upgrade.\n\t[Infusion Effects: Applies an effect of a random other infusion. Hopefully there aren't any adverse effects on your crew.\n15 - 75 HP/% heal, 7 second sickness.]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous êtes sur le point d'installer l'amélioration Infusions Chaotiques.\n\t[Effets d'Infusion : Applique l'effet d'une autre infusion aléatoire. Espérons qu'il n'y ait pas d'effets indésirables sur votre équipage.\n15 - 75 PV/% de guérison, 7 secondes de maladie.]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration des Infusions chaotiques.\n[Effets d'infusion : Applique l'effet d'une autre infusion aléatoire. En espérant qu'il n'y ait pas d'effets indésirables sur votre équipage.\n15 - 75 HP/% soin, 7 secondes de maladie.]"
+          "text": "Vous êtes sur le point d'installer l'amélioration Infusions chaotiques.\n[Effets des infusions : Applique l'effet d'une autre infusion aléatoire. Espérons qu'il n'y ait pas d'effets indésirables sur votre équipage.\n15 - 75 PV/% de soin, 7 secondes de malaise.]"
         }
       },
       "deepl": "",
@@ -5880,15 +6137,11 @@
       "machine": "",
       "done": false
     },
-    "You are about to install the Explosive Infusions upgrade.\n\t[Infusion Effects: Explodes, damaging all enemies in the room by 15 HP. System on enemy ships take 1 damage, while on your ship are repaired by 1 bar instead.": {
+    "You are about to install the Explosive Infusions upgrade.\n\t[Infusion Effects: Explodes, damaging all enemies in the room by 15 HP. Systems on enemy ships take 1 damage, while those on your ship are repaired by 1 bar instead.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous êtes sur le point d'installer l'amélioration Infusions Explosives.\n\t[Effets d'Infusion : Explose, infligeant 15 PV de dégâts à tous les ennemis dans la pièce. Les systèmes des vaisseaux ennemis subissent 1 dégât, tandis que ceux de votre vaisseau sont réparés d'une barre à la place."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration des Infusions explosives.\n[Effets d'infusion : Explose, infligeant 15 PV de dégâts à tous les ennemis dans la salle. Le système des vaisseaux ennemis subit 1 dégât, tandis que sur votre vaisseau, ils sont réparés de 1 barre à la place."
+          "text": "Vous êtes sur le point d'installer l'amélioration Infusions explosives.\n[Effets des infusions : Explose, infligeant 15 PV de dégâts à tous les ennemis dans la pièce. Les systèmes sur les vaisseaux ennemis subissent 1 point de dégâts, tandis que ceux de votre vaisseau sont réparés d'une barre à la place."
         }
       },
       "deepl": "",
@@ -5910,15 +6163,11 @@
       "machine": "",
       "done": false
     },
-    "You are about to install the Phoenix Infusions upgrade.\n\t[Infusion Effects: Crew cannot die during the duration. If they take damage that would normally kill them, they are instead healed to full health and teleported to the Infusion Bay. When this effect triggers, allies in the same room are healed by 30 HP/%, and the Infusion Bay takes 1 unresistable ion damage with double lockout duration. Won't save your boarders if enemy ship explodes.\n15 HP/% heal, 14 second sickness.]": {
+    "You are about to install the Phoenix Infusions upgrade.\n\t[Infusion Effects: Crew cannot die during the duration. If they take damage that would normally kill them, they are instead healed to full health and teleported to the Infusion Bay. When this effect triggers, allies in the same room are healed by 30 HP/%, and the Infusion Bay takes 1 irresistible ion damage with double lockout duration. Won't save your boarders if enemy ship explodes.\n15 HP/% heal, 14 second sickness.]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous êtes sur le point d'installer l'amélioration Infusions Phénix.\n\t[Effets d'Infusion : L'équipage ne peut pas mourir pendant la durée. S'il subit des dégâts qui le tueraient normalement, il est à la place soigné à pleine santé et téléporté à la Baie d'Infusion. Lorsque cet effet se déclenche, les alliés dans la même pièce sont soignés de 30 PV/%, et la Baie d'Infusion subit 1 dégât ionique irrésistible avec une durée de verrouillage doublée. Ne sauvera pas vos abordeurs si le vaisseau ennemi explose.\n15 PV/% de guérison, 14 secondes de maladie.]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration des Infusions phénix.\n[Effets d'infusion : L'équipage ne peut pas mourir pendant la durée. S'ils subissent des dégâts qui les tueraient normalement, ils sont plutôt soignés à pleine santé et téléportés à la Baie d'infusion. Lorsque cet effet se déclenche, les alliés dans la même salle sont soignés de 30 HP/%, et la Baie d'infusion subit 1 dégât ionique irrésistible avec une durée de verrouillage doublée. Ne sauvera pas vos membres d'abordage si le vaisseau ennemi explose.\n15 HP/% soin, 14 secondes de maladie.]"
+          "text": "Vous êtes sur le point d'installer l'amélioration Infusions Phénix.\n[Effets des infusions : L'équipage ne peut pas mourir pendant la durée. S'ils subissent des dégâts qui les tueraient normalement, ils sont à la place soignés à pleine santé et téléportés à la Baie d'infusion. Lorsque cet effet se déclenche, les alliés dans la même pièce sont soignés de 30 PV/%, et la Baie d'infusion subit 1 point de dégâts ionique irrésistible avec une durée de verrouillage doublée. Ne sauvera pas vos membres d'abordage si le vaisseau ennemi explose.\n15 PV/% de soin, 14 secondes de malaise.]"
         }
       },
       "deepl": "",
@@ -6390,30 +6639,22 @@
       "machine": "",
       "done": false
     },
-    "You are about to install the Particulate Dispersal - Lapis Lazuli upgrade.\nThe calming and focusing effects of this expesive mixture will help to make minds of your crew unmovable as the mountains.\n[Effects: -20% stun duration for each powered level of life support. At level 2, crew resists madness, and at level 3, crew resists mind control. (Note: extra effects require oxygen in the room to be at least 95%) Only works on your ship, in rooms that have at least 20% oxygen.]": {
+    "You are about to install the Particulate Dispersal - Lapis Lazuli upgrade.\nThe calming and focusing effects of this expensive mixture will help to make the minds of your crew unmovable as the mountains.\n[Effects: -20% stun duration for each powered level of life support. At level 2, crew resists madness, and at level 3, crew resists mind control. (Note: extra effects require oxygen in the room to be at least 95%) Only works on your ship, in rooms that have at least 20% oxygen.]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous êtes sur le point d'installer l'amélioration Dispersion de Particules - Lapis-lazuli.\nLes effets calmants et concentrants de ce mélange coûteux aideront à rendre l'esprit de votre équipage inébranlable comme les montagnes.\n[Effets : -20% de durée d'étourdissement pour chaque niveau alimenté du système de survie. Au niveau 2, l'équipage résiste à la folie, et au niveau 3, l'équipage résiste au contrôle mental. (Note : les effets supplémentaires nécessitent que l'oxygène dans la pièce soit d'au moins 95%) Ne fonctionne que sur votre vaisseau, dans les pièces ayant au moins 20% d'oxygène.]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration de la Dispersion particulaire - Lapis-lazuli.\nLes effets calmants et focalisants de ce mélange coûteux aideront à rendre l'esprit de votre équipage inébranlable comme les montagnes.\n[Effets : -20% durée d'étourdissement pour chaque niveau alimenté du support de vie. Au niveau 2, l'équipage résiste à la folie, et au niveau 3, l'équipage résiste au contrôle mental. (Note : les effets supplémentaires nécessitent que l'oxygène dans la salle soit d'au moins 95%) Ne fonctionne que sur votre vaisseau, dans les salles qui ont au moins 20% d'oxygène.]"
+          "text": "Vous êtes sur le point d'installer l'amélioration Dispersion de particules - Lapis-lazuli.\nLes effets apaisants et focalisants de ce mélange coûteux aideront à rendre l'esprit de votre équipage inébranlable comme les montagnes.\n[Effets : -20 % de durée d'étourdissement pour chaque niveau alimenté du système de survie. Au niveau 2, l'équipage résiste à la folie, et au niveau 3, l'équipage résiste au contrôle mental. (Note : les effets supplémentaires nécessitent que l'oxygène dans la pièce soit d'au moins 95 %) Fonctionne uniquement sur votre vaisseau, dans les pièces ayant au moins 20 % d'oxygène.]"
         }
       },
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "You are about to install the Particulate Dispersal - 9V Battery upgrade.\nIt is uncertain how you can make a battery considered a \"flavor\". But most of the test subject agree that the effect was \"positively jolting\".\n[Effects: +15% power recharge rate for each powered level of life support. At level 3, all Zoltan crew provide an extra bar of power. Only works on your ship, in rooms that have at least 20% oxygen.]": {
+    "You are about to install the Particulate Dispersal - 9V Battery upgrade.\nIt is uncertain how you can make a battery considered a \"flavor\". But most of the test subjects agree that the effect was \"positively jolting\".\n[Effects: +15% power recharge rate for each powered level of life support. At level 3, all Zoltan crew provide an extra bar of power. Only works on your ship, in rooms that have at least 20% oxygen.]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous êtes sur le point d'installer l'amélioration Dispersion de Particules - Pile 9V.\nIl est incertain comment une batterie peut être considérée comme une \"saveur\". Mais la plupart des sujets de test s'accordent à dire que l'effet était \"positivement électrisant\".\n[Effets : +15% de vitesse de recharge de puissance pour chaque niveau alimenté du système de survie. Au niveau 3, tous les membres d'équipage Zoltan fournissent une barre de puissance supplémentaire. Ne fonctionne que sur votre vaisseau, dans les pièces ayant au moins 20% d'oxygène.]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration de la Dispersion particulaire - Batterie 9V.\nIl est incertain comment vous pouvez faire d'une batterie une \"saveur\". Mais la plupart des sujets de test conviennent que l'effet était \"positivement secouant\".\n[Effets : +15% taux de recharge d'énergie pour chaque niveau alimenté du support de vie. Au niveau 3, tout l'équipage Zoltan fournit une barre d'énergie supplémentaire. Ne fonctionne que sur votre vaisseau, dans les salles qui ont au moins 20% d'oxygène.]"
+          "text": "Vous êtes sur le point d'installer l'amélioration Dispersion de particules - Pile 9V.\nIl est incertain comment une pile peut être considérée comme une \"saveur\". Mais la plupart des sujets de test conviennent que l'effet était \"positivement électrisant\".\n[Effets : +15 % de vitesse de recharge d'énergie pour chaque niveau alimenté du système de survie. Au niveau 3, tous les Zoltans fournissent une barre d'énergie supplémentaire. Fonctionne uniquement sur votre vaisseau, dans les pièces ayant au moins 20 % d'oxygène.]"
         }
       },
       "deepl": "",
@@ -6435,15 +6676,11 @@
       "machine": "",
       "done": false
     },
-    "You are about to install the Particulate Dispersal - Alpha-Methylphenethylamine upgrade.\nA classic and proven solution, this should DEFINITELY give your crew a boost.\nSIDE EFFECTS INCLUDE: Excessive agressiveness, restlessness, sleep problems, addiction, hallucinations, teeth grinding, and poor decision making. But hey, if it works, it works.\n[Effects: +20% movement speed, +20% damage, +50% sabotage damage, +15% repair speed, and +5% power recharge rate, but also -5% max health, -10% healing speed and +10% combat damage taken for your crew for each powered level of life support. Only works on your ship, in rooms that have at least 10% oxygen.]": {
+    "You are about to install the Particulate Dispersal - Alpha-Methylphenethylamine upgrade.\nA classic and proven solution, this should DEFINITELY give your crew a boost.\nSIDE EFFECTS INCLUDE: Excessive aggressiveness, restlessness, sleep problems, addiction, hallucinations, teeth grinding, and poor decision making. But hey, if it works, it works.\n[Effects: +20% movement speed, +20% damage, +50% sabotage damage, +15% repair speed, and +5% power recharge rate, but also -5% max health, -10% healing speed and +10% combat damage taken for your crew for each powered level of life support. Only works on your ship, in rooms that have at least 10% oxygen.]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous êtes sur le point d'installer l'amélioration Dispersion de Particules - Alpha-Méthylphénéthylamine.\nUne solution classique et éprouvée, cela devrait DÉFINITIVEMENT donner un coup de fouet à votre équipage.\nLES EFFETS SECONDAIRES COMPRENNENT : Agressivité excessive, agitation, problèmes de sommeil, dépendance, hallucinations, grincement de dents et mauvaise prise de décision. Mais bon, si ça marche, ça marche.\n[Effets : +20% de vitesse de déplacement, +20% de dégâts, +50% de dégâts de sabotage, +15% de vitesse de réparation et +5% de vitesse de recharge de puissance, mais aussi -5% de santé maximale, -10% de vitesse de guérison et +10% de dégâts de combat subis pour votre équipage pour chaque niveau alimenté du système de survie. Ne fonctionne que sur votre vaisseau, dans les pièces ayant au moins 10% d'oxygène.]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration de la Dispersion particulaire - Alpha-méthylphénethylamine.\nUne solution classique et éprouvée, cela devrait DÉFINITIVEMENT donner un coup de pouce à votre équipage.\nEFFETS SECONDAIRES : Agressivité excessive, agitation, problèmes de sommeil, dépendance, hallucinations, grincement des dents et mauvaise prise de décision. Mais bon, si ça marche, ça marche.\n[Effets : +20% vitesse de déplacement, +20% dégâts, +50% dégâts de sabotage, +15% vitesse de réparation et +5% taux de recharge d'énergie, mais aussi -5% santé max, -10% vitesse de soin et +10% dégâts de combat subis pour votre équipage pour chaque niveau alimenté du support de vie. Ne fonctionne que sur votre vaisseau, dans les salles qui ont au moins 10% d'oxygène.]"
+          "text": "Vous êtes sur le point d'installer l'amélioration Dispersion de particules - Alpha-méthylphénéthylamine.\nUne solution classique et éprouvée, cela devrait DÉFINITIVEMENT donner un coup de pouce à votre équipage.\nEFFETS SECONDAIRES : Agressivité excessive, agitation, troubles du sommeil, dépendance, hallucinations, grincement des dents et mauvaises prises de décision. Mais bon, si ça fonctionne, ça fonctionne.\n[Effets : +20 % de vitesse de déplacement, +20 % de dégâts, +50 % de dégâts de sabotage, +15 % de vitesse de réparation et +5 % de taux de recharge d'énergie, mais aussi -5 % de santé maximale, -10 % de vitesse de soin et +10 % de dégâts de combat subis par votre équipage pour chaque niveau alimenté du système de survie. Fonctionne uniquement sur votre vaisseau, dans les pièces ayant au moins 10 % d'oxygène.]"
         }
       },
       "deepl": "",
@@ -7137,15 +7374,11 @@
       "machine": "",
       "done": false
     },
-    "You are about to install the Living Fibers upgrade.\n\t[Effects: A special living fiber liner material is capable of feeding off power leaks on your ship, and regenerate itself naturally even in the absence of crew.]": {
+    "You are about to install the Living Fibers upgrade.\n\t[Effects: A special living fiber liner material is capable of feeding off power leaks on your ship, and regenerating itself naturally even in the absence of crew.]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous êtes sur le point d'installer l'amélioration Fibres Vivantes.\n\t[Effets : Un matériau spécial de revêtement en fibres vivantes est capable de se nourrir des fuites d'énergie de votre vaisseau, et de se régénérer naturellement même en l'absence d'équipage.]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration des Fibres vivantes.\n[Effets : Un matériau de doublure en fibre vivante spécial capable de se nourrir des fuites d'énergie sur votre vaisseau, et de se régénérer naturellement même en l'absence d'équipage.]"
+          "text": "Vous êtes sur le point d'installer l'amélioration Fibres vivantes.\n[Effets : Un matériau de revêtement en fibre vivante spécial est capable de se nourrir des fuites d'énergie de votre vaisseau et de se régénérer naturellement même en l'absence d'équipage.]"
         }
       },
       "deepl": "",
@@ -7743,45 +7976,33 @@
       "machine": "",
       "done": false
     },
-    "ECM Capacitor Bank lvl 3. [Cost: 20~, 2|]": {
+    "ECM Capacitor Bank LvL 3. [Cost: 20~, 2|]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Banque de Condensateurs ECM niv. 3. [Coût : 20~, 2|]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Banque de condensateurs GÉ niv. 3. [Coût : 20~, 2|]"
+          "text": "Banque de condensateurs ECM Niv 3. [Coût : 20~, 2|]"
         }
       },
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "ECM Capacitor Bank lvl 2. [Cost: 20~, 2|]": {
+    "ECM Capacitor Bank LvL 2. [Cost: 20~, 2|]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Banque de Condensateurs ECM niv. 2. [Coût : 20~, 2|]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Banque de condensateurs GÉ niv. 2. [Coût : 20~, 2|]"
+          "text": "Banque de condensateurs ECM Niv 2. [Coût : 20~, 2|]"
         }
       },
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "ECM Capacitor Bank lvl 1. [Cost: 20~, 2|]": {
+    "ECM Capacitor Bank LvL 1. [Cost: 20~, 2|]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Banque de Condensateurs ECM niv. 1. [Coût : 20~, 2|]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Banque de condensateurs GÉ niv. 1. [Coût : 20~, 2|]"
+          "text": "Banque de condensateurs ECM Niv 1. [Coût : 20~, 2|]"
         }
       },
       "deepl": "",
@@ -8043,15 +8264,11 @@
       "machine": "",
       "done": false
     },
-    "You are about to install the Supercharge Protocol upgrade.\n\t[Effects: ECM gains an ability that temporary doubles its recharge speed, but prevents use of other abilities while it's active.]": {
+    "You are about to install the Supercharge Protocol upgrade.\n\t[Effects: ECM gains an ability that temporarily doubles its recharge speed, but prevents use of other abilities while it's active.]": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Vous êtes sur le point d'installer l'amélioration Protocole de Surcharge.\n\t[Effets : L'ECM acquiert une capacité qui double temporairement sa vitesse de recharge, mais empêche l'utilisation d'autres capacités tant qu'elle est active.]"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration du Protocole de surcharge.\n[Effets : La GÉ gagne une capacité qui double temporairement sa vitesse de recharge, mais empêche l'utilisation d'autres capacités tant qu'elle est active.]"
+          "text": "Vous êtes sur le point d'installer l'amélioration Protocole de surcharge.\n[Effets : Le module ECM gagne une capacité qui double temporairement sa vitesse de recharge, mais empêche l'utilisation d'autres capacités tant qu'il est actif.]"
         }
       },
       "deepl": "",
@@ -8187,6 +8404,358 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Vous utilisez votre équipement avancé pour brouiller la batterie anti-vaisseau et lui faire tirer sur le vaisseau ennemi à la place !"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Which reactor upgrade do you want to install?": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Quelle amélioration de réacteur souhaitez-vous installer ?"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Extra Heatsinks. [ALREADY INSTALLED]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Dissipateurs thermiques supplémentaires. [DÉJÀ INSTALLÉ]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Extra Heatsinks. [Cost: 40~]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Dissipateurs thermiques supplémentaires. [Coût : 40~]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Containment Protocols. [ALREADY INSTALLED]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Protocoles de confinement. [DÉJÀ INSTALLÉ]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Containment Protocols. [Cost: 30~]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Protocoles de confinement. [Coût : 30~]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Reinforced Casing. [ALREADY INSTALLED]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Revêtement renforcé. [DÉJÀ INSTALLÉ]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Reinforced Casing. [Cost: 40~]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Revêtement renforcé. [Coût : 40~]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Reactor Abilities. [ALREADY INSTALLED]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Capacités du réacteur. [DÉJÀ INSTALLÉ]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Reactor Abilities. [Cost: 55~]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Capacités du réacteur. [Coût : 55~]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Select the Aux. Compact Reactor ability.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Sélectionnez la capacité du réacteur auxiliaire compact."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Select which ability should the reactor use? Only one can be installed at a time.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Sélectionnez la capacité que le réacteur doit utiliser. Une seule peut être installée à la fois."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Water Dump.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vidange d'eau."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You set the reactor ability to Water Dump.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous avez réglé la capacité du réacteur sur Vidange d'eau."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Radiation Vent.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Évent de radiation."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You set the reactor ability to Radiation Vent.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous avez réglé la capacité du réacteur sur Évent de radiation."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Surge.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Surcharge."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You set the reactor ability to Surge.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous avez réglé la capacité du réacteur sur Surcharge."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Nuke.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Nuke."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You set the reactor ability to Nuke.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous avez réglé la capacité du réacteur sur Nuke."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You are about to install the Extra Heatsinks upgrade.\n\t[Effects: Adds a heatsink bank to the reactor: a connected sink pulls heat out of the core, but saturates and conducts worse as it fills. Disconnect it to let it cool and shed saturation.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer l'amélioration Dissipateurs thermiques supplémentaires.\n[Effets : Ajoute une batterie de dissipateurs thermiques au réacteur : un dissipateur connecté extrait la chaleur du cœur, mais se sature et conduit moins bien à mesure qu'il se remplit. Déconnectez-le pour le laisser refroidir et évacuer la saturation.]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Perform the upgrade. [Cost: 40~]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Effectuer l'amélioration. [Coût : 40~]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "This upgrade is unavailable. You need the Aux. Compact Reactor at level 3.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Cette amélioration n'est pas disponible. Vous avez besoin du Réacteur auxiliaire compact au niveau 3."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You convert the augment into an internal upgrade.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous convertissez l'augmentation en amélioration interne."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You are about to install the Containment Protocols upgrade.\n\t[Effects: Scrubs reactor radiation before it reaches the crew and cuts the chance an overload sets the reactor room alight.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer l'amélioration Protocoles de confinement.\n[Effets : Élimine les radiations du réacteur avant qu'elles n'atteignent l'équipage et réduit le risque qu'une surcharge ne mette le feu à la salle du réacteur.]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "This upgrade is unavailable. You need the Aux. Compact Reactor at level 2.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Cette amélioration n'est pas disponible. Vous avez besoin du Réacteur auxiliaire compact au niveau 2."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You are about to install the Reinforced Casing upgrade.\n\t[Effects: Armours the core: 30% chance to shrug off system damage outright, softer damage when it lands, and a smaller stability penalty for taking a hit.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer l'amélioration Revêtement renforcé.\n[Effets : Blinde le cœur : 30 % de chances d'ignorer les dégâts au système, dégâts atténués à l'impact et pénalité de stabilité réduite lorsqu'il est touché.]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You are about to install the Reactor Abilities upgrade.\n\t[Effects: Unlocks the reactor's ability key so one ability can be installed and swapped: Water Dump, Radiation Vent, Surge or Nuke. The Nuke requires the reactor at level 5 to install and fire.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer l'amélioration Capacités du réacteur.\n[Effets : Déverrouille la touche de capacité du réacteur pour permettre l'installation et l'échange d'une capacité : Vidange d'eau, Évent de radiation, Surcharge ou Nuke. Le Nuke nécessite un réacteur au niveau 5 pour être installé et tiré.]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Perform the upgrade. [Cost: 55~]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Effectuer l'amélioration. [Coût : 55~]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "This upgrade is unavailable. You need the Aux. Compact Reactor at level 5.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Cette amélioration n'est pas disponible. Vous avez besoin du Réacteur auxiliaire compact au niveau 5."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You are about to install the Aether Control Rods upgrade.\n\t[Effects: Advanced reactor rods that drastically improve safety by automatically damping the reaction at high heat or low water.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer l'amélioration Barres de contrôle à l'éther.\n[Effets : Barres de réacteur avancées qui améliorent considérablement la sécurité en amortissant automatiquement la réaction en cas de chaleur élevée ou de faible niveau d'eau.]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Perform the upgrade. [Cost: 50~, 8{, 2|]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Effectuer l'amélioration. [Coût : 50~, 8{, 2|]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "This upgrade is unavailable. You need the Aux. Compact Reactor at level 6.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Cette amélioration n'est pas disponible. Vous avez besoin du Réacteur auxiliaire compact au niveau 6."
         }
       },
       "deepl": "",
@@ -8337,6 +8906,204 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Activer les sons de la suite de GÉ."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Set the auxiliary reactor's volume.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Régler le volume du réacteur auxiliaire."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Set the auxiliary reactor's geiger counter volume.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Régler le volume du compteur Geiger du réacteur auxiliaire."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "How loud should the auxiliary reactor run?": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "À quel niveau sonore le réacteur auxiliaire doit-il fonctionner ?"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "0 - silent.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "0 - silencieux."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "1.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "1."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "2.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "2."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "3.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "3."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "4.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "4."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "5.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "5."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "6.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "6."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "7.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "7."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "8.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "8."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "9.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "9."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "10 - the working level.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "10 - niveau de travail."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "11 - slightly louder.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "11 - légèrement plus fort."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Never mind.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Laissez tomber."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "How loud should the auxiliary reactor's geiger counter run?": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "À quel niveau sonore le compteur Geiger du réacteur auxiliaire doit-il fonctionner ?"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "0 - the counter is silent.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "0 - le compteur est silencieux."
         }
       },
       "deepl": "",
@@ -8641,6 +9408,39 @@
       "machine": "",
       "done": false
     },
+    "Grant of Irradiation": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Don d'Irradiation"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Receive the Grant of Irradiation from Corby.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Recevoir le Don d'Irradiation de Corby."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Show an upgraded Aux. Compact Reactor to Corby. While in effect; enemy crew aboard your ship take 1 damage a second, and extra 4 a second in the reactor room. Enemy drones only take x0.1.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Montrer un réacteur auxiliaire compact amélioré à Corby. Tant qu'il est actif ; l'équipage ennemi à bord de votre vaisseau subit 1 point de dégâts par seconde, et 4 points supplémentaires par seconde dans la salle du réacteur. Les drones ennemis ne subissent que x0,1."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "INNOVATION SYSTEMS": {
       "advanced": {
         "9": {
@@ -8761,6 +9561,17 @@
       "machine": "",
       "done": false
     },
+    "Aux. Compact Reactor System installed": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Système de réacteur auxiliaire compact installé"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Medbay": {
       "advanced": {},
       "deepl": "",
@@ -8842,6 +9653,50 @@
       "machine": "",
       "done": false
     },
+    "Aux. Reactor": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Réacteur aux."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "reactor": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "réacteur"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Backup Battery": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Batterie de secours"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "battery subsystem": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "sous-système de batterie"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Ablative Armor: Provides armor layers protecting hull, systems and crew from damage. Damaged armor layers reduce the chance system or crew damage will be absorbed.": {
       "advanced": {
         "9": {
@@ -8857,15 +9712,11 @@
       "machine": "",
       "done": false
     },
-    "Shock neutralizer: Increases ion dissipation rate of affected rooms and provides bonus power to them in ion storms. Affected rooms have a Green-blue border.": {
+    "Shock Neutralizer: Increases ion dissipation rate of affected rooms and provides bonus power to them in ion storms. Affected rooms have a Green-blue border.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Neutralisateur de choc : Augmente le taux de dissipation ionique des pièces affectées et leur fournit une puissance bonus lors des tempêtes ioniques. Les pièces affectées ont une bordure Vert-bleu."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Neutraliseur de choc : Augmente le taux de dissipation ionique des salles affectées et leur fournit de l'énergie bonus lors des tempêtes ioniques. Les salles affectées ont une bordure vert-bleu."
+          "text": "Neutralisateur de choc : Augmente le taux de dissipation ionique des pièces affectées et leur fournit de l'énergie bonus lors des tempêtes ioniques. Les pièces affectées ont une bordure vert-bleu."
         }
       },
       "deepl": "",
@@ -8917,30 +9768,22 @@
       "machine": "",
       "done": false
     },
-    "Fiber Liner: Protects your crew by reducing crew damage of projectiles hilling your ship's hull. Takes damage based on crew damage absorbed.": {
+    "Fiber Liner: Protects your crew by reducing crew damage of projectiles hitting your ship's hull. Takes damage based on crew damage absorbed.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Revêtement en Fibres : Protège votre équipage en réduisant les dégâts aux membres d'équipage des projectiles qui endommagent la coque de votre vaisseau. Subit des dégâts en fonction des dégâts aux membres d'équipage absorbés."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Doublure en fibre : Protège votre équipage en réduisant les dégâts d'équipage des projectiles frappant la coque de votre vaisseau. Subit des dégâts basés sur les dégâts d'équipage absorbés."
+          "text": "Revêtement en fibre : Protège votre équipage en réduisant les dégâts aux membres d'équipage causés par les projectiles touchant la coque de votre vaisseau. Subit des dégâts en fonction des dégâts d'équipage absorbés."
         }
       },
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "Fiber Liner: Protects your enemy's crew by reducing crew damage of projectiles hilling enemy ship's hull. Takes damage based on crew damage absorbed.": {
+    "Fiber Liner: Protects your enemy's crew by reducing crew damage of projectiles hitting enemy ship's hull. Takes damage based on crew damage absorbed.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Revêtement en Fibres : Protège l'équipage de votre ennemi en réduisant les dégâts aux membres d'équipage des projectiles qui endommagent la coque du vaisseau ennemi. Subit des dégâts en fonction des dégâts aux membres d'équipage absorbés."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Doublure en fibre : Protège l'équipage de votre ennemi en réduisant les dégâts d'équipage des projectiles frappant la coque du vaisseau ennemi. Subit des dégâts basés sur les dégâts d'équipage absorbés."
+          "text": "Revêtement en fibre : Protège l'équipage de votre ennemi en réduisant les dégâts aux membres d'équipage causés par les projectiles touchant la coque du vaisseau ennemi. Subit des dégâts en fonction des dégâts d'équipage absorbés."
         }
       },
       "deepl": "",
@@ -9001,6 +9844,28 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Suite de GÉ : Projette des signaux de perturbation qui peuvent affecter vos drones, missiles et systèmes."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Aux. Compact Reactor: Provides extra power to your ship's systems. Dangerous when damaged.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Réacteur auxiliaire compact : Fournit de l'énergie supplémentaire aux systèmes de votre vaisseau. Dangereux lorsqu'il est endommagé."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Aux. Compact Reactor: Provides extra power to the enemy ship's systems. Dangerous when damaged.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Réacteur auxiliaire compact : Fournit de l'énergie supplémentaire aux systèmes du vaisseau ennemi. Dangereux lorsqu'il est endommagé."
         }
       },
       "deepl": "",
@@ -9217,12 +10082,8 @@
       "machine": "",
       "done": false
     },
-    "Disabled: Active and passive effects are disabled and rapidly losing accumilated charges.": {
+    "Disabled: Active and passive effects are disabled and rapidly losing accumulated charges.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Désactivé : Les effets actifs et passifs sont désactivés et perdent rapidement les charges accumulées."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Désactivé : Les effets actifs et passifs sont désactivés et perdent rapidement leurs charges accumulées."
@@ -9262,15 +10123,11 @@
       "machine": "",
       "done": false
     },
-    "Activate the carried combat stumulant infusions. Effects:": {
+    "Activate the carried combat stimulant infusions. Effects:": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Activez les infusions de stimulant de combat transportées. Effets :"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Activer les infusions de stimulant de combat transportées. Effets :"
+          "text": "Activer les infusions de stimulants de combat transportées. Effets :"
         }
       },
       "deepl": "",
@@ -9397,15 +10254,11 @@
       "machine": "",
       "done": false
     },
-    "Grants Suffocation/fire/mind control immunity, same-ship teleporation, but combat damage is reduced to 0.5x. 30 HP/% heal, 7 second sickness.": {
+    "Grants Suffocation/fire/mind control immunity, same-ship teleportation, but combat damage is reduced to 0.5x. 30 HP/% heal, 7 second sickness.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Confère une immunité à la suffocation/feu/contrôle mental, téléportation à bord du même vaisseau, mais les dégâts de combat sont réduits à 0,5x. 30 PV/% de soin, 7 secondes de maladie."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Accorde l'immunité à la suffocation/feu/contrôle mental, la téléportation sur le même vaisseau, mais les dégâts de combat sont réduits à 0.5x. 30 HP/% soin, 7 secondes de maladie."
+          "text": "Accorde l'immunité contre la suffocation/feu/contrôle mental, la téléportation sur le même vaisseau, mais les dégâts de combat sont réduits à 0,5x. 30 PV/% de soin, 7 secondes de malaise."
         }
       },
       "deepl": "",
@@ -9427,15 +10280,11 @@
       "machine": "",
       "done": false
     },
-    "Applies an effect of a random other infusion. Hopefully there isn't any adverse effects on your crew. 15 - 75 HP/% heal, 7 second sickness.": {
+    "Applies an effect of a random other infusion. Hopefully there aren't any adverse effects on your crew. 15 - 75 HP/% heal, 7 second sickness.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Applique un effet d'une autre infusion aléatoire. Espérons qu'il n'y ait pas d'effets indésirables sur votre équipage. 15 à 75 PV/% de soin, 7 secondes de maladie."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Applique l'effet d'une autre infusion aléatoire. En espérant qu'il n'y ait pas d'effets indésirables sur votre équipage. 15 - 75 HP/% soin, 7 secondes de maladie."
+          "text": "Applique l'effet d'une autre infusion aléatoire. Espérons qu'il n'y ait pas d'effets indésirables sur votre équipage. 15 - 75 PV/% de soin, 7 secondes de malaise."
         }
       },
       "deepl": "",
@@ -9457,30 +10306,22 @@
       "machine": "",
       "done": false
     },
-    "Explodes, damaging all enemies in the room by 15 HP. System on enemy ships take 1 damage, while on your ship are repaired by 1 bar instead. 15 HP/% heal, 14 second sickness.": {
+    "Explodes, damaging all enemies in the room by 15 HP. Systems on enemy ships take 1 damage, while those on your ship are repaired by 1 bar instead. 15 HP/% heal, 14 second sickness.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Explose, infligeant 15 PV de dégâts à tous les ennemis dans la pièce. Les systèmes des vaisseaux ennemis subissent 1 dégât, tandis que ceux de votre vaisseau sont réparés d'une barre à la place. 15 PV/% de soin, 14 secondes de maladie."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Explose, infligeant 15 PV de dégâts à tous les ennemis dans la salle. Le système des vaisseaux ennemis subit 1 dégât, tandis que sur votre vaisseau, ils sont réparés de 1 barre à la place."
+          "text": "Explose, infligeant 15 PV de dégâts à tous les ennemis dans la pièce. Les systèmes sur les vaisseaux ennemis subissent 1 point de dégâts, tandis que ceux de votre vaisseau sont réparés d'une barre à la place. 15 PV/% de soin, 14 secondes de malaise."
         }
       },
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "Crew cannot die during the duration. If they take damage that would normally kill them, they are instead healed to full health and teleported to the Infusion Bay. When this effect triggers, allies in the same room get healed by 30 HP/%, and the Infusion Bay takes 1 unresistable ion damage with double lockout duration. Won't save your boarders if enemy ship explodes. 15 HP/% heal, 14 second sickness.": {
+    "Crew cannot die during the duration. If they take damage that would normally kill them, they are instead healed to full health and teleported to the Infusion Bay. When this effect triggers, allies in the same room get healed by 30 HP/%, and the Infusion Bay takes 1 irresistible ion damage with double lockout duration. Won't save your boarders if enemy ship explodes. 15 HP/% heal, 14 second sickness.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "L'équipage ne peut pas mourir pendant la durée. S'il subit des dégâts qui le tueraient normalement, il est à la place soigné à pleine santé et téléporté à la Baie d'Infusion. Lorsque cet effet se déclenche, les alliés dans la même pièce sont soignés de 30 PV/%, et la Baie d'Infusion subit 1 dégât ionique irréversible avec une durée de verrouillage doublée. Ne sauvera pas vos abordeurs si le vaisseau ennemi explose. 15 PV/% de soin, 14 secondes de maladie."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "L'équipage ne peut pas mourir pendant la durée. S'ils subissent des dégâts qui les tueraient normalement, ils sont plutôt soignés à pleine santé et téléportés à la Baie d'infusion. Lorsque cet effet se déclenche, les alliés dans la même salle sont soignés de 30 HP/%, et la Baie d'infusion subit 1 dégât ionique irrésistible avec une durée de verrouillage doublée. Ne sauvera pas vos membres d'abordage si le vaisseau ennemi explose. 15 HP/% soin, 14 secondes de maladie."
+          "text": "L'équipage ne peut pas mourir pendant la durée. S'ils subissent des dégâts qui les tueraient normalement, ils sont à la place soignés à pleine santé et téléportés à la Baie d'infusion. Lorsque cet effet se déclenche, les alliés dans la même pièce sont soignés de 30 PV/%, et la Baie d'infusion subit 1 point de dégâts ionique irrésistible avec une durée de verrouillage doublée. Ne sauvera pas vos membres d'abordage si le vaisseau ennemi explose. 15 PV/% de soin, 14 secondes de malaise."
         }
       },
       "deepl": "",
@@ -9652,15 +10493,11 @@
       "machine": "",
       "done": false
     },
-    "Click to select target room for System EM Disruption. While active, target enemy system will dissipate ion (incuding cooldowns) 50% slower (10 seconds per ion damage). \\n20 seconds duration, 10 seconds cooldown. Requires 4 charges.": {
+    "Click to select target room for System EM Disruption. While active, target enemy system will dissipate ion (including cooldowns) 50% slower (10 seconds per ion damage). \\n20 seconds duration, 10 seconds cooldown. Requires 4 charges.": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Cliquez pour sélectionner la pièce cible pour la Perturbation EM Système. Tant qu'il est actif, le système ennemi ciblé dissipera les ions (y compris les temps de recharge) 50 % plus lentement (10 secondes par dégât ionique). \\nDurée de 20 secondes, temps de recharge de 10 secondes. Nécessite 4 charges."
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Cliquez pour sélectionner la salle cible pour la perturbation électromagnétique système. Si actif, le système ennemi cible dissipera les ions (y compris les temps de recharge) 50% plus lentement (10 secondes par dégât ionique). \\n20 secondes de durée, 10 secondes de temps de recharge. Nécessite 4 charges."
+          "text": "Cliquez pour sélectionner la pièce cible pour la perturbation EM du système. Tant qu'elle est active, le système ennemi ciblé dissipera les ions (y compris les temps de recharge) 50 % plus lentement (10 secondes par dégât ionique). \nDurée de 20 secondes, temps de recharge de 10 secondes. Requiert 4 charges."
         }
       },
       "deepl": "",
@@ -9751,6 +10588,446 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Brouillage : limite temporairement le système par la moitié de la quantité de charges dépensées. Ne peut pas limiter en dessous de 1 barre si le niveau du système est de 3 ou plus."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Auto mode: click to let the reactor trim its own control rod and hold the heat setpoint. Yellow side tabs mean it is on.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Mode auto : cliquez pour laisser le réacteur ajuster sa propre barre de contrôle et maintenir le point de consigne de température. Les onglets latéraux jaunes signifient qu'il est activé."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "SCRAM: click to drive the control rod fully in, hold it there for 5 seconds and turn auto mode off.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "SCRAM : cliquez pour enfoncer complètement la barre de contrôle, maintenez-la là pendant 5 secondes et désactivez le mode auto."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Cable %s: click, then pick a system to route reactor power into.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Câble %s : cliquez, puis choisissez un système vers lequel acheminer l'énergie du réacteur."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "%s": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "%s"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Cooldown: %s s": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Temps de recharge : %s s"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Cooldown: none": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Temps de recharge : aucun"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Ready": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Prêt"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Cooling down: %s s": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Refroidissement : %s s"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Running: %s s left": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "En cours : %s s restants"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Running: burning the water tank": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "En cours : brûle le réservoir d'eau"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Core status: %s": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "État du cœur : %s"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Heat: %s / %s (%s zone)": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Chaleur : %s / %s (zone %s)"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Fission: %s (safe limit %s)": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Fission : %s (limite de sécurité %s)"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Water: %s%% of the tank": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Eau : %s%% du réservoir"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Output: %s of %s power": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Sortie : %s de %s puissance"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Control rod: %s%% (commanded %s%%)": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Barre de contrôle : %s%% (commandée %s%%)"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Core stability: %s%%": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Stabilité du cœur : %s%%"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Heatsink loop: connected. Click the left key to cut it.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Boucle de dissipateur thermique : connectée. Cliquez sur la touche gauche pour la couper."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Heatsink loop: cut. Click the right key to reconnect it.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Boucle de dissipateur thermique : coupée. Cliquez sur la touche droite pour la reconnecter."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Heatsink loop: needs the Extra Heatsinks augment.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Boucle de dissipateur thermique : nécessite l'augmentation Dissipateurs thermiques supplémentaires."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "No ability": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Aucune capacité"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Nothing is fitted. Choose one from the reactor's upgrade menu.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Rien n'est équipé. Choisissez-en une dans le menu d'amélioration du réacteur."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Radiation Vent": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Évent de radiation"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Dumps heat and fission, and floods the reactor room and the decks around it with radiation. Crew caught in it, yours or a boarding party's, take the dose.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Évacue la chaleur et la fission, et inonde la salle du réacteur et les ponts environnants de radiations. L'équipage pris dedans, le vôtre ou celui d'une équipe d'abordage, subit la dose."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Water Dump": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vidange d'eau"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Burns water to pull the core back down. Keeps running until the tank is nearly empty or the heat is back in the green.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Brûle l'eau pour refroidir le cœur. Continue jusqu'à ce que le réservoir soit presque vide ou que la chaleur soit revenue dans la zone verte."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Surge": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Surcharge"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Feeds every cabled system extra power for %s s. Every cabled system takes an ion lock when the feed cuts.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Fournit de l'énergie supplémentaire à chaque système câblé pendant %s s. Chaque système câblé subit un verrouillage ionique lorsque l'alimentation est coupée."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Nuke": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Nuke"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Fires the core out of the ship as a warhead. The reactor stays dead until the housing is rebuilt.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Tire le cœur hors du vaisseau comme une ogive. Le réacteur reste inactif jusqu'à ce que le logement soit reconstruit."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Nothing fitted.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Rien n'est équipé."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Cooling down.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Refroidissement."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Water low: the tank is nearly empty.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Eau faible : le réservoir est presque vide."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "The core is too cold to dump anything.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Le cœur est trop froid pour évacuer quoi que ce soit."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Fission is under 1% of the danger limit: nothing to vent.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "La fission est inférieure à 1 % de la limite de danger : rien à évacuer."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "No electrical output to surge.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Aucune sortie électrique à surcharger."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "No systems cabled to the reactor.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Aucun système câblé au réacteur."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "The core is not critical: raise fission or heat first.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Le cœur n'est pas critique : augmentez d'abord la fission ou la chaleur."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Needs a level %s reactor housing.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Nécessite un logement de réacteur de niveau %s."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "No missile in the rack to carry the core.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Aucun missile dans le rack pour transporter le cœur."
         }
       },
       "deepl": "",

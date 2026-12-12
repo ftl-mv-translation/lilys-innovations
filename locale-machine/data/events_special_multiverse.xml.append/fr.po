@@ -59,10 +59,10 @@ msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
 "append:choice[3]/event/text"
 msgstr ""
-"\"Suite de GÉ - si v-v-versatile et innovante ! Les [drones] ennemis : ne "
+"\" Suite ECM - si v-v-polyvalente et innovante ! Les [drones] ennemis : ne "
 "représentent plus une menace pour vous ! Pour vos c-c-contre-mesures "
-"efficaces : je fournis le Don de la GÉ ! Don de la GÉ ! Gardez-le - pour le "
-"futur !\""
+"efficaces : je vous offre le Don d'ECM ! Don d'ECM ! Gardez-le - pour le "
+"futur ! \""
 
 #: src-en/data/events_special_multiverse.xml.append:38
 msgid ""
@@ -156,4 +156,26 @@ msgstr ""
 msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
 "append:choice[7]/event/choice/text"
+msgstr ""
+
+#: src-en/data/events_special_multiverse.xml.append:96
+msgid ""
+"data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
+"append:choice[8]/text"
+msgstr "Présenter votre réacteur auxiliaire compact."
+
+#: src-en/data/events_special_multiverse.xml.append:98
+msgid ""
+"data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
+"append:choice[8]/event/text"
+msgstr ""
+"\" Ceci : un réacteur ! Non standard, ne semble pas s-s-sûr. Mais : il "
+"fournit beaucoup d'énergie ! Pour votre courage : je vous offre le Don "
+"d'I-Irradiation ! Don d'Irradiation ! Gardez-le - pour le futur ! Et tenez "
+"votre équipage à l'écart. \""
+
+#: src-en/data/events_special_multiverse.xml.append:103
+msgid ""
+"data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ENGI_REAL\"]/mod-"
+"append:choice[8]/event/choice/text"
 msgstr ""

@@ -15,35 +15,37 @@ msgstr "Une affiche promotionnelle de Lily's Innovations."
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/text"
 msgstr ""
-"Vous approchez de l'affiche promotionnelle pour l'examiner de plus près :\n"
+"Vous vous approchez de l'affiche promotionnelle pour l'examiner plus en détail :\n"
 "Lily's Innovations présente :\n"
 "OFFRE PROMOTIONNELLE SPÉCIALE - OBTENEZ VOTRE NOUVEAU SYSTÈME INNOVANT AU CHOIX GRATUITEMENT* DÈS AUJOURD'HUI !\n"
 "\n"
 "Note : Règles de l'offre promotionnelle :\n"
-"1) Pour être éligible à l'offre, votre vaisseau doit déjà posséder l'un des systèmes \"standard\" - les systèmes inclus sont : Boucliers, Infirmerie, Salle des clones, Batterie de secours\n"
-"2) Le système correspondant, sauf cas spéciaux**, sera supprimé pour faire place à votre nouveau système INNOVANT.\n"
+"1) Pour être éligible à l'offre, votre vaisseau doit déjà posséder l'un des systèmes \" standard \" - les systèmes inclus sont : Boucliers, Infirmerie, Salle des clones, Piratage, Batterie de secours\n"
+"2) Le système correspondant, sauf cas particuliers**, sera retiré pour laisser place à votre nouveau système INNOVANT.\n"
 "3) L'offre ne s'applique qu'UNE SEULE FOIS par vaisseau/capitaine.\n"
+"4) Si vous n'êtes pas intéressé par le remplacement de votre système, vous pouvez alternativement recevoir notre nouveau réacteur auxiliaire compact INNOVANT de haute qualité***.\n"
+"(Garantie annulée si le réacteur auxiliaire compact est endommagé, allumé ou observé de quelque manière que ce soit.)\n"
 "\n"
 "OFFRE SUPPLÉMENTAIRE : EXTENSEUR DE SYSTÈME\n"
-"Une nouvelle technologie de pointe qui permettra à votre vaisseau de supporter tout un système supplémentaire !\n"
+"Une nouvelle technologie de pointe qui permettra à votre vaisseau de prendre en charge un tout nouveau système supplémentaire !\n"
 "Obtenez-en un gratuitement dès aujourd'hui !\n"
-"(Note : l'emplacement supplémentaire se fait au prix d'un affaiblissement de l'intégrité de la coque d'un tiers pour faire la place nécessaire)\n"
+"(Note : l'emplacement supplémentaire se fait au prix d'un tiers de l'intégrité de votre coque, pour faire de la place)\n"
 "\n"
 "Vous remarquez une interface de saisie située sous l'affiche, qui vous a déjà reconnu, vous et l'identifiant de votre vaisseau."
 
-#: src-en/data/events_special_main.xml.append:48
+#: src-en/data/events_special_main.xml.append:50
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"1\"]/text"
 msgstr "Vous avez déjà reçu l'offre promotionnelle."
 
-#: src-en/data/events_special_main.xml.append:53
+#: src-en/data/events_special_main.xml.append:55
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/text"
 msgstr "Vérifiez votre éligibilité..."
 
-#: src-en/data/events_special_main.xml.append:55
+#: src-en/data/events_special_main.xml.append:57
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/text"
@@ -51,33 +53,33 @@ msgstr ""
 "Vous demandez rapidement au terminal de scanner votre vaisseau et il vous "
 "propose une sélection des options suivantes :"
 
-#: src-en/data/events_special_main.xml.append:57
+#: src-en/data/events_special_main.xml.append:59
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"LILYINNO_PROMO_REQ_SYSTEMS\"]/text"
 msgstr "Votre vaisseau n'est pas éligible à l'offre."
 
-#: src-en/data/events_special_main.xml.append:62
+#: src-en/data/events_special_main.xml.append:64
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"shields\"]/text"
 msgstr "(Boucliers) Installer le système de blindage ablatif."
 
-#: src-en/data/events_special_main.xml.append:64
+#: src-en/data/events_special_main.xml.append:66
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"shields\"]/event/text"
 msgstr ""
-"Vous demandez au terminal d'installer le nouveau système sur votre vaisseau.\n"
-"\"Reçu. Le travail sur votre vaisseau commencera sous peu...\""
+"Vous invitez le terminal à installer le nouveau système sur votre vaisseau.\n"
+"\" Reçu. Les travaux sur votre vaisseau commenceront sous peu... \""
 
-#: src-en/data/events_special_main.xml.append:67
+#: src-en/data/events_special_main.xml.append:69
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"shields\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_main.xml.append:69
+#: src-en/data/events_special_main.xml.append:71
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"shields\"]/event/choice/event/text"
@@ -85,27 +87,27 @@ msgstr ""
 "Le système commence à travailler sur la réfection de votre vaisseau, et termine rapidement.\n"
 "\"Quota de travail établi : Terminé. Ravi de faire affaire avec vous.\""
 
-#: src-en/data/events_special_main.xml.append:80
+#: src-en/data/events_special_main.xml.append:82
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"hacking\"]/text"
 msgstr "(Piratage) Installer le système de suite de GÉ."
 
-#: src-en/data/events_special_main.xml.append:82
+#: src-en/data/events_special_main.xml.append:84
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"hacking\"]/event/text"
 msgstr ""
-"Vous demandez au terminal d'installer le nouveau système sur votre vaisseau.\n"
-"\"Reçu. Le travail sur votre vaisseau commencera sous peu...\""
+"Vous invitez le terminal à installer le nouveau système sur votre vaisseau.\n"
+"\" Reçu. Les travaux sur votre vaisseau commenceront sous peu... \""
 
-#: src-en/data/events_special_main.xml.append:85
+#: src-en/data/events_special_main.xml.append:87
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"hacking\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_main.xml.append:87
+#: src-en/data/events_special_main.xml.append:89
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"hacking\"]/event/choice/event/text"
@@ -113,27 +115,27 @@ msgstr ""
 "Le système commence à travailler sur la réfection de votre vaisseau, et termine rapidement.\n"
 "\"Quota de travail établi : Terminé. Ravi de faire affaire avec vous.\""
 
-#: src-en/data/events_special_main.xml.append:98
+#: src-en/data/events_special_main.xml.append:100
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"medbay\"]/text"
 msgstr "(Infirmerie) Installer le système de baie d'infusion."
 
-#: src-en/data/events_special_main.xml.append:100
+#: src-en/data/events_special_main.xml.append:102
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"medbay\"]/event/text"
 msgstr ""
-"Vous demandez au terminal d'installer le nouveau système sur votre vaisseau.\n"
-"\"Reçu. Le travail sur votre vaisseau commencera sous peu...\""
+"Vous invitez le terminal à installer le nouveau système sur votre vaisseau.\n"
+"\" Reçu. Les travaux sur votre vaisseau commenceront sous peu... \""
 
-#: src-en/data/events_special_main.xml.append:103
+#: src-en/data/events_special_main.xml.append:105
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"medbay\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_main.xml.append:105
+#: src-en/data/events_special_main.xml.append:107
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"medbay\"]/event/choice/event/text"
@@ -141,27 +143,27 @@ msgstr ""
 "Le système commence à travailler sur la réfection de votre vaisseau, et termine rapidement.\n"
 "\"Quota de travail établi : Terminé. Ravi de faire affaire avec vous.\""
 
-#: src-en/data/events_special_main.xml.append:116
+#: src-en/data/events_special_main.xml.append:118
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"clonebay\"]/text"
 msgstr "(Salle des clones) Installer le système de baie d'infusion."
 
-#: src-en/data/events_special_main.xml.append:118
+#: src-en/data/events_special_main.xml.append:120
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"clonebay\"]/event/text"
 msgstr ""
-"Vous demandez au terminal d'installer le nouveau système sur votre vaisseau.\n"
-"\"Reçu. Le travail sur votre vaisseau commencera sous peu...\""
+"Vous invitez le terminal à installer le nouveau système sur votre vaisseau.\n"
+"\" Reçu. Les travaux sur votre vaisseau commenceront sous peu... \""
 
-#: src-en/data/events_special_main.xml.append:121
+#: src-en/data/events_special_main.xml.append:123
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"clonebay\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_main.xml.append:123
+#: src-en/data/events_special_main.xml.append:125
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"clonebay\"]/event/choice/event/text"
@@ -169,28 +171,28 @@ msgstr ""
 "Le système commence à travailler sur la réfection de votre vaisseau, et termine rapidement.\n"
 "\"Quota de travail établi : Terminé. Ravi de faire affaire avec vous.\""
 
-#: src-en/data/events_special_main.xml.append:134
+#: src-en/data/events_special_main.xml.append:136
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"battery\"]/text"
 msgstr ""
 "(Batterie de secours) Installer le sous-système de neutraliseur de choc."
 
-#: src-en/data/events_special_main.xml.append:136
+#: src-en/data/events_special_main.xml.append:138
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"battery\"]/event/text"
 msgstr ""
-"Vous demandez au terminal d'installer le nouveau sous-système sur votre vaisseau.\n"
-"\"Reçu. Le travail sur votre vaisseau commencera sous peu...\""
+"Vous invitez le terminal à installer le nouveau sous-système sur votre vaisseau.\n"
+"\" Reçu. Les travaux sur votre vaisseau commenceront sous peu... \""
 
-#: src-en/data/events_special_main.xml.append:139
+#: src-en/data/events_special_main.xml.append:141
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"battery\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_main.xml.append:141
+#: src-en/data/events_special_main.xml.append:143
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
 " and @lvl=\"0\"]/event/choice[@req=\"battery\"]/event/choice/event/text"
@@ -198,44 +200,75 @@ msgstr ""
 "Le système commence à travailler sur la réfection de votre vaisseau, et termine rapidement.\n"
 "\"Quota de travail établi : Terminé. Ravi de faire affaire avec vous.\""
 
-#: src-en/data/events_special_main.xml.append:153
+#: src-en/data/events_special_main.xml.append:154
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
-" and @lvl=\"0\"]/event/choice[7]/text"
+" and @lvl=\"0\"]/event/choice[@req=\"lily_aux_reactor\"]/text"
+msgstr ""
+"(Pas de réacteur auxiliaire) Installer le système de réacteur auxiliaire "
+"compact."
+
+#: src-en/data/events_special_main.xml.append:156
+msgid ""
+"data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
+" and @lvl=\"0\"]/event/choice[@req=\"lily_aux_reactor\"]/event/text"
+msgstr ""
+"Vous invitez le terminal à installer le nouveau système sur votre vaisseau.\n"
+"\" Reçu. Les travaux sur votre vaisseau commenceront sous peu... \""
+
+#: src-en/data/events_special_main.xml.append:159
+msgid ""
+"data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
+" and @lvl=\"0\"]/event/choice[@req=\"lily_aux_reactor\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_main.xml.append:160
+#: src-en/data/events_special_main.xml.append:161
+msgid ""
+"data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
+" and "
+"@lvl=\"0\"]/event/choice[@req=\"lily_aux_reactor\"]/event/choice/event/text"
+msgstr ""
+"Le système commence à travailler sur la réfection de votre vaisseau, et termine rapidement.\n"
+"\"Quota de travail établi : Terminé. Ravi de faire affaire avec vous.\""
+
+#: src-en/data/events_special_main.xml.append:173
+msgid ""
+"data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"lilyinno_promo_used\""
+" and @lvl=\"0\"]/event/choice[8]/text"
+msgstr ""
+
+#: src-en/data/events_special_main.xml.append:180
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"mods_lilyinno_systemslotbonus\""
 " and @lvl=\"1\"]/text"
 msgstr "Emplacement système bonus déjà installé."
 
-#: src-en/data/events_special_main.xml.append:165
+#: src-en/data/events_special_main.xml.append:185
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"mods_lilyinno_systemslotbonus\""
 " and @lvl=\"0\"]/text"
 msgstr "Installer un emplacement système bonus."
 
-#: src-en/data/events_special_main.xml.append:167
+#: src-en/data/events_special_main.xml.append:187
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"mods_lilyinno_systemslotbonus\""
 " and @lvl=\"0\"]/event/text"
 msgstr ""
-"Vous demandez au terminal d'augmenter la capacité système de votre vaisseau.\n"
-"\"Reçu. Le travail sur votre vaisseau commencera sous peu...\""
+"Vous invitez le terminal à augmenter la capacité système de votre vaisseau.\n"
+"\" Reçu. Les travaux sur votre vaisseau commenceront sous peu... \""
 
-#: src-en/data/events_special_main.xml.append:170
+#: src-en/data/events_special_main.xml.append:190
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[@req=\"mods_lilyinno_systemslotbonus\""
 " and @lvl=\"0\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_main.xml.append:180
+#: src-en/data/events_special_main.xml.append:200
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_PROMO_CLICKED\"]/choice[5]/text"
 msgstr ""
 
-#: src-en/data/events_special_main.xml.append:188
+#: src-en/data/events_special_main.xml.append:208
 msgid ""
 "data/events_special_main.xml.append$//event[@name=\"LILYINNO_EXTRA_SYSSLOT\"]/text"
 msgstr ""
